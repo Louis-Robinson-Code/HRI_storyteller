@@ -1,0 +1,105 @@
+{
+  "story_poses": {
+    "REACH_THE_SKY": {
+      "key": "1",
+      "nao_joints": {
+        "LShoulderPitch": -1.45,
+        "RShoulderPitch": -1.45,
+        "LElbowRoll": -0.15,
+        "RElbowRoll": 0.15
+      },
+      "target_elevation_deg": 145.0,
+      "base_margin_deg": 35.0,
+      "hold_sec": 1.0,
+      "description": "Raise both hands high above your head"
+    },
+    "LONG_WAVE": {
+      "key": "2",
+      "nao_joints": {
+        "RShoulderPitch": -1.1,
+        "RShoulderRoll": -0.6,
+        "RElbowRoll": 0.95,
+        "RWristYaw": 0.6
+      },
+      "target_elevation_deg": 105.0,
+      "base_margin_deg": 30.0,
+      "hold_sec": 1.2,
+      "description": "Raise a hand high and wave side-to-side"
+    },
+    "LOOK_UP": {
+      "key": "3",
+      "nao_joints": {
+        "HeadPitch": -0.6,
+        "HeadYaw": 0.0
+      },
+      "target_head_pitch_ratio": 0.24,
+      "base_margin_deg": 25.0,
+      "hold_sec": 1.0,
+      "description": "Tilt your head and look up at the sky"
+    },
+    "ROWING": {
+      "key": "4",
+      "nao_joints": {
+        "LShoulderPitch": 0.35,
+        "RShoulderPitch": 0.35,
+        "LElbowRoll": -1.1,
+        "RElbowRoll": 1.1
+      },
+      "target_elbow_deg": 95.0,
+      "base_margin_deg": 35.0,
+      "hold_sec": 1.2,
+      "description": "Pull both arms back & forth like rowing a boat"
+    },
+    "LOOK_AROUND": {
+      "key": "5",
+      "nao_joints": {
+        "HeadYaw": 0.85,
+        "HeadPitch": 0.05
+      },
+      "target_yaw_ratio": 0.28,
+      "base_margin_deg": 25.0,
+      "hold_sec": 1.0,
+      "description": "Turn your head to look left and right"
+    },
+    "FLYING_NAO": {
+      "key": "6",
+      "nao_joints": {
+        "LShoulderPitch": 0.05,
+        "RShoulderPitch": 0.05,
+        "LShoulderRoll": 1.25,
+        "RShoulderRoll": -1.25
+      },
+      "target_abduction_deg": 90.0,
+      "base_margin_deg": 32.0,
+      "hold_sec": 1.0,
+      "description": "Spread both arms out wide like wings"
+    },
+    "BOW_SHORT_1": {
+      "key": "7",
+      "nao_joints": {
+        "HeadPitch": 0.45,
+        "LHipPitch": -0.55,
+        "RHipPitch": -0.55
+      },
+      "target_bow_ratio": 0.68,
+      "base_margin_deg": 30.0,
+      "hold_sec": 1.0,
+      "description": "Lean your head and shoulders forward in a polite bow"
+    },
+    "CLAPPING_PLAIN": {
+      "key": "8",
+      "nao_joints": {
+        "LShoulderPitch": 0.55,
+        "RShoulderPitch": 0.55,
+        "LShoulderRoll": -0.25,
+        "RShoulderRoll": 0.25
+      },
+      "target_wrist_dist_ratio": 0.45,
+      "base_margin_deg": 30.0,
+      "hold_sec": 0.8,
+      "description": "Bring both hands together in front of your chest to clap"
+    }
+  },
+  "xar_boxes_found": [],
+  "xar_speech_prompts": []
+}
