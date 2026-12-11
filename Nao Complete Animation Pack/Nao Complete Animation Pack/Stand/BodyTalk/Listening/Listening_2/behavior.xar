@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<ChoregrapheProject xmlns="http://www.aldebaran-robotics.com/schema/choregraphe/project.xsd" xar_version="3">
+    <Box name="root" id="-1" localization="8" tooltip="Enter tooltip here" x="262" y="69">
+        <bitmap>media/images/box/movement/move.png</bitmap>
+        <script language="4">
+            <content>
+                <![CDATA[]]>
+</content>
+        </script>
+        <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when diagram is loaded." id="1" />
+        <Input name="onStart" type="1" type_size="1" nature="2" inner="0" tooltip="Box behavior starts when a signal is received on this input." id="2" />
+        <Input name="onStop" type="1" type_size="1" nature="3" inner="0" tooltip="Box behavior stops when a signal is received on this input." id="3" />
+        <Output name="onStopped" type="1" type_size="1" nature="1" inner="0" tooltip="Signal sent when box behavior is finished." id="4" />
+        <Timeline enable="1" fps="25" start_frame="1" end_frame="-1" size="46">
+            <ActuatorList model="">
+                <ActuatorCurve name="value" actuator="LAnklePitch" recordable="1" mute="0" unit="0">
+                    <Key frame="25" value="1.75543" />
+                    <Key frame="44" value="9.13833" smooth="1">
+                        <Tangent side="left" interpType="bezier" abscissaParam="-11.3707" ordinateParam="-0.223021" />
+                        <Tangent side="right" interpType="bezier" abscissaParam="0" ordinateParam="0" />
+                    </Key>
+                </ActuatorCurve>
+                <ActuatorCurve name="value" actuator="LAnkleRoll" recordable="1" mute="0" unit="0">
+                    <Key frame="25" value="-10.1051" />
+                    <Key frame="44" value="-8.4352" smooth="1">
+                        <Tangent side="left" interpType="bezier" abscissaParam="-11.3707" ordinateParam="-0.223021" />
+                        <Tangent side="right" interpType="bezier" abscissaParam="0" ordinateParam="0" />
+                    </Key>
+                </ActuatorCurve>
+                <ActuatorCurve name="value" actuator="LElbowRoll" recordable="1" mute="0" unit="0">
+                    <Key frame="27" value="-85.2526" />
+                    <Key frame="46" value="-88.5" smooth="1">
+                        <Tangent side="left" interpType="bezier" abscissaParam="-11.3707" ordinateParam="-0.223021" />
+                        <Tangent side="right" interpType="bezier" abscissaParam="0" ordinateParam="0" />
+                    </Key>
+                </ActuatorCurve>
+                <ActuatorCurve name="value" actuator="LElbowYaw" recordable="1" mute="0" unit="0">
+                    <Key frame="27" value="-9.23104" />
+                    <Key frame="46" value="-7.64898" smooth="1">
+                        <Tangent side="left" interpType="bezier" abscissaParam="-11.3707" ordinateParam="-0.223021" />
+                        <Tangent side="right" interpType="bezier" abscissaParam="0" ordinateParam="0" />
+                    </Key>
+                </ActuatorCurve>
+                <ActuatorCurve name="value" actuator="LHand" recordable="1" mute="0" unit="1">
+                    <Key frame="27" value="0.0164" />
+                    <Key frame="46" value="0.00839996" smooth="1">
+                        <Tangent side="left" interpType="bezier" abscissaParam="-11.3707" ordinateParam="-0.223021" />
+                        <Tangent side="right" interpType="bezier" abscissaParam="0" ordinateParam="0" />
+                    </Key>
+                </ActuatorCurve>
+                <ActuatorCurve name="value" actuator="LHipPitch" recordable="1" mute="0" unit="0">
+                    <Key frame="25" value="17.5807" />
+                    <Key frame="44" value="4.13332" smooth="1">
+                        <Tangent side="left" interpType="bezier" abscissaParam="-11.3707" ordinateParam="-0.223021" />
+                        <Tangent side="right" interpType="bezier" abscissaParam="0" ordinateParam="0" />
+                    </Key>
+                </ActuatorCurve>
+                <ActuatorCurve name="value" actuator="LHipRoll" recordable="1" mute="0" unit="0">
+                    <Key frame="25" value="11.692" />
+                    <Key frame="44" value="9.84628" smooth="1">
+                        <Tangent side="left" interpType="bezier" abscissaParam="-11.3707" ordinateParam="-0.223021" />
+                        <Tangent side="right" interpType="bezier" abscissaParam="0" ordinateParam="0" />
+                    </Key>
+                </ActuatorCurve>
+                <ActuatorCurve name="value" actuator="LHipYawPitch" recordable="1" mute="0" unit="0">
+                    <Key frame="25" value="-12.3024" />
+                    <Key frame="44" value="-14.1482" smooth="1">
+                        <Tangent side="left" interpType="bezier" abscissaParam="-11.3707" ordinateParam="-0.223021" />
+                        <Tangent side="right" interpType="bezier" abscissaParam="0" ordinateParam="0" />
+                    </Key>
+                </ActuatorCurve>
+                <ActuatorCurve name="value" actuator="LKneePitch" recordable="1" mute="0" unit="0">
+                    <Key frame="25" value="-4.74855" />
+                    <Key frame="44" value="-5.27591" smooth="1">
+                        <Tangent side="left" interpType="bezier" abscissaParam="-11.3707" ordinateParam="-0.223021" />
+                        <Tangent side="right" interpType="bezier" abscissaParam="0" ordinateParam="0" />
+                    </Key>
+                </ActuatorCurve>
+                <ActuatorCurve name="value" actuator="LShoulderPitch" recordable="1" mute="0" unit="0">
+                    <Key frame="27" value="81.1217" />
+                    <Key frame="46" value="90.0866" smooth="1">
+                        <Tangent side="left" interpType="bezier" abscissaParam="-11.3707" ordinateParam="-0.223021" />
+                        <Tangent side="right" interpType="bezier" abscissaParam="0" ordinateParam="0" />
+                    </Key>
+                </ActuatorCurve>
+                <ActuatorCurve name="value" actuator="LShoulderRoll" recordable="1" mute="0" unit="0">
+                    <Key frame="27" value="67.2348" />
+                    <Key frame="46" value="50.1838" smooth="1">
+                        <Tangent side="left" interpType="bezier" abscissaParam="-11.3707" ordinateParam="-0.223021" />
+                        <Tangent side="right" interpType="bezier" abscissaParam="0" ordinateParam="0" />
+                    </Key>
+                </ActuatorCurve>
+                <ActuatorCurve name="value" actuator="LWristYaw" recordable="1" mute="0" unit="0">
+                    <Key frame="27" value="-3.34228" />
+                    <Key frame="46" value="-5.62747" smooth="1">
+                        <Tangent side="left" interpType="bezier" abscissaParam="-11.3707" ordinateParam="-0.223021" />
+                        <Tangent side="right" interpType="bezier" abscissaParam="0" ordinateParam="0" />
+                    </Key>
+                </ActuatorCurve>
+                <ActuatorCurve name="value" actuator="RAnklePitch" recordable="1" mute="0" unit="0">
+                    <Key frame="25" value="0.705531" />
+                    <Key frame="44" value="7.73688" smooth="1">
+                        <Tangent side="left" interpType="bezier" abscissaParam="-11.3707" ordinateParam="-0.223021" />
+                        <Tangent side="right" interpType="bezier" abscissaParam="0" ordinateParam="0" />
+                    </Key>
+                </ActuatorCurve>
+                <ActuatorCurve name="value" actuator="RAnkleRoll" recordable="1" mute="0" unit="0">
+                    <Key frame="25" value="7.91266" />
+                    <Key frame="44" value="4.83644" smooth="1">
+                        <Tangent side="left" interpType="bezier" abscissaParam="-11.3707" ordinateParam="-0.223021" />
+                        <Tangent side="right" interpType="bezier" abscissaParam="0" ordinateParam="0" />
+                    </Key>
+                </ActuatorCurve>
+                <ActuatorCurve name="value" actuator="RElbowRoll" recordable="1" mute="0" unit="0">
+                    <Key frame="21" value="86.9273" />
+                    <Key frame="42" value="84.5542" smooth="1">
+                        <Tangent side="left" interpType="bezier" abscissaParam="-12.5676" ordinateParam="-0.246497" />
+                        <Tangent side="right" interpType="bezier" abscissaParam="0" ordinateParam="0" />
+                    </Key>
+                </ActuatorCurve>
+                <ActuatorCurve name="value" actuator="RElbowYaw" recordable="1" mute="0" unit="0">
+                    <Key frame="21" value="0.700723" />
+                    <Key frame="42" value="8.34731" smooth="1">
+                        <Tangent side="left" interpType="bezier" abscissaParam="-12.5676" ordinateParam="-0.246497" />
+                        <Tangent side="right" interpType="bezier" abscissaParam="0" ordinateParam="0" />
+                    </Key>
+                </ActuatorCurve>
+                <ActuatorCurve name="value" actuator="RHand" recordable="1" mute="0" unit="1">
+                    <Key frame="21" value="0.0576" />
+                    <Key frame="42" value="0.0468" smooth="1">
+                        <Tangent side="left" interpType="bezier" abscissaParam="-12.5676" ordinateParam="-0.246497" />
+                        <Tangent side="right" interpType="bezier" abscissaParam="0" ordinateParam="0" />
+                    </Key>
+                </ActuatorCurve>
+                <ActuatorCurve name="value" actuator="RHipPitch" recordable="1" mute="0" unit="0">
+                    <Key frame="25" value="20.9158" />
+                    <Key frame="44" value="6.58948" smooth="1">
+                        <Tangent side="left" interpType="bezier" abscissaParam="-11.3707" ordinateParam="-0.223021" />
+                        <Tangent side="right" interpType="bezier" abscissaParam="0" ordinateParam="0" />
+                    </Key>
+                </ActuatorCurve>
+                <ActuatorCurve name="value" actuator="RHipRoll" recordable="1" mute="0" unit="0">
+                    <Key frame="25" value="-7.99575" />
+                    <Key frame="44" value="-3.60116" smooth="1">
+                        <Tangent side="left" interpType="bezier" abscissaParam="-11.3707" ordinateParam="-0.223021" />
+                        <Tangent side="right" interpType="bezier" abscissaParam="0" ordinateParam="0" />
+                    </Key>
+                </ActuatorCurve>
+                <ActuatorCurve name="value" actuator="RHipYawPitch" recordable="1" mute="0" unit="0">
+                    <Key frame="25" value="-12.3024" />
+                    <Key frame="44" value="-14.1482" smooth="1">
+                        <Tangent side="left" interpType="bezier" abscissaParam="-11.3707" ordinateParam="-0.223021" />
+                        <Tangent side="right" interpType="bezier" abscissaParam="0" ordinateParam="0" />
+                    </Key>
+                </ActuatorCurve>
+                <ActuatorCurve name="value" actuator="RKneePitch" recordable="1" mute="0" unit="0">
+                    <Key frame="25" value="-5.29" />
+                    <Key frame="44" value="-5.29" smooth="1">
+                        <Tangent side="left" interpType="bezier" abscissaParam="-11.3707" ordinateParam="-0.223021" />
+                        <Tangent side="right" interpType="bezier" abscissaParam="0" ordinateParam="0" />
+                    </Key>
+                </ActuatorCurve>
+                <ActuatorCurve name="value" actuator="RShoulderPitch" recordable="1" mute="0" unit="0">
+                    <Key frame="21" value="89.3004" />
+                    <Key frame="42" value="94.3102" smooth="1">
+                        <Tangent side="left" interpType="bezier" abscissaParam="-12.5676" ordinateParam="-0.246497" />
+                        <Tangent side="right" interpType="bezier" abscissaParam="0" ordinateParam="0" />
+                    </Key>
+                </ActuatorCurve>
+                <ActuatorCurve name="value" actuator="RShoulderRoll" recordable="1" mute="0" unit="0">
+                    <Key frame="21" value="-67.0638" />
+                    <Key frame="42" value="-44.6514" smooth="1">
+                        <Tangent side="left" interpType="bezier" abscissaParam="-12.5676" ordinateParam="-0.246497" />
+                        <Tangent side="right" interpType="bezier" abscissaParam="0" ordinateParam="0" />
+                    </Key>
+                </ActuatorCurve>
+                <ActuatorCurve name="value" actuator="RWristYaw" recordable="1" mute="0" unit="0">
+                    <Key frame="21" value="-2.72705" />
+                    <Key frame="42" value="-4.04543" smooth="1">
+                        <Tangent side="left" interpType="bezier" abscissaParam="-12.5676" ordinateParam="-0.246497" />
+                        <Tangent side="right" interpType="bezier" abscissaParam="0" ordinateParam="0" />
+                    </Key>
+                </ActuatorCurve>
+            </ActuatorList>
+        </Timeline>
+        <Resource name="Standing" type="Stop on demand" timeout="1" />
+        <Resource name="Arms" type="Stop on demand" timeout="1" />
+        <Resource name="Legs" type="Stop on demand" timeout="1" />
+    </Box>
+</ChoregrapheProject>
