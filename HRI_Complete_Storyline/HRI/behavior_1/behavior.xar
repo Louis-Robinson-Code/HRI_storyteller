@@ -14,7 +14,7 @@
     <Timeline enable="0">
       <BehaviorLayer name="behavior_layer1">
         <BehaviorKeyframe name="keyframe1" index="1">
-          <Diagram scale="118.921">
+          <Diagram scale="84.0896">
             <Box name="Flying Nao" id="3" localization="8" tooltip="This box is empty and should be used to create any box diagram you would like.&#x0A;&#x0A;To edit its diagram, double-click on it." x="1176" y="397">
               <bitmap>media/images/box/movement/animation_mode.png</bitmap>
               <script language="4">
@@ -316,7 +316,7 @@
                 </BehaviorLayer>
               </Timeline>
             </Box>
-            <Box name="BowShort_1" id="13" localization="8" tooltip="tags:&#x0A;bow" x="1188" y="517">
+            <Box name="BowShort_1" id="13" localization="8" tooltip="tags:&#x0A;bow" x="1318" y="145">
               <bitmap>media/images/box/movement/move.png</bitmap>
               <script language="4">
                 <content>
@@ -2334,7 +2334,7 @@
                 </BehaviorLayer>
               </Timeline>
             </Box>
-            <Box name="Look Up" id="2" localization="8" tooltip="This box is empty (contains a single motion layer with no motor position&#x0A;defined in it) and should be used to create any animation you would like." x="1032" y="38">
+            <Box name="Look Up" id="2" localization="8" tooltip="This box is empty (contains a single motion layer with no motor position&#x0A;defined in it) and should be used to create any animation you would like." x="1312" y="25">
               <bitmap>media/images/box/movement/move.png</bitmap>
               <script language="4">
                 <content>
@@ -2615,7 +2615,7 @@
                 </ActuatorList>
               </Timeline>
             </Box>
-            <Box name="Reach the sky" id="8" localization="8" tooltip="This box is empty (contains a single motion layer with no motor position&#x0A;defined in it) and should be used to create any animation you would like." x="77" y="218">
+            <Box name="Reach the sky" id="8" localization="8" tooltip="This box is empty (contains a single motion layer with no motor position&#x0A;defined in it) and should be used to create any animation you would like." x="1319" y="264">
               <bitmap>media/images/box/movement/move.png</bitmap>
               <script language="4">
                 <content>
@@ -2870,7 +2870,7 @@
                 </ActuatorList>
               </Timeline>
             </Box>
-            <Box name="Postive Storyline" id="10" localization="8" tooltip="This box is empty and should be used to create any box diagram you would like.&#x0A;&#x0A;To edit its diagram, double-click on it." x="576" y="39">
+            <Box name="Postive Storyline" id="10" localization="8" tooltip="This box is empty and should be used to create any box diagram you would like.&#x0A;&#x0A;To edit its diagram, double-click on it." x="706" y="40">
               <bitmap>media/images/box/box-diagram.png</bitmap>
               <script language="4">
                 <content>
@@ -2884,7 +2884,7 @@
               <Timeline enable="0">
                 <BehaviorLayer name="behavior_layer1">
                   <BehaviorKeyframe name="keyframe1" index="1">
-                    <Diagram>
+                    <Diagram scale="84.0896">
                       <Box name="Postive-1" id="6" localization="8" tooltip="This box is empty and should be used to create any box diagram you would like.&#x0A;&#x0A;To edit its diagram, double-click on it." x="242" y="119">
                         <bitmap>media/images/box/box-diagram.png</bitmap>
                         <script language="4">
@@ -2899,7 +2899,7 @@
                         <Timeline enable="0">
                           <BehaviorLayer name="behavior_layer1">
                             <BehaviorKeyframe name="keyframe1" index="1">
-                              <Diagram scale="70.7107">
+                              <Diagram scale="59.4604">
                                 <Box name="Text Edit" id="1" localization="8" tooltip="Send the text you entered when the input is stimulated." plugin="textedit_plugin" x="385" y="347">
                                   <bitmap>media/images/box/interaction/vocabulary.png</bitmap>
                                   <script language="4">
@@ -5220,7 +5220,7 @@ class MyClass(GeneratedClass):
                           </BehaviorLayer>
                         </Timeline>
                       </Box>
-                      <Box name="Postive-4" id="2" localization="8" tooltip="This box is empty and should be used to create any box diagram you would like.&#x0A;&#x0A;To edit its diagram, double-click on it." x="681" y="125">
+                      <Box name="Postive-4" id="2" localization="8" tooltip="This box is empty and should be used to create any box diagram you would like.&#x0A;&#x0A;To edit its diagram, double-click on it." x="702" y="115">
                         <bitmap>media/images/box/box-diagram.png</bitmap>
                         <script language="4">
                           <content>
@@ -6516,7 +6516,7 @@ class MyClass(GeneratedClass):
                           </BehaviorLayer>
                         </Timeline>
                       </Box>
-                      <Box name="Postive-5" id="3" localization="8" tooltip="This box is empty and should be used to create any box diagram you would like.&#x0A;&#x0A;To edit its diagram, double-click on it." x="839" y="128">
+                      <Box name="Postive-5" id="3" localization="8" tooltip="This box is empty and should be used to create any box diagram you would like.&#x0A;&#x0A;To edit its diagram, double-click on it." x="849" y="115">
                         <bitmap>media/images/box/box-diagram.png</bitmap>
                         <script language="4">
                           <content>
@@ -7417,7 +7417,7 @@ class MyClass(GeneratedClass):
                           </BehaviorLayer>
                         </Timeline>
                       </Box>
-                      <Box name="Postive-6" id="4" localization="8" tooltip="This box is empty and should be used to create any box diagram you would like.&#x0A;&#x0A;To edit its diagram, double-click on it." x="994" y="132">
+                      <Box name="Postive-6" id="4" localization="8" tooltip="This box is empty and should be used to create any box diagram you would like.&#x0A;&#x0A;To edit its diagram, double-click on it." x="998" y="116">
                         <bitmap>media/images/box/box-diagram.png</bitmap>
                         <script language="4">
                           <content>
@@ -10012,7 +10012,7 @@ class MyClass(GeneratedClass):
                 </BehaviorLayer>
               </Timeline>
             </Box>
-            <Box name="Neutral Storyline" id="1" localization="8" tooltip="This box is empty and should be used to create any box diagram you would like.&#x0A;&#x0A;To edit its diagram, double-click on it." x="580" y="173">
+            <Box name="Neutral Storyline" id="1" localization="8" tooltip="This box is empty and should be used to create any box diagram you would like.&#x0A;&#x0A;To edit its diagram, double-click on it." x="710" y="174">
               <bitmap>media/images/box/box-diagram.png</bitmap>
               <script language="4">
                 <content>
@@ -11386,7 +11386,7 @@ class MyClass(GeneratedClass):
                         <Timeline enable="0">
                           <BehaviorLayer name="behavior_layer1">
                             <BehaviorKeyframe name="keyframe1" index="1">
-                              <Diagram scale="100">
+                              <Diagram scale="70.7107">
                                 <Box name="Text Edit" id="1" localization="8" tooltip="Send the text you entered when the input is stimulated." plugin="textedit_plugin" x="255" y="127">
                                   <bitmap>media/images/box/interaction/vocabulary.png</bitmap>
                                   <script language="4">
@@ -11633,421 +11633,7 @@ class MyClass(GeneratedClass):
                                   </Parameter>
                                   <Resource name="Speech" type="Lock" timeout="0" />
                                 </Box>
-                                <Box name="Wave for attention" id="6" localization="8" tooltip="Enter description here" x="1117" y="521">
-                                  <bitmap>media/images/box/movement/move.png</bitmap>
-                                  <script language="4">
-                                    <content>
-                                      <![CDATA[]]>
-                                    </content>
-                                  </script>
-                                  <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when diagram is loaded." id="1" />
-                                  <Input name="Pos: Wave for attention_onStart" type="1" type_size="1" nature="2" inner="0" tooltip="This input has been automatically generated&#x0A;by converting several boxes into a single box." id="2" />
-                                  <Output name="ENDPOSE_onStopped" type="1" type_size="1" nature="2" inner="0" tooltip="This output has been automatically generated&#x0A;by converting several boxes into a single box." id="3" />
-                                  <Timeline enable="0">
-                                    <BehaviorLayer name="behavior_layer1">
-                                      <BehaviorKeyframe name="keyframe1" index="1">
-                                        <Diagram>
-                                          <Box name="Pos: Wave for attention" id="24" localization="8" tooltip="Ask for attention 2, stand up" x="168" y="55">
-                                            <bitmap>media/images/box/movement/move.png</bitmap>
-                                            <script language="4">
-                                              <content>
-                                                <![CDATA[class MyClass(GeneratedClass):
-	def __init__(self):
-		GeneratedClass.__init__(self)
-
-	def onUnload(self):
-		#puts code for box cleanup here
-		""
-
-	def onInput_onStart(self):
-		#self.onStopped() # activate output of the box
-		""
-
-	def onInput_onStop(self):
-		""]]>
-                                              </content>
-                                            </script>
-                                            <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
-                                            <Input name="onStart" type="1" type_size="1" nature="2" inner="0" tooltip="Box behavior starts when a signal is received on this Input." id="2" />
-                                            <Input name="onStop" type="1" type_size="1" nature="3" inner="0" tooltip="Box behavior stops when a signal is received on this Input." id="3" />
-                                            <Output name="onStopped" type="1" type_size="1" nature="1" inner="0" tooltip="Signal sent when Box behavior is finished." id="4" />
-                                            <Timeline enable="1" fps="25" start_frame="1" end_frame="-1" size="105">
-                                              <ActuatorList model="nao">
-                                                <ActuatorCurve name="value" actuator="HeadYaw" mute="0" unit="-1">
-                                                  <Key frame="11" value="-7.73688" />
-                                                  <Key frame="27" value="-20.1296" />
-                                                  <Key frame="44" value="-23.3816" />
-                                                  <Key frame="48" value="-23.8211" />
-                                                  <Key frame="58" value="-23.9968" />
-                                                  <Key frame="75" value="-29.7977" />
-                                                  <Key frame="99" value="-21.5359" />
-                                                </ActuatorCurve>
-                                                <ActuatorCurve name="value" actuator="HeadPitch" mute="0" unit="-1">
-                                                  <Key frame="11" value="16.9607" />
-                                                  <Key frame="27" value="-9.75839" />
-                                                  <Key frame="44" value="-19.3386" />
-                                                  <Key frame="48" value="-19.5144" />
-                                                  <Key frame="58" value="-3.43018" />
-                                                  <Key frame="75" value="-11.0768" />
-                                                  <Key frame="99" value="-0.617646" />
-                                                </ActuatorCurve>
-                                                <ActuatorCurve name="value" actuator="LShoulderPitch" mute="0" unit="-1">
-                                                  <Key frame="17" value="62.9281" />
-                                                  <Key frame="37" value="87.0983" />
-                                                  <Key frame="44" value="87.5378" />
-                                                  <Key frame="47" value="87.0104" />
-                                                  <Key frame="56" value="87.0983" />
-                                                  <Key frame="66" value="87.0104" />
-                                                  <Key frame="77" value="87.0983" />
-                                                  <Key frame="92" value="87.5378" />
-                                                  <Key frame="105" value="87.5378" />
-                                                </ActuatorCurve>
-                                                <ActuatorCurve name="value" actuator="LShoulderRoll" mute="0" unit="-1">
-                                                  <Key frame="17" value="22.6737" />
-                                                  <Key frame="37" value="8.52309" />
-                                                  <Key frame="44" value="9.40201" />
-                                                  <Key frame="47" value="9.13834" />
-                                                  <Key frame="56" value="9.13834" />
-                                                  <Key frame="66" value="9.13834" />
-                                                  <Key frame="77" value="9.05044" />
-                                                  <Key frame="92" value="8.69888" />
-                                                  <Key frame="105" value="8.69888" />
-                                                </ActuatorCurve>
-                                                <ActuatorCurve name="value" actuator="LElbowYaw" mute="0" unit="-1">
-                                                  <Key frame="17" value="-33.8407" />
-                                                  <Key frame="37" value="-60.8235" />
-                                                  <Key frame="44" value="-60.1203" />
-                                                  <Key frame="47" value="-60.1203" />
-                                                  <Key frame="56" value="-60.1203" />
-                                                  <Key frame="66" value="-60.1203" />
-                                                  <Key frame="77" value="-60.1203" />
-                                                  <Key frame="92" value="-60.1203" />
-                                                  <Key frame="105" value="-60.1203" />
-                                                </ActuatorCurve>
-                                                <ActuatorCurve name="value" actuator="LElbowRoll" mute="0" unit="-1">
-                                                  <Key frame="17" value="-73.3872" />
-                                                  <Key frame="37" value="-32.166" />
-                                                  <Key frame="44" value="-32.4296" />
-                                                  <Key frame="47" value="-32.4296" />
-                                                  <Key frame="56" value="-32.4296" />
-                                                  <Key frame="66" value="-32.4296" />
-                                                  <Key frame="77" value="-32.4296" />
-                                                  <Key frame="92" value="-32.2539" />
-                                                  <Key frame="105" value="-32.2539" />
-                                                </ActuatorCurve>
-                                                <ActuatorCurve name="value" actuator="LWristYaw" mute="0" unit="-1">
-                                                  <Key frame="30" value="8.4352" />
-                                                  <Key frame="44" value="7.3805" />
-                                                  <Key frame="73" value="6.85315" />
-                                                  <Key frame="102" value="6.85315" />
-                                                </ActuatorCurve>
-                                                <ActuatorCurve name="value" actuator="LHand" mute="0" unit="-1">
-                                                  <Key frame="30" value="0.238208" />
-                                                  <Key frame="44" value="0.242571" />
-                                                  <Key frame="73" value="0.240026" />
-                                                  <Key frame="102" value="0.240026" />
-                                                </ActuatorCurve>
-                                                <ActuatorCurve name="value" actuator="RShoulderPitch" mute="0" unit="-1">
-                                                  <Key frame="17" value="93.1676" />
-                                                  <Key frame="37" value="-62.3128" />
-                                                  <Key frame="44" value="-62.0492" />
-                                                  <Key frame="47" value="-62.4886" />
-                                                  <Key frame="56" value="-73.563" />
-                                                  <Key frame="66" value="-73.1235" />
-                                                  <Key frame="77" value="-24.4315" />
-                                                  <Key frame="92" value="100.551" />
-                                                  <Key frame="105" value="95.8923" />
-                                                </ActuatorCurve>
-                                                <ActuatorCurve name="value" actuator="RShoulderRoll" mute="0" unit="-1">
-                                                  <Key frame="17" value="-39.0263" />
-                                                  <Key frame="37" value="-56.2531" />
-                                                  <Key frame="44" value="-32.6981" />
-                                                  <Key frame="47" value="-25.491" />
-                                                  <Key frame="56" value="-54.4953" />
-                                                  <Key frame="66" value="-22.7664" />
-                                                  <Key frame="77" value="-64.0755" />
-                                                  <Key frame="92" value="-29.2703" />
-                                                  <Key frame="105" value="-8.5279" />
-                                                </ActuatorCurve>
-                                                <ActuatorCurve name="value" actuator="RElbowYaw" mute="0" unit="-1">
-                                                  <Key frame="17" value="62.7523" />
-                                                  <Key frame="37" value="37.0879" />
-                                                  <Key frame="44" value="25.3983" />
-                                                  <Key frame="47" value="22.1463" />
-                                                  <Key frame="56" value="19.6853" />
-                                                  <Key frame="66" value="17.1365" />
-                                                  <Key frame="77" value="54.6663" />
-                                                  <Key frame="92" value="82.6158" />
-                                                  <Key frame="105" value="97.3816" />
-                                                </ActuatorCurve>
-                                                <ActuatorCurve name="value" actuator="RElbowRoll" mute="0" unit="-1">
-                                                  <Key frame="17" value="66.0091" />
-                                                  <Key frame="37" value="38.2353" />
-                                                  <Key frame="44" value="49.9249" />
-                                                  <Key frame="47" value="53.7921" />
-                                                  <Key frame="56" value="22.6785" />
-                                                  <Key frame="66" value="45.003" />
-                                                  <Key frame="77" value="55.3742" />
-                                                  <Key frame="92" value="51.3312" />
-                                                  <Key frame="105" value="34.6317" />
-                                                </ActuatorCurve>
-                                                <ActuatorCurve name="value" actuator="RWristYaw" mute="0" unit="-1">
-                                                  <Key frame="30" value="-17.9323" />
-                                                  <Key frame="44" value="-17.2292" />
-                                                  <Key frame="73" value="-17.405" />
-                                                  <Key frame="102" value="10.4567" />
-                                                </ActuatorCurve>
-                                                <ActuatorCurve name="value" actuator="RHand" mute="0" unit="-1">
-                                                  <Key frame="30" value="0.853478" />
-                                                  <Key frame="44" value="0.85166" />
-                                                  <Key frame="73" value="0.854933" />
-                                                  <Key frame="102" value="0.425116" />
-                                                </ActuatorCurve>
-                                                <ActuatorCurve name="value" actuator="LHipYawPitch" mute="0" unit="-1">
-                                                  <Key frame="44" value="-14.1482" />
-                                                  <Key frame="100" value="-6.15002" />
-                                                </ActuatorCurve>
-                                                <ActuatorCurve name="value" actuator="LHipRoll" mute="0" unit="-1">
-                                                  <Key frame="44" value="-0.437054" />
-                                                  <Key frame="100" value="-4.74375" />
-                                                </ActuatorCurve>
-                                                <ActuatorCurve name="value" actuator="LHipPitch" mute="0" unit="-1">
-                                                  <Key frame="44" value="19.778" />
-                                                  <Key frame="100" value="23.9968" />
-                                                </ActuatorCurve>
-                                                <ActuatorCurve name="value" actuator="LKneePitch" mute="0" unit="-1">
-                                                  <Key frame="44" value="13.7087" />
-                                                  <Key frame="100" value="-4.22121" />
-                                                </ActuatorCurve>
-                                                <ActuatorCurve name="value" actuator="LAnklePitch" mute="0" unit="-1">
-                                                  <Key frame="44" value="-16.3503" />
-                                                  <Key frame="100" value="-4.48488" />
-                                                </ActuatorCurve>
-                                                <ActuatorCurve name="value" actuator="LAnkleRoll" mute="0" unit="-1">
-                                                  <Key frame="44" value="0.617646" />
-                                                  <Key frame="100" value="3.60596" />
-                                                </ActuatorCurve>
-                                                <ActuatorCurve name="value" actuator="RHipRoll" mute="0" unit="-1">
-                                                  <Key frame="44" value="-10.9841" />
-                                                  <Key frame="100" value="-9.13834" />
-                                                </ActuatorCurve>
-                                                <ActuatorCurve name="value" actuator="RHipPitch" mute="0" unit="-1">
-                                                  <Key frame="44" value="15.6423" />
-                                                  <Key frame="100" value="19.6853" />
-                                                </ActuatorCurve>
-                                                <ActuatorCurve name="value" actuator="RKneePitch" mute="0" unit="-1">
-                                                  <Key frame="44" value="23.3816" />
-                                                  <Key frame="100" value="5.80326" />
-                                                </ActuatorCurve>
-                                                <ActuatorCurve name="value" actuator="RAnklePitch" mute="0" unit="-1">
-                                                  <Key frame="44" value="-20.74" />
-                                                  <Key frame="100" value="-10.2809" />
-                                                </ActuatorCurve>
-                                                <ActuatorCurve name="value" actuator="RAnkleRoll" mute="0" unit="-1">
-                                                  <Key frame="44" value="4.57277" />
-                                                  <Key frame="100" value="9.93417" />
-                                                </ActuatorCurve>
-                                              </ActuatorList>
-                                            </Timeline>
-                                          </Box>
-                                          <Box name="END POSE" id="19" localization="8" tooltip="Add to end of all sequences 1_10&#x0A;" x="425" y="82">
-                                            <bitmap>media/images/box/movement/move.png</bitmap>
-                                            <script language="4">
-                                              <content>
-                                                <![CDATA[]]>
-                                              </content>
-                                            </script>
-                                            <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when diagram is loaded." id="1" />
-                                            <Input name="onStart" type="1" type_size="1" nature="2" inner="0" tooltip="Box behavior starts when a signal is received on this input." id="2" />
-                                            <Input name="onStop" type="1" type_size="1" nature="3" inner="0" tooltip="Box behavior stops when a signal is received on this input." id="3" />
-                                            <Output name="onStopped" type="1" type_size="1" nature="1" inner="0" tooltip="Signal sent when box behavior is finished." id="4" />
-                                            <Timeline enable="1" fps="10" start_frame="1" end_frame="-1" size="20">
-                                              <BehaviorLayer name="behavior_layer1">
-                                                <BehaviorKeyframe name="keyframe1" index="1">
-                                                  <Diagram />
-                                                </BehaviorKeyframe>
-                                                <BehaviorKeyframe name="keyframe17" index="17">
-                                                  <Diagram>
-                                                    <Box name="Eyes LEDs" id="1" localization="8" tooltip="Set the LED color of NAO&apos;s eyes. Note that you must open the box to enter the color." x="302" y="306">
-                                                      <bitmap>media/images/box/interaction/LED.png</bitmap>
-                                                      <script language="4">
-                                                        <content>
-                                                          <![CDATA[]]>
-                                                        </content>
-                                                      </script>
-                                                      <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when diagram is loaded." id="1" />
-                                                      <Input name="onStart" type="1" type_size="1" nature="2" inner="0" tooltip="Box behavior starts when a signal is received on this input." id="2" />
-                                                      <Output name="onDone" type="1" type_size="1" nature="1" inner="0" tooltip="Signal sent when box behavior is finished." id="3" />
-                                                      <Parameter name="Side" inherits_from_parent="0" content_type="3" value="Both" default_value="Both" custom_choice="0" tooltip="Choose the eye where the LED light is set." id="4">
-                                                        <Choice value="Both" />
-                                                        <Choice value="Left" />
-                                                        <Choice value="Right" />
-                                                      </Parameter>
-                                                      <Parameter name="Duration (s)" inherits_from_parent="0" content_type="2" value="0.1" default_value="0.1" min="0" max="5" tooltip="Transition&apos;s duration in seconds." id="5" />
-                                                      <Timeline enable="0">
-                                                        <BehaviorLayer name="behavior_layer1">
-                                                          <BehaviorKeyframe name="keyframe1" index="1">
-                                                            <Diagram>
-                                                              <Box name="Eyes LEDs" id="15" localization="8" tooltip="Set the color of LEDs of robot&apos;s eyes." x="281" y="41">
-                                                                <bitmap>media/images/box/interaction/LED.png</bitmap>
-                                                                <script language="4">
-                                                                  <content>
-                                                                    <![CDATA[class MyClass(GeneratedClass):
-    def __init__(self):
-        GeneratedClass.__init__(self)
-
-    def onLoad(self):
-        self.ids = []
-
-    def onUnload(self):
-        #~ puts code for box cleanup here
-        pass
-
-    def onInput_color(self, p):
-        if( self.getParameter("Side") == "Left" ):
-            sGroup = "LeftFaceLeds"
-        elif( self.getParameter("Side") == "Right" ):
-            sGroup = "RightFaceLeds"
-        else:
-            sGroup = "FaceLeds"
-        id = ALLeds.post.fadeRGB(sGroup, 256*256*p[0] + 256*p[1] + p[2], self.getParameter("Duration (s)"))
-        self.ids.append(id)
-        ALLeds.wait(id, 0)
-        self.ids.remove(id)
-        if( self.ids == [] ):
-            self.onDone() # activate output of the box]]>
-                                                                  </content>
-                                                                </script>
-                                                                <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when diagram is loaded." id="1" />
-                                                                <Input name="color" type="2" type_size="3" nature="2" inner="0" tooltip="Color of robot&apos;s eyes." id="2" />
-                                                                <Output name="onDone" type="1" type_size="1" nature="1" inner="0" tooltip="Signal sent when box behavior is finished." id="3" />
-                                                                <Parameter name="Side" inherits_from_parent="1" content_type="3" value="Both" default_value="Both" custom_choice="0" tooltip="Choose the eye where the LED light is set." id="4">
-                                                                  <Choice value="Both" />
-                                                                  <Choice value="Left" />
-                                                                  <Choice value="Right" />
-                                                                </Parameter>
-                                                                <Parameter name="Duration (s)" inherits_from_parent="1" content_type="2" value="0.1" default_value="0.1" min="0" max="5" tooltip="Transition&apos;s duration in seconds." id="5" />
-                                                              </Box>
-                                                              <Box name="Color Edit" id="16" localization="8" tooltip="Transmit a table of number [R,G,B] correponsding to the selected color." plugin="coloredit_plugin" x="105" y="47">
-                                                                <bitmap>media/images/box/interaction/vocabulary.png</bitmap>
-                                                                <script language="4">
-                                                                  <content>
-                                                                    <![CDATA[class MyClass(GeneratedClass):
-	def __init__(self):
-		GeneratedClass.__init__(self)
-
-	def onInput_onStart(self):
-		self.onStopped([255, 255, 255])]]>
-                                                                  </content>
-                                                                </script>
-                                                                <pluginContent>
-                                                                  <color>#ffffff</color>
-                                                                </pluginContent>
-                                                                <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when diagram is loaded." id="1" />
-                                                                <Input name="onStart" type="1" type_size="1" nature="2" inner="0" tooltip="To send the color on the output." id="2" />
-                                                                <Output name="onStopped" type="2" type_size="3" nature="1" inner="0" tooltip="[R,G,B] with R, G and B between 0 and 255." id="3" />
-                                                              </Box>
-                                                              <Link inputowner="15" indexofinput="2" outputowner="16" indexofoutput="3" />
-                                                              <Link inputowner="16" indexofinput="2" outputowner="0" indexofoutput="2" />
-                                                              <Link inputowner="0" indexofinput="3" outputowner="15" indexofoutput="3" />
-                                                            </Diagram>
-                                                          </BehaviorKeyframe>
-                                                        </BehaviorLayer>
-                                                      </Timeline>
-                                                    </Box>
-                                                    <Link inputowner="1" indexofinput="2" outputowner="0" indexofoutput="1" />
-                                                    <Link inputowner="0" indexofinput="4" outputowner="1" indexofoutput="3" />
-                                                  </Diagram>
-                                                </BehaviorKeyframe>
-                                              </BehaviorLayer>
-                                              <ActuatorList model="nao">
-                                                <ActuatorCurve name="value" actuator="HeadYaw" mute="0" unit="-1">
-                                                  <Key frame="20" value="0.349163" />
-                                                </ActuatorCurve>
-                                                <ActuatorCurve name="value" actuator="HeadPitch" mute="0" unit="-1">
-                                                  <Key frame="20" value="-1.40867" />
-                                                </ActuatorCurve>
-                                                <ActuatorCurve name="value" actuator="LShoulderPitch" mute="0" unit="-1">
-                                                  <Key frame="20" value="89.8229" />
-                                                </ActuatorCurve>
-                                                <ActuatorCurve name="value" actuator="LShoulderRoll" mute="0" unit="-1">
-                                                  <Key frame="20" value="18.8943" />
-                                                </ActuatorCurve>
-                                                <ActuatorCurve name="value" actuator="LElbowYaw" mute="0" unit="-1">
-                                                  <Key frame="20" value="-43.5088" />
-                                                </ActuatorCurve>
-                                                <ActuatorCurve name="value" actuator="LElbowRoll" mute="0" unit="-1">
-                                                  <Key frame="20" value="-18.7185" />
-                                                </ActuatorCurve>
-                                                <ActuatorCurve name="value" actuator="LWristYaw" mute="0" unit="-1">
-                                                  <Key frame="20" value="-58.802" />
-                                                </ActuatorCurve>
-                                                <ActuatorCurve name="value" actuator="LHand" mute="0" unit="-1">
-                                                  <Key frame="20" value="0.918933" />
-                                                </ActuatorCurve>
-                                                <ActuatorCurve name="value" actuator="RShoulderPitch" mute="0" unit="-1">
-                                                  <Key frame="20" value="89.8278" />
-                                                </ActuatorCurve>
-                                                <ActuatorCurve name="value" actuator="RShoulderRoll" mute="0" unit="-1">
-                                                  <Key frame="20" value="-18.3718" />
-                                                </ActuatorCurve>
-                                                <ActuatorCurve name="value" actuator="RElbowYaw" mute="0" unit="-1">
-                                                  <Key frame="20" value="44.6466" />
-                                                </ActuatorCurve>
-                                                <ActuatorCurve name="value" actuator="RElbowRoll" mute="0" unit="-1">
-                                                  <Key frame="20" value="16.7018" />
-                                                </ActuatorCurve>
-                                                <ActuatorCurve name="value" actuator="RWristYaw" mute="0" unit="-1">
-                                                  <Key frame="20" value="55.4573" />
-                                                </ActuatorCurve>
-                                                <ActuatorCurve name="value" actuator="RHand" mute="0" unit="-1">
-                                                  <Key frame="20" value="0.918205" />
-                                                </ActuatorCurve>
-                                                <ActuatorCurve name="value" actuator="LHipYawPitch" mute="0" unit="-1">
-                                                  <Key frame="20" value="1.05221" />
-                                                </ActuatorCurve>
-                                                <ActuatorCurve name="value" actuator="LHipRoll" mute="0" unit="-1">
-                                                  <Key frame="20" value="-1.85673" />
-                                                </ActuatorCurve>
-                                                <ActuatorCurve name="value" actuator="LHipPitch" mute="0" unit="-1">
-                                                  <Key frame="20" value="3.41509" />
-                                                </ActuatorCurve>
-                                                <ActuatorCurve name="value" actuator="LKneePitch" mute="0" unit="-1">
-                                                  <Key frame="20" value="4.02469" />
-                                                </ActuatorCurve>
-                                                <ActuatorCurve name="value" actuator="LAnklePitch" mute="0" unit="-1">
-                                                  <Key frame="20" value="-5.98657" />
-                                                </ActuatorCurve>
-                                                <ActuatorCurve name="value" actuator="LAnkleRoll" mute="0" unit="-1">
-                                                  <Key frame="20" value="0.528519" />
-                                                </ActuatorCurve>
-                                                <ActuatorCurve name="value" actuator="RHipRoll" mute="0" unit="-1">
-                                                  <Key frame="20" value="0.616411" />
-                                                </ActuatorCurve>
-                                                <ActuatorCurve name="value" actuator="RHipPitch" mute="0" unit="-1">
-                                                  <Key frame="20" value="2.10614" />
-                                                </ActuatorCurve>
-                                                <ActuatorCurve name="value" actuator="RKneePitch" mute="0" unit="-1">
-                                                  <Key frame="20" value="4.81032" />
-                                                </ActuatorCurve>
-                                                <ActuatorCurve name="value" actuator="RAnklePitch" mute="0" unit="-1">
-                                                  <Key frame="20" value="-5.45084" />
-                                                </ActuatorCurve>
-                                                <ActuatorCurve name="value" actuator="RAnkleRoll" mute="0" unit="-1">
-                                                  <Key frame="20" value="-0.173507" />
-                                                </ActuatorCurve>
-                                              </ActuatorList>
-                                            </Timeline>
-                                          </Box>
-                                          <Link inputowner="19" indexofinput="2" outputowner="24" indexofoutput="4" />
-                                          <Link inputowner="24" indexofinput="2" outputowner="0" indexofoutput="2" />
-                                          <Link inputowner="0" indexofinput="3" outputowner="19" indexofoutput="4" />
-                                        </Diagram>
-                                      </BehaviorKeyframe>
-                                    </BehaviorLayer>
-                                  </Timeline>
-                                </Box>
-                                <Box name="wave above head" id="8" localization="8" tooltip="waves his arms above his head" x="875" y="507">
+                                <Box name="wave above head" id="8" localization="8" tooltip="waves his arms above his head" x="899" y="427">
                                   <bitmap>media/images/box/movement/move.png</bitmap>
                                   <script language="4">
                                     <content>
@@ -12361,6 +11947,8 @@ class MyClass(GeneratedClass):
                                 <Link inputowner="10" indexofinput="2" outputowner="2" indexofoutput="4" />
                                 <Link inputowner="0" indexofinput="4" outputowner="13" indexofoutput="4" />
                                 <Link inputowner="1" indexofinput="2" outputowner="0" indexofoutput="2" />
+                                <Link inputowner="8" indexofinput="2" outputowner="10" indexofoutput="4" />
+                                <Link inputowner="13" indexofinput="3" outputowner="8" indexofoutput="4" />
                               </Diagram>
                             </BehaviorKeyframe>
                           </BehaviorLayer>
@@ -13554,7 +13142,7 @@ class MyClass(GeneratedClass):
                         <Timeline enable="0">
                           <BehaviorLayer name="behavior_layer1">
                             <BehaviorKeyframe name="keyframe1" index="1">
-                              <Diagram scale="100">
+                              <Diagram scale="70.7107">
                                 <Box name="Text Edit" id="1" localization="8" tooltip="Send the text you entered when the input is stimulated." plugin="textedit_plugin" x="255" y="127">
                                   <bitmap>media/images/box/interaction/vocabulary.png</bitmap>
                                   <script language="4">
@@ -16611,7 +16199,7 @@ class MyClass(GeneratedClass):
                 </BehaviorLayer>
               </Timeline>
             </Box>
-            <Box name="Negative Storyline" id="6" localization="8" tooltip="This box is empty and should be used to create any box diagram you would like.&#x0A;&#x0A;To edit its diagram, double-click on it." x="587" y="321">
+            <Box name="Negative Storyline" id="6" localization="8" tooltip="This box is empty and should be used to create any box diagram you would like.&#x0A;&#x0A;To edit its diagram, double-click on it." x="717" y="322">
               <bitmap>media/images/box/box-diagram.png</bitmap>
               <script language="4">
                 <content>
@@ -17398,7 +16986,7 @@ class MyClass(GeneratedClass):
                           </BehaviorLayer>
                         </Timeline>
                       </Box>
-                      <Box name="Negative-2" id="1" localization="8" tooltip="This box is empty and should be used to create any box diagram you would like.&#x0A;&#x0A;To edit its diagram, double-click on it." x="337" y="129">
+                      <Box name="Negative-2" id="1" localization="8" tooltip="This box is empty and should be used to create any box diagram you would like.&#x0A;&#x0A;To edit its diagram, double-click on it." x="332" y="133">
                         <bitmap>media/images/box/box-diagram.png</bitmap>
                         <script language="4">
                           <content>
@@ -22299,6 +21887,999 @@ class MyClass(GeneratedClass):
                 </BehaviorLayer>
               </Timeline>
             </Box>
+            <Box name="get_emotion" id="11" localization="8" tooltip="" x="254" y="146">
+              <bitmap>media/images/box/box-diagram.png</bitmap>
+              <script language="4">
+                <content>
+                  <![CDATA[]]>
+                </content>
+              </script>
+              <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when diagram is loaded." id="1" />
+              <Input name="onStart" type="1" type_size="1" nature="2" inner="0" tooltip="Box behavior starts when a signal is received on this input." id="2" />
+              <Input name="onStop" type="1" type_size="1" nature="3" inner="0" tooltip="Box behavior stops when a signal is received on this input." id="3" />
+              <Output name="onStopped" type="3" type_size="1" nature="1" inner="0" tooltip="Signal sent when box behavior is finished." id="4" />
+              <Timeline enable="0">
+                <BehaviorLayer name="behavior_layer1">
+                  <BehaviorKeyframe name="keyframe1" index="1">
+                    <Diagram scale="59.4604">
+                      <Box name="Switch Case" id="2" localization="8" tooltip="Test input value and stimulate the output matching to this value. If there is no&#x0A;matching output, the default output (onDefault) is stimulated.&#x0A;&#x0A;You can edit a case by left double-clicking on the line. You can add a&#x0A;case by right clicking on a line and selecting &apos;Insert a row&apos;. You can delete&#x0A;a case by right clicking on a line and selecting &apos;Remove a row&apos;." plugin="dispatcher_plugin" x="649" y="37">
+                        <bitmap>media/images/box/interaction/choice.png</bitmap>
+                        <script language="4">
+                          <content>
+                            <![CDATA[# /!\ Generated content. Do not edit!
+class MyClass(GeneratedClass):
+	def __init__(self):
+		try: # disable autoBind
+		  GeneratedClass.__init__(self, False)
+		except TypeError: # if NAOqi < 1.14
+		  GeneratedClass.__init__( self )
+
+	def onInput_onStart(self, p):
+		p = self.typeConversion(p)
+		if(p == self.typeConversion("happy")):
+			self.output_1(p)
+		elif(p == self.typeConversion("great")):
+			self.output_2(p)
+		elif(p == self.typeConversion("good")):
+			self.output_3(p)
+		elif(p == self.typeConversion("ok")):
+			self.output_4(p)
+		elif(p == self.typeConversion("sad")):
+			self.output_5(p)
+		elif(p == self.typeConversion("angry")):
+			self.output_6(p)
+		else:
+			self.onDefault()
+
+	def typeConversion(self, p):
+		try:
+			p = float(p)
+			pint = int(p)
+			if( p == pint ):
+				p = pint
+		except:
+			p = str(p)
+		return p]]>
+                          </content>
+                        </script>
+                        <pluginContent>
+                          <keywords>
+                            <keyword>&quot;happy&quot;</keyword>
+                            <keyword>&quot;great&quot;</keyword>
+                            <keyword>&quot;good&quot;</keyword>
+                            <keyword>&quot;ok&quot;</keyword>
+                            <keyword>&quot;sad&quot;</keyword>
+                            <keyword>&quot;angry&quot;</keyword>
+                            <keyword></keyword>
+                          </keywords>
+                        </pluginContent>
+                        <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when diagram is loaded." id="1" />
+                        <Input name="onStart" type="0" type_size="1" nature="1" inner="0" tooltip="Value to test." id="2" />
+                        <Output name="onDefault" type="1" type_size="1" nature="2" inner="0" tooltip="If the input value does not match any value set on the box." id="3" />
+                        <Output name="output_1" type="0" type_size="1" nature="2" inner="0" tooltip="This IO has been automatically added by box. Read box tooltip for more information." id="4" />
+                        <Output name="output_2" type="0" type_size="1" nature="2" inner="0" tooltip="This IO has been automatically added by box. Read box tooltip for more information." id="5" />
+                        <Output name="output_3" type="0" type_size="1" nature="2" inner="0" tooltip="This IO has been automatically added by box. Read box tooltip for more information." id="6" />
+                        <Output name="output_4" type="0" type_size="1" nature="2" inner="0" tooltip="This IO has been automatically added by box. Read box tooltip for more information." id="7" />
+                        <Output name="output_5" type="0" type_size="1" nature="2" inner="0" tooltip="This IO has been automatically added by box. Read box tooltip for more information." id="8" />
+                        <Output name="output_6" type="0" type_size="1" nature="2" inner="0" tooltip="This IO has been automatically added by box. Read box tooltip for more information." id="9" />
+                      </Box>
+                      <Box name="positive" id="4" localization="8" tooltip="Send the text you entered when the input is stimulated." plugin="textedit_plugin" x="870" y="9">
+                        <bitmap>media/images/box/interaction/vocabulary.png</bitmap>
+                        <script language="4">
+                          <content>
+                            <![CDATA[# /!\ Generated content. Do not edit!
+class MyClass(GeneratedClass):
+	def __init__(self):
+		GeneratedClass.__init__(self)
+
+	def onInput_onStart(self):
+		self.onStopped("that makes me so happy to hear. Shall we read a story together?")]]>
+                          </content>
+                        </script>
+                        <pluginContent>
+                          <text>
+                            <![CDATA[that makes me so happy to hear. Shall we read a story together?]]>
+                          </text>
+                        </pluginContent>
+                        <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
+                        <Input name="onStart" type="1" type_size="1" nature="1" inner="0" tooltip="To send the text on the output." id="2" />
+                        <Output name="onStopped" type="3" type_size="1" nature="2" inner="0" tooltip="The text you entered." id="3" />
+                      </Box>
+                      <Box name="negative" id="5" localization="8" tooltip="Send the text you entered when the input is stimulated." plugin="textedit_plugin" x="867" y="295">
+                        <bitmap>media/images/box/interaction/vocabulary.png</bitmap>
+                        <script language="4">
+                          <content>
+                            <![CDATA[# /!\ Generated content. Do not edit!
+class MyClass(GeneratedClass):
+	def __init__(self):
+		GeneratedClass.__init__(self)
+
+	def onInput_onStart(self):
+		self.onStopped("im sorry to hear that. lets make today the best day ever by starting with a story")]]>
+                          </content>
+                        </script>
+                        <pluginContent>
+                          <text>
+                            <![CDATA[im sorry to hear that. lets make today the best day ever by starting with a story]]>
+                          </text>
+                        </pluginContent>
+                        <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
+                        <Input name="onStart" type="1" type_size="1" nature="1" inner="0" tooltip="To send the text on the output." id="2" />
+                        <Output name="onStopped" type="3" type_size="1" nature="2" inner="0" tooltip="The text you entered." id="3" />
+                      </Box>
+                      <Box name="neutral" id="7" localization="8" tooltip="Send the text you entered when the input is stimulated." plugin="textedit_plugin" x="869" y="141">
+                        <bitmap>media/images/box/interaction/vocabulary.png</bitmap>
+                        <script language="4">
+                          <content>
+                            <![CDATA[# /!\ Generated content. Do not edit!
+class MyClass(GeneratedClass):
+	def __init__(self):
+		GeneratedClass.__init__(self)
+
+	def onInput_onStart(self):
+		self.onStopped("well i hope today becomes your best day ever! shall we read a story together?")]]>
+                          </content>
+                        </script>
+                        <pluginContent>
+                          <text>
+                            <![CDATA[well i hope today becomes your best day ever! shall we read a story together?]]>
+                          </text>
+                        </pluginContent>
+                        <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
+                        <Input name="onStart" type="1" type_size="1" nature="1" inner="0" tooltip="To send the text on the output." id="2" />
+                        <Output name="onStopped" type="3" type_size="1" nature="2" inner="0" tooltip="The text you entered." id="3" />
+                      </Box>
+                      <Box name="Say Text" id="3" localization="8" tooltip="Say the text received on its input." x="341" y="21">
+                        <bitmap>media/images/box/interaction/say.png</bitmap>
+                        <script language="4">
+                          <content>
+                            <![CDATA[import time
+
+class MyClass(GeneratedClass):
+    def __init__(self):
+        GeneratedClass.__init__(self, False)
+
+    def onLoad(self):
+        self.tts = self.session().service('ALTextToSpeech')
+        self.ttsStop = self.session().service('ALTextToSpeech') #Create another service as wait is blocking if audioout is remote
+        self.bIsRunning = False
+        self.ids = []
+
+    def onUnload(self):
+        for id in self.ids:
+            try:
+                self.ttsStop.stop(id)
+            except:
+                pass
+        while( self.bIsRunning ):
+            time.sleep( 0.2 )
+
+    def onInput_onStart(self, p):
+        self.bIsRunning = True
+        try:
+            sentence = "\RSPD="+ str( self.getParameter("Speed (%)") ) + "\ "
+            sentence += "\VCT="+ str( self.getParameter("Voice shaping (%)") ) + "\ "
+            sentence += str(p)
+            sentence +=  "\RST\ "
+            id = self.tts.pCall("say",str(sentence))
+            self.ids.append(id)
+            self.tts.wait(id)
+        finally:
+            try:
+                self.ids.remove(id)
+            except:
+                pass
+            if( self.ids == [] ):
+                self.onStopped() # activate output of the box
+                self.bIsRunning = False
+
+    def onInput_onStop(self):
+        self.onUnload()]]>
+                          </content>
+                        </script>
+                        <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
+                        <Input name="onStart" type="3" type_size="1" nature="2" inner="0" tooltip="Box behavior starts when a signal is received on this Input." id="2" />
+                        <Input name="onStop" type="1" type_size="1" nature="3" inner="0" tooltip="Box behavior stops when a signal is received on this Input." id="3" />
+                        <Output name="onStopped" type="1" type_size="1" nature="1" inner="0" tooltip="Signal sent when Box behavior is finished." id="4" />
+                        <Parameter name="Voice shaping (%)" inherits_from_parent="1" content_type="1" value="100" default_value="100" min="50" max="150" tooltip='Used to modify at runtime the voice feature (tone, speed). In a slighty&#x0A;different way than pitch and speed, it gives a kind of &quot;gender or age&#x0A;modification&quot; effect.&#x0A;&#x0A;For instance, a quite good male derivation of female voice can be&#x0A;obtained setting this parameter to 78%.&#x0A;&#x0A;Note: For a better effect, you can compensate this parameter with the&#x0A;speed parameter. For example, if you want to decrease by 20% the voice&#x0A;shaping, you will have to increase by 20% the speed to keep a constant&#x0A;average speed.' id="5" />
+                        <Parameter name="Speed (%)" inherits_from_parent="1" content_type="1" value="80" default_value="100" min="50" max="200" tooltip="Changes the speed of the voice.&#x0A;&#x0A;Note: For a better effect, you can compensate this parameter with the voice&#x0A;shaping parameter. For example, if you want to increase by 20% the speed, you&#x0A;will have to decrease by 20% the voice shaping to keep a constant average&#x0A;speed." id="6" />
+                        <Resource name="Speech" type="Lock" timeout="0" />
+                      </Box>
+                      <Box name="Text Edit" id="6" localization="8" tooltip="Send the text you entered when the input is stimulated." plugin="textedit_plugin" x="54" y="25">
+                        <bitmap>media/images/box/interaction/vocabulary.png</bitmap>
+                        <script language="4">
+                          <content>
+                            <![CDATA[# /!\ Generated content. Do not edit!
+class MyClass(GeneratedClass):
+	def __init__(self):
+		GeneratedClass.__init__(self)
+
+	def onInput_onStart(self):
+		self.onStopped("How are you feeling today?")]]>
+                          </content>
+                        </script>
+                        <pluginContent>
+                          <text>
+                            <![CDATA[How are you feeling today?]]>
+                          </text>
+                        </pluginContent>
+                        <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
+                        <Input name="onStart" type="1" type_size="1" nature="1" inner="0" tooltip="To send the text on the output." id="2" />
+                        <Output name="onStopped" type="3" type_size="1" nature="2" inner="0" tooltip="The text you entered." id="3" />
+                      </Box>
+                      <Box name="Speech Reco." id="1" localization="8" tooltip="Recognize a word from a list of words set in the box parameters.&#x0A;&#x0A;V1.1.0&#x0A;" x="476" y="55">
+                        <bitmap>media/images/box/interaction/ear.png</bitmap>
+                        <script language="4">
+                          <content>
+                            <![CDATA[
+
+class MyClass(GeneratedClass):
+    def __init__(self):
+        GeneratedClass.__init__(self, False)
+
+    def onLoad(self):
+        try:
+            self.asr = self.session().service("ALSpeechRecognition")
+        except Exception as e:
+            self.asr = None
+            self.logger.error(e)
+        self.memory = self.session().service("ALMemory")
+        from threading import Lock
+        self.bIsRunning = False
+        self.mutex = Lock()
+        self.hasPushed = False
+        self.hasSubscribed = False
+        self.BIND_PYTHON(self.getName(), "onWordRecognized")
+
+    def onUnload(self):
+        from threading import Lock
+        self.mutex.acquire()
+        try:
+            if (self.bIsRunning):
+                if (self.hasSubscribed):
+                    self.memory.unsubscribeToEvent("WordRecognized", self.getName())
+                if (self.hasPushed and self.asr):
+                    self.asr.popContexts()
+        except RuntimeError, e:
+            self.mutex.release()
+            raise e
+        self.bIsRunning = False;
+        self.mutex.release()
+
+    def onInput_onStart(self):
+        from threading import Lock
+        self.mutex.acquire()
+        if(self.bIsRunning):
+            self.mutex.release()
+            return
+        self.bIsRunning = True
+        try:
+            if self.asr:
+                self.asr.pushContexts()
+            self.hasPushed = True
+            if self.asr:
+                self.asr.setVocabulary( self.getParameter("Word list").split(';'), self.getParameter("Enable word spotting") )
+            self.memory.subscribeToEvent("WordRecognized", self.getName(), "onWordRecognized")
+            self.hasSubscribed = True
+        except RuntimeError, e:
+            self.mutex.release()
+            self.onUnload()
+            raise e
+        self.mutex.release()
+
+    def onInput_onStop(self):
+        if( self.bIsRunning ):
+            self.onUnload()
+            self.onStopped()
+
+    def onWordRecognized(self, key, value, message):
+        if(len(value) > 1 and value[1] >= self.getParameter("Confidence threshold (%)")/100.):
+            self.wordRecognized(value[0]) #~ activate output of the box
+        else:
+            self.onNothing()]]>
+                          </content>
+                        </script>
+                        <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when diagram is loaded." id="1" />
+                        <Input name="onStart" type="1" type_size="1" nature="2" inner="0" tooltip="Box behavior starts when a signal is received on this input." id="2" />
+                        <Input name="onStop" type="1" type_size="1" nature="3" inner="0" tooltip="Box behavior stops when a signal is received on this input." id="3" />
+                        <Output name="onStopped" type="1" type_size="1" nature="1" inner="0" tooltip="Signal sent when box behavior is finished." id="4" />
+                        <Output name="wordRecognized" type="3" type_size="1" nature="2" inner="0" tooltip="Word recognized with a confidence higher than the threshold set in the box parameters." id="5" />
+                        <Output name="onNothing" type="1" type_size="1" nature="2" inner="0" tooltip="Nothing has been understood." id="6" />
+                        <Parameter name="Word list" inherits_from_parent="0" content_type="3" value="happy;great;good;ok;sad;angry" default_value="yes;no" custom_choice="0" tooltip="Try to recognize a word from a list of words set in the box parameters." id="7" />
+                        <Parameter name="Confidence threshold (%)" inherits_from_parent="0" content_type="1" value="30" default_value="30" min="0" max="100" tooltip="If the confidence associated with the word recognized is below this threshold, the robot will consider that it is not recognized." id="8" />
+                        <Parameter name="Enable word spotting" inherits_from_parent="0" content_type="0" value="0" default_value="0" tooltip="If this option is not activated the robot will only understand exact expressions. If it is, he will spot the exact expressions even in the middle of a sentence.&#x0A;&#x0A;!!Warning!! This option is only available with the speech recognition module using Nuance (ie in Atom version of the robot)." id="9" />
+                        <Resource name="Speech recognition" type="Lock" timeout="0" />
+                      </Box>
+                      <Box name="positive (1)" id="10" localization="8" tooltip="Send the text you entered when the input is stimulated." plugin="textedit_plugin" x="1216" y="17">
+                        <bitmap>media/images/box/interaction/vocabulary.png</bitmap>
+                        <script language="4">
+                          <content>
+                            <![CDATA[# /!\ Generated content. Do not edit!
+class MyClass(GeneratedClass):
+	def __init__(self):
+		GeneratedClass.__init__(self)
+
+	def onInput_onStart(self):
+		self.onStopped("positive")]]>
+                          </content>
+                        </script>
+                        <pluginContent>
+                          <text>
+                            <![CDATA[positive]]>
+                          </text>
+                        </pluginContent>
+                        <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
+                        <Input name="onStart" type="1" type_size="1" nature="1" inner="0" tooltip="To send the text on the output." id="2" />
+                        <Output name="onStopped" type="3" type_size="1" nature="2" inner="0" tooltip="The text you entered." id="3" />
+                      </Box>
+                      <Box name="neutral (1)" id="11" localization="8" tooltip="Send the text you entered when the input is stimulated." plugin="textedit_plugin" x="1214" y="152">
+                        <bitmap>media/images/box/interaction/vocabulary.png</bitmap>
+                        <script language="4">
+                          <content>
+                            <![CDATA[# /!\ Generated content. Do not edit!
+class MyClass(GeneratedClass):
+	def __init__(self):
+		GeneratedClass.__init__(self)
+
+	def onInput_onStart(self):
+		self.onStopped("neutral")]]>
+                          </content>
+                        </script>
+                        <pluginContent>
+                          <text>
+                            <![CDATA[neutral]]>
+                          </text>
+                        </pluginContent>
+                        <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
+                        <Input name="onStart" type="1" type_size="1" nature="1" inner="0" tooltip="To send the text on the output." id="2" />
+                        <Output name="onStopped" type="3" type_size="1" nature="2" inner="0" tooltip="The text you entered." id="3" />
+                      </Box>
+                      <Box name="negative (1)" id="12" localization="8" tooltip="Send the text you entered when the input is stimulated." plugin="textedit_plugin" x="1217" y="302">
+                        <bitmap>media/images/box/interaction/vocabulary.png</bitmap>
+                        <script language="4">
+                          <content>
+                            <![CDATA[# /!\ Generated content. Do not edit!
+class MyClass(GeneratedClass):
+	def __init__(self):
+		GeneratedClass.__init__(self)
+
+	def onInput_onStart(self):
+		self.onStopped("negative")]]>
+                          </content>
+                        </script>
+                        <pluginContent>
+                          <text>
+                            <![CDATA[negative]]>
+                          </text>
+                        </pluginContent>
+                        <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
+                        <Input name="onStart" type="1" type_size="1" nature="1" inner="0" tooltip="To send the text on the output." id="2" />
+                        <Output name="onStopped" type="3" type_size="1" nature="2" inner="0" tooltip="The text you entered." id="3" />
+                      </Box>
+                      <Box name="Get Mood" id="15" localization="8" tooltip='This box returns the focused user&apos;s emotional reaction during the next few seconds after this call.&#x0A;Values can be:&#x0A;- &quot;positive&quot;&#x0A;- &quot;neutral&quot;&#x0A;- &quot;negative&quot;&#x0A;- &quot;unknown&quot;&#x0A;&#x0A;The parameter &quot;Event label&quot; is the name of the event you want to analyse with user&apos;s mood information.&#x0A;For example: &quot;joke/toto&quot;&#x0A;&#x0A;If the parameter &quot;Send to cloud&quot; is checked, this box will automatically send the output to cloud, tagged with the label given above.&#x0A;&#x0A;[WARNING] ALMood must have ALAutonomousLife enabled to function' x="1132" y="543">
+                        <bitmap>media/images/box/interaction/mood.png</bitmap>
+                        <script language="4">
+                          <content>
+                            <![CDATA[import time
+class MyClass(GeneratedClass):
+    def __init__(self):
+        GeneratedClass.__init__(self)
+
+    def onLoad(self):
+        try:
+            self.mood = self.session().service("ALMood")
+        except Exception as e:
+            raise RuntimeError(str(e) + "Make sure you're not connected to a virtual robot." )
+        try:
+            self.appsAnalytics = self.session().service("ALAppsAnalytics")
+            self.appsAnalyticsPresent = True
+        except:
+            self.appsAnalyticsPresent = False
+
+    def onUnload(self):
+        pass
+
+    def onInput_onStart(self):
+        emotion_list=[]
+        emotions = ["positive", "negative", "neutral"]
+        positive_counter=0
+        negative_counter=0
+        neutral_counter=0
+
+
+        while True:
+            reaction = self.mood.getEmotionalReaction()
+            if reaction == "positive":
+                positive_counter+=1
+            elif reaction == "negative":
+                negative_counter+=1
+            elif reaction == "neutral":
+                neutral_counter+=1
+            emotion_list.append(reaction)
+            time.sleep(0.2)
+
+            if positive_counter > 3:
+                emotion="positive"
+                break
+            if neutral_counter > 3:
+                emotion="neutral"
+                break
+            if negative_counter > 3:
+                emotion="negative"
+                break
+
+
+        self.onStopped(emotion)
+
+
+        if self.getParameter("Send to cloud"):
+            if self.appsAnalyticsPresent:
+                self.appsAnalytics.push_mood(self.getParameter("Event label"),emotion)
+            else:
+                print "ALAppsAnalytics is not present on the robot."
+        moodSubscribers = self.mood.getSubscribersInfo()
+        if reaction == "unknown":
+            if not any(['Active' in sub for sub in moodSubscribers]):
+                    self.logger.warning("ALMood is not in Active mode. The emotional data may not be sufficient. Use the Preload Mood box for best performance.")
+
+    def onInput_onStop(self):
+        pass]]>
+                          </content>
+                        </script>
+                        <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when diagram is loaded." id="1" />
+                        <Input name="onStart" type="1" type_size="1" nature="2" inner="0" tooltip="A mood scope starts when a signal is received on this input." id="2" />
+                        <Input name="onStop" type="1" type_size="1" nature="3" inner="0" tooltip="" id="3" />
+                        <Output name="onStopped" type="3" type_size="1" nature="1" inner="0" tooltip='Returns the emotional reaction found after a few seconds.&#x0A;Values can be:&#x0A;- &quot;positive&quot;&#x0A;- &quot;neutral&quot;&#x0A;- &quot;negative&quot;&#x0A;- &quot;unknown&quot;&#x0A;&#x0A;' id="4" />
+                        <Parameter name="Event label" inherits_from_parent="0" content_type="3" value="initial_emotion" default_value="joke_1" custom_choice="0" tooltip="Label of the event you want to analyse with user mood information." id="5" />
+                        <Parameter name="Send to cloud" inherits_from_parent="0" content_type="0" value="0" default_value="0" tooltip="If checked, this box will automatically send the output to cloud, tagged with the label given above." id="6" />
+                      </Box>
+                      <Box name="emotion_validator" id="16" localization="8" tooltip="" x="1634" y="474">
+                        <bitmap>media/images/box/box-python-script.png</bitmap>
+                        <script language="4">
+                          <content>
+                            <![CDATA[
+class MyClass(GeneratedClass):
+    def __init__(self):
+        GeneratedClass.__init__(self)
+
+
+    def onLoad(self):
+        #put initialization code here
+        pass
+
+    def onUnload(self):
+        #put clean-up code here
+        pass
+
+    def onInput_onStart(self):
+        # -- finding the saddest emotion---#
+        # Might need to tune the validation logic, maybe more weighting to facial
+
+        if self.verbalEmot < self.facialEmot:
+            self.logger.info("Validated emotion: " + self.verbalIn)
+            self.onStopped(self.verbalIn)    # verbal detects sadder
+        elif self.verbalEmot > self.facialEmot:
+            self.onStopped(self.facialIn)    #facial detects sadder
+            self.logger.info("Validated emotion: " + self.facialIn)
+        else:
+            self.onStopped(self.verbalIn) #they are the same
+            self.logger.info("Validated emotion: " + self.verbalIn)
+
+
+
+    def str2int(self, value):
+        if value == "positive":
+            return 3
+        elif value == "neutral":
+            return 2
+        elif value == "negative":
+            return 1
+
+    def onInput_onStop(self):
+        self.onUnload() #it is recommended to reuse the clean-up as the box is stopped
+        self.onStopped() #activate the output of the box
+
+    def onInput_verbalEmotion(self, verbalIn):
+        self.verbalEmot=self.str2int(verbalIn)
+        self.verbalIn = verbalIn
+        self.logger.info(verbalIn)
+
+
+    def onInput_facialEmotion(self, facialIn):
+        self.facialEmot=self.str2int(facialIn)
+        self.facialIn = facialIn
+        self.logger.info(facialIn)
+
+        pass]]>
+                          </content>
+                        </script>
+                        <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when diagram is loaded." id="1" />
+                        <Input name="onStart" type="1" type_size="1" nature="2" inner="0" tooltip="Box behavior starts when a signal is received on this input." id="2" />
+                        <Input name="onStop" type="1" type_size="1" nature="3" inner="0" tooltip="Box behavior stops when a signal is received on this input." id="3" />
+                        <Input name="verbalEmotion" type="3" type_size="1" nature="2" inner="0" tooltip="" id="4" />
+                        <Input name="facialEmotion" type="3" type_size="1" nature="2" inner="0" tooltip="" id="5" />
+                        <Output name="onStopped" type="3" type_size="1" nature="1" inner="0" tooltip="Signal sent when box behavior is finished." id="6" />
+                      </Box>
+                      <Box name="Wait For Signals" id="17" localization="8" tooltip="Wait for both inputs to be stimulated before stimulating its output." x="1335" y="439">
+                        <bitmap>media/images/box/wait.png</bitmap>
+                        <script language="4">
+                          <content>
+                            <![CDATA[class MyClass(GeneratedClass):
+    def __init__(self):
+        GeneratedClass.__init__(self, False)
+
+    def onLoad(self):
+        self.ok = [False]*2
+
+    def onUnload(self):
+        #puts code for box cleanup here
+        ""
+
+    def onStart(self, nInput):
+        self.ok[nInput-1] = True
+        bOutput = True
+        for bOk in self.ok:
+            bOutput = bOutput and bOk
+        if( bOutput ):
+            self.ok = [False]*2
+            self.signalsReceived()
+
+    def onInput_signal1(self):
+        self.onStart(1)
+
+    def onInput_signal2(self):
+        self.onStart(2)]]>
+                          </content>
+                        </script>
+                        <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
+                        <Input name="signal1" type="1" type_size="1" nature="1" inner="0" tooltip="First signal to wait." id="2" />
+                        <Input name="signal2" type="1" type_size="1" nature="1" inner="0" tooltip="Second signal to wait." id="3" />
+                        <Output name="signalsReceived" type="1" type_size="1" nature="2" inner="0" tooltip="Signal sent when both inputs have been stimulated." id="4" />
+                      </Box>
+                      <Box name="Say Text (3)" id="18" localization="8" tooltip="Say the text received on its input." x="1767" y="50">
+                        <bitmap>media/images/box/interaction/say.png</bitmap>
+                        <script language="4">
+                          <content>
+                            <![CDATA[import time
+
+class MyClass(GeneratedClass):
+    def __init__(self):
+        GeneratedClass.__init__(self, False)
+
+    def onLoad(self):
+        self.tts = self.session().service('ALTextToSpeech')
+        self.ttsStop = self.session().service('ALTextToSpeech') #Create another service as wait is blocking if audioout is remote
+        self.bIsRunning = False
+        self.ids = []
+
+    def onUnload(self):
+        for id in self.ids:
+            try:
+                self.ttsStop.stop(id)
+            except:
+                pass
+        while( self.bIsRunning ):
+            time.sleep( 0.2 )
+
+    def onInput_onStart(self, p):
+        self.bIsRunning = True
+        try:
+            sentence = "\RSPD="+ str( self.getParameter("Speed (%)") ) + "\ "
+            sentence += "\VCT="+ str( self.getParameter("Voice shaping (%)") ) + "\ "
+            sentence += str(p)
+            sentence +=  "\RST\ "
+            id = self.tts.pCall("say",str(sentence))
+            self.ids.append(id)
+            self.tts.wait(id)
+        finally:
+            try:
+                self.ids.remove(id)
+            except:
+                pass
+            if( self.ids == [] ):
+                self.onStopped() # activate output of the box
+                self.bIsRunning = False
+
+    def onInput_onStop(self):
+        self.onUnload()]]>
+                          </content>
+                        </script>
+                        <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
+                        <Input name="onStart" type="3" type_size="1" nature="2" inner="0" tooltip="Box behavior starts when a signal is received on this Input." id="2" />
+                        <Input name="onStop" type="1" type_size="1" nature="3" inner="0" tooltip="Box behavior stops when a signal is received on this Input." id="3" />
+                        <Output name="onStopped" type="1" type_size="1" nature="1" inner="0" tooltip="Signal sent when Box behavior is finished." id="4" />
+                        <Parameter name="Voice shaping (%)" inherits_from_parent="1" content_type="1" value="100" default_value="100" min="50" max="150" tooltip='Used to modify at runtime the voice feature (tone, speed). In a slighty&#x0A;different way than pitch and speed, it gives a kind of &quot;gender or age&#x0A;modification&quot; effect.&#x0A;&#x0A;For instance, a quite good male derivation of female voice can be&#x0A;obtained setting this parameter to 78%.&#x0A;&#x0A;Note: For a better effect, you can compensate this parameter with the&#x0A;speed parameter. For example, if you want to decrease by 20% the voice&#x0A;shaping, you will have to increase by 20% the speed to keep a constant&#x0A;average speed.' id="5" />
+                        <Parameter name="Speed (%)" inherits_from_parent="1" content_type="1" value="80" default_value="100" min="50" max="200" tooltip="Changes the speed of the voice.&#x0A;&#x0A;Note: For a better effect, you can compensate this parameter with the voice&#x0A;shaping parameter. For example, if you want to increase by 20% the speed, you&#x0A;will have to decrease by 20% the voice shaping to keep a constant average&#x0A;speed." id="6" />
+                        <Resource name="Speech" type="Lock" timeout="0" />
+                      </Box>
+                      <Box name="Say Text (1)" id="8" localization="8" tooltip="Say the text received on its input." x="1128" y="427">
+                        <bitmap>media/images/box/interaction/say.png</bitmap>
+                        <script language="4">
+                          <content>
+                            <![CDATA[import time
+
+class MyClass(GeneratedClass):
+    def __init__(self):
+        GeneratedClass.__init__(self, False)
+
+    def onLoad(self):
+        self.tts = self.session().service('ALTextToSpeech')
+        self.ttsStop = self.session().service('ALTextToSpeech') #Create another service as wait is blocking if audioout is remote
+        self.bIsRunning = False
+        self.ids = []
+
+    def onUnload(self):
+        for id in self.ids:
+            try:
+                self.ttsStop.stop(id)
+            except:
+                pass
+        while( self.bIsRunning ):
+            time.sleep( 0.2 )
+
+    def onInput_onStart(self, p):
+        self.bIsRunning = True
+        try:
+            sentence = "\RSPD="+ str( self.getParameter("Speed (%)") ) + "\ "
+            sentence += "\VCT="+ str( self.getParameter("Voice shaping (%)") ) + "\ "
+            sentence += str(p)
+            sentence +=  "\RST\ "
+            id = self.tts.pCall("say",str(sentence))
+            self.ids.append(id)
+            self.tts.wait(id)
+        finally:
+            try:
+                self.ids.remove(id)
+            except:
+                pass
+            if( self.ids == [] ):
+                self.onStopped() # activate output of the box
+                self.bIsRunning = False
+
+    def onInput_onStop(self):
+        self.onUnload()]]>
+                          </content>
+                        </script>
+                        <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
+                        <Input name="onStart" type="3" type_size="1" nature="2" inner="0" tooltip="Box behavior starts when a signal is received on this Input." id="2" />
+                        <Input name="onStop" type="1" type_size="1" nature="3" inner="0" tooltip="Box behavior stops when a signal is received on this Input." id="3" />
+                        <Output name="onStopped" type="1" type_size="1" nature="1" inner="0" tooltip="Signal sent when Box behavior is finished." id="4" />
+                        <Parameter name="Voice shaping (%)" inherits_from_parent="1" content_type="1" value="100" default_value="100" min="50" max="150" tooltip='Used to modify at runtime the voice feature (tone, speed). In a slighty&#x0A;different way than pitch and speed, it gives a kind of &quot;gender or age&#x0A;modification&quot; effect.&#x0A;&#x0A;For instance, a quite good male derivation of female voice can be&#x0A;obtained setting this parameter to 78%.&#x0A;&#x0A;Note: For a better effect, you can compensate this parameter with the&#x0A;speed parameter. For example, if you want to decrease by 20% the voice&#x0A;shaping, you will have to increase by 20% the speed to keep a constant&#x0A;average speed.' id="5" />
+                        <Parameter name="Speed (%)" inherits_from_parent="1" content_type="1" value="80" default_value="100" min="50" max="200" tooltip="Changes the speed of the voice.&#x0A;&#x0A;Note: For a better effect, you can compensate this parameter with the voice&#x0A;shaping parameter. For example, if you want to increase by 20% the speed, you&#x0A;will have to decrease by 20% the voice shaping to keep a constant average&#x0A;speed." id="6" />
+                        <Resource name="Speech" type="Lock" timeout="0" />
+                      </Box>
+                      <Link inputowner="4" indexofinput="2" outputowner="2" indexofoutput="4" />
+                      <Link inputowner="4" indexofinput="2" outputowner="2" indexofoutput="5" />
+                      <Link inputowner="7" indexofinput="2" outputowner="2" indexofoutput="6" />
+                      <Link inputowner="7" indexofinput="2" outputowner="2" indexofoutput="7" />
+                      <Link inputowner="5" indexofinput="2" outputowner="2" indexofoutput="8" />
+                      <Link inputowner="5" indexofinput="2" outputowner="2" indexofoutput="9" />
+                      <Link inputowner="6" indexofinput="2" outputowner="0" indexofoutput="2" />
+                      <Link inputowner="12" indexofinput="2" outputowner="5" indexofoutput="3" />
+                      <Link inputowner="1" indexofinput="2" outputowner="3" indexofoutput="4" />
+                      <Link inputowner="3" indexofinput="2" outputowner="6" indexofoutput="3" />
+                      <Link inputowner="15" indexofinput="2" outputowner="0" indexofoutput="2" />
+                      <Link inputowner="1" indexofinput="3" outputowner="1" indexofoutput="5" />
+                      <Link inputowner="17" indexofinput="3" outputowner="15" indexofoutput="4" />
+                      <Link inputowner="16" indexofinput="2" outputowner="17" indexofoutput="4" />
+                      <Link inputowner="11" indexofinput="2" outputowner="7" indexofoutput="3" />
+                      <Link inputowner="10" indexofinput="2" outputowner="4" indexofoutput="3" />
+                      <Link inputowner="18" indexofinput="2" outputowner="16" indexofoutput="6" />
+                      <Link inputowner="17" indexofinput="2" outputowner="8" indexofoutput="4" />
+                      <Link inputowner="2" indexofinput="2" outputowner="1" indexofoutput="5" />
+                      <Link inputowner="8" indexofinput="2" outputowner="5" indexofoutput="3" />
+                      <Link inputowner="8" indexofinput="2" outputowner="7" indexofoutput="3" />
+                      <Link inputowner="8" indexofinput="2" outputowner="4" indexofoutput="3" />
+                      <Link inputowner="16" indexofinput="4" outputowner="11" indexofoutput="3" />
+                      <Link inputowner="16" indexofinput="4" outputowner="12" indexofoutput="3" />
+                      <Link inputowner="16" indexofinput="4" outputowner="10" indexofoutput="3" />
+                      <Link inputowner="16" indexofinput="5" outputowner="15" indexofoutput="4" />
+                      <Link inputowner="0" indexofinput="4" outputowner="16" indexofoutput="6" />
+                    </Diagram>
+                  </BehaviorKeyframe>
+                </BehaviorLayer>
+              </Timeline>
+            </Box>
+            <Box name="WakeUp" id="14" localization="8" tooltip="" x="119" y="146">
+              <bitmap>media/images/box/box-diagram.png</bitmap>
+              <script language="4">
+                <content>
+                  <![CDATA[]]>
+                </content>
+              </script>
+              <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when diagram is loaded." id="1" />
+              <Input name="onStart" type="1" type_size="1" nature="2" inner="0" tooltip="Box behavior starts when a signal is received on this input." id="2" />
+              <Input name="onStop" type="1" type_size="1" nature="3" inner="0" tooltip="Box behavior stops when a signal is received on this input." id="3" />
+              <Output name="onStopped" type="1" type_size="1" nature="1" inner="0" tooltip="Signal sent when box behavior is finished." id="4" />
+              <Timeline enable="0">
+                <BehaviorLayer name="behavior_layer1">
+                  <BehaviorKeyframe name="keyframe1" index="1">
+                    <Diagram>
+                      <Box name="Say Text" id="11" localization="8" tooltip="Say the text received on its input." x="510" y="78">
+                        <bitmap>media/images/box/interaction/say.png</bitmap>
+                        <script language="4">
+                          <content>
+                            <![CDATA[import time
+
+class MyClass(GeneratedClass):
+    def __init__(self):
+        GeneratedClass.__init__(self, False)
+
+    def onLoad(self):
+        self.tts = self.session().service('ALTextToSpeech')
+        self.ttsStop = self.session().service('ALTextToSpeech') #Create another service as wait is blocking if audioout is remote
+        self.bIsRunning = False
+        self.ids = []
+
+    def onUnload(self):
+        for id in self.ids:
+            try:
+                self.ttsStop.stop(id)
+            except:
+                pass
+        while( self.bIsRunning ):
+            time.sleep( 0.2 )
+
+    def onInput_onStart(self, p):
+        self.bIsRunning = True
+        try:
+            sentence = "\RSPD="+ str( self.getParameter("Speed (%)") ) + "\ "
+            sentence += "\VCT="+ str( self.getParameter("Voice shaping (%)") ) + "\ "
+            sentence += str(p)
+            sentence +=  "\RST\ "
+            id = self.tts.pCall("say",str(sentence))
+            self.ids.append(id)
+            self.tts.wait(id)
+        finally:
+            try:
+                self.ids.remove(id)
+            except:
+                pass
+            if( self.ids == [] ):
+                self.onStopped() # activate output of the box
+                self.bIsRunning = False
+
+    def onInput_onStop(self):
+        self.onUnload()]]>
+                          </content>
+                        </script>
+                        <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
+                        <Input name="onStart" type="3" type_size="1" nature="2" inner="0" tooltip="Box behavior starts when a signal is received on this Input." id="2" />
+                        <Input name="onStop" type="1" type_size="1" nature="3" inner="0" tooltip="Box behavior stops when a signal is received on this Input." id="3" />
+                        <Output name="onStopped" type="1" type_size="1" nature="1" inner="0" tooltip="Signal sent when Box behavior is finished." id="4" />
+                        <Parameter name="Voice shaping (%)" inherits_from_parent="1" content_type="1" value="100" default_value="100" min="50" max="150" tooltip='Used to modify at runtime the voice feature (tone, speed). In a slighty&#x0A;different way than pitch and speed, it gives a kind of &quot;gender or age&#x0A;modification&quot; effect.&#x0A;&#x0A;For instance, a quite good male derivation of female voice can be&#x0A;obtained setting this parameter to 78%.&#x0A;&#x0A;Note: For a better effect, you can compensate this parameter with the&#x0A;speed parameter. For example, if you want to decrease by 20% the voice&#x0A;shaping, you will have to increase by 20% the speed to keep a constant&#x0A;average speed.' id="5" />
+                        <Parameter name="Speed (%)" inherits_from_parent="1" content_type="1" value="80" default_value="100" min="50" max="200" tooltip="Changes the speed of the voice.&#x0A;&#x0A;Note: For a better effect, you can compensate this parameter with the voice&#x0A;shaping parameter. For example, if you want to increase by 20% the speed, you&#x0A;will have to decrease by 20% the voice shaping to keep a constant average&#x0A;speed." id="6" />
+                        <Resource name="Speech" type="Lock" timeout="0" />
+                      </Box>
+                      <Box name="Text Edit" id="13" localization="8" tooltip="Send the text you entered when the input is stimulated." plugin="textedit_plugin" x="245" y="76">
+                        <bitmap>media/images/box/interaction/vocabulary.png</bitmap>
+                        <script language="4">
+                          <content>
+                            <![CDATA[# /!\ Generated content. Do not edit!
+class MyClass(GeneratedClass):
+	def __init__(self):
+		GeneratedClass.__init__(self)
+
+	def onInput_onStart(self):
+		self.onStopped("Hi, I am nao. Im here to read you a story, lets get started!")]]>
+                          </content>
+                        </script>
+                        <pluginContent>
+                          <text>
+                            <![CDATA[Hi, I am nao. Im here to read you a story, lets get started!]]>
+                          </text>
+                        </pluginContent>
+                        <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
+                        <Input name="onStart" type="1" type_size="1" nature="1" inner="0" tooltip="To send the text on the output." id="2" />
+                        <Output name="onStopped" type="3" type_size="1" nature="2" inner="0" tooltip="The text you entered." id="3" />
+                      </Box>
+                      <Box name="Tactile Head" id="1" localization="8" tooltip="Detect touch on head tactile sensor." x="93" y="62">
+                        <bitmap>media/images/box/sensors/tactileHead.png</bitmap>
+                        <script language="4">
+                          <content>
+                            <![CDATA[class MyClass(GeneratedClass):
+    def __init__(self):
+        GeneratedClass.__init__(self, False)
+
+    def onLoad(self):
+        self.bIsRunning = False
+
+    def onUnload(self):
+        self.bIsRunning = False
+
+    def onInput_onStart(self):
+        self.bIsRunning = True
+
+    def onInput_onStop(self):
+        if( self.bIsRunning ):
+            self.onUnload() #~ it is usually a good idea to call onUnload of this box in a onStop method, as the code written in onUnload is used to finish the working of the box as well
+            self.onStopped() #~ activate output of the box
+        pass]]>
+                          </content>
+                        </script>
+                        <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when diagram is loaded." id="1" />
+                        <Input name="onStart" type="1" type_size="1" nature="2" inner="0" tooltip="Box behavior starts when a signal is received on this input." id="2" />
+                        <Input name="onStop" type="1" type_size="1" nature="3" inner="0" tooltip="Box behavior stops when a signal is received on this input." id="3" />
+                        <Input name="FrontTactilTouched" type="0" type_size="1" nature="4" stm_value_name="FrontTactilTouched" inner="1" tooltip="Connected to ALMemory. Will be stimulated every time the value subscribed to changes, respecting the refresh period." id="4" />
+                        <Input name="MiddleTactilTouched" type="0" type_size="1" nature="4" stm_value_name="MiddleTactilTouched" inner="1" tooltip="Connected to ALMemory. Will be stimulated every time the value subscribed to changes, respecting the refresh period." id="5" />
+                        <Input name="RearTactilTouched" type="0" type_size="1" nature="4" stm_value_name="RearTactilTouched" inner="1" tooltip="Connected to ALMemory. Will be stimulated every time the value subscribed to changes, respecting the refresh period." id="6" />
+                        <Output name="onStopped" type="1" type_size="1" nature="1" inner="0" tooltip="Signal sent when box behavior is stopped." id="7" />
+                        <Output name="frontTouched" type="1" type_size="1" nature="2" inner="0" tooltip="The front tactile head sensor was touched." id="8" />
+                        <Output name="middleTouched" type="1" type_size="1" nature="2" inner="0" tooltip="The middle tactile head sensor was touched." id="9" />
+                        <Output name="rearTouched" type="1" type_size="1" nature="2" inner="0" tooltip="The rear tactile head sensor was touched." id="10" />
+                        <Timeline enable="0">
+                          <BehaviorLayer name="behavior_layer1">
+                            <BehaviorKeyframe name="keyframe1" index="1">
+                              <Diagram>
+                                <Box name="If &gt; 0" id="1" localization="8" tooltip="Transmit only if value is &gt; 0." x="260" y="17">
+                                  <bitmap>media/images/box/box-diagram.png</bitmap>
+                                  <script language="4">
+                                    <content>
+                                      <![CDATA[class MyClass(GeneratedClass):
+    def __init__(self):
+        GeneratedClass.__init__(self, False)
+
+    def onLoad(self):
+        #~ puts code for box initialization here
+        pass
+
+    def onUnload(self):
+        #~ puts code for box cleanup here
+        pass
+
+    def onInput_onStart(self, p):
+        if(p > 0):
+            self.onStopped() #~ activate output of the box
+        pass
+
+    def onInput_onStop(self):
+        self.onUnload() #~ it is usually a good idea to call onUnload of this box in a onStop method, as the code written in onUnload is used to finish the working of the box as well
+        pass]]>
+                                    </content>
+                                  </script>
+                                  <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when diagram is loaded." id="1" />
+                                  <Input name="onStart" type="0" type_size="1" nature="2" inner="0" tooltip="Box behavior starts when a signal is received on this input." id="2" />
+                                  <Input name="onStop" type="1" type_size="1" nature="3" inner="0" tooltip="Box behavior stops when a signal is received on this input." id="3" />
+                                  <Output name="onStopped" type="1" type_size="1" nature="1" inner="0" tooltip="Signal sent when box behavior is finished." id="4" />
+                                </Box>
+                                <Box name="If &gt; 0" id="2" localization="8" tooltip="Transmit only if value is &gt; 0." x="256" y="119">
+                                  <bitmap>media/images/box/box-diagram.png</bitmap>
+                                  <script language="4">
+                                    <content>
+                                      <![CDATA[class MyClass(GeneratedClass):
+    def __init__(self):
+        GeneratedClass.__init__(self, False)
+
+    def onLoad(self):
+        #~ puts code for box initialization here
+        pass
+
+    def onUnload(self):
+        #~ puts code for box cleanup here
+        pass
+
+    def onInput_onStart(self, p):
+        if(p > 0):
+            self.onStopped() #~ activate output of the box
+        pass
+
+    def onInput_onStop(self):
+        self.onUnload() #~ it is usually a good idea to call onUnload of this box in a onStop method, as the code written in onUnload is used to finish the working of the box as well
+        pass]]>
+                                    </content>
+                                  </script>
+                                  <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when diagram is loaded." id="1" />
+                                  <Input name="onStart" type="0" type_size="1" nature="2" inner="0" tooltip="Box behavior starts when a signal is received on this input." id="2" />
+                                  <Input name="onStop" type="1" type_size="1" nature="3" inner="0" tooltip="Box behavior stops when a signal is received on this input." id="3" />
+                                  <Output name="onStopped" type="1" type_size="1" nature="1" inner="0" tooltip="Signal sent when box behavior is finished." id="4" />
+                                </Box>
+                                <Box name="If &gt; 0" id="3" localization="8" tooltip="Transmit only if value is &gt; 0." x="261" y="223">
+                                  <bitmap>media/images/box/box-diagram.png</bitmap>
+                                  <script language="4">
+                                    <content>
+                                      <![CDATA[class MyClass(GeneratedClass):
+    def __init__(self):
+        GeneratedClass.__init__(self, False)
+
+    def onLoad(self):
+        #~ puts code for box initialization here
+        pass
+
+    def onUnload(self):
+        #~ puts code for box cleanup here
+        pass
+
+    def onInput_onStart(self, p):
+        if(p > 0):
+            self.onStopped() #~ activate output of the box
+        pass
+
+    def onInput_onStop(self):
+        self.onUnload() #~ it is usually a good idea to call onUnload of this box in a onStop method, as the code written in onUnload is used to finish the working of the box as well
+        pass]]>
+                                    </content>
+                                  </script>
+                                  <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when diagram is loaded." id="1" />
+                                  <Input name="onStart" type="0" type_size="1" nature="2" inner="0" tooltip="Box behavior starts when a signal is received on this input." id="2" />
+                                  <Input name="onStop" type="1" type_size="1" nature="3" inner="0" tooltip="Box behavior stops when a signal is received on this input." id="3" />
+                                  <Output name="onStopped" type="1" type_size="1" nature="1" inner="0" tooltip="Signal sent when box behavior is finished." id="4" />
+                                </Box>
+                                <Link inputowner="1" indexofinput="2" outputowner="0" indexofoutput="4" />
+                                <Link inputowner="0" indexofinput="8" outputowner="1" indexofoutput="4" />
+                                <Link inputowner="2" indexofinput="2" outputowner="0" indexofoutput="5" />
+                                <Link inputowner="0" indexofinput="9" outputowner="2" indexofoutput="4" />
+                                <Link inputowner="3" indexofinput="2" outputowner="0" indexofoutput="6" />
+                                <Link inputowner="0" indexofinput="10" outputowner="3" indexofoutput="4" />
+                              </Diagram>
+                            </BehaviorKeyframe>
+                          </BehaviorLayer>
+                        </Timeline>
+                        <Resource name="Head-sequence" type="Lock" timeout="0" />
+                      </Box>
+                      <Link inputowner="11" indexofinput="2" outputowner="13" indexofoutput="3" />
+                      <Link inputowner="13" indexofinput="2" outputowner="1" indexofoutput="8" />
+                      <Link inputowner="1" indexofinput="2" outputowner="0" indexofoutput="2" />
+                      <Link inputowner="0" indexofinput="4" outputowner="11" indexofoutput="4" />
+                    </Diagram>
+                  </BehaviorKeyframe>
+                </BehaviorLayer>
+              </Timeline>
+            </Box>
+            <Box name="Switch Case" id="15" localization="8" tooltip="Test input value and stimulate the output matching to this value. If there is no&#x0A;matching output, the default output (onDefault) is stimulated.&#x0A;&#x0A;You can edit a case by left double-clicking on the line. You can add a&#x0A;case by right clicking on a line and selecting &apos;Insert a row&apos;. You can delete&#x0A;a case by right clicking on a line and selecting &apos;Remove a row&apos;." plugin="dispatcher_plugin" x="411" y="144">
+              <bitmap>media/images/box/interaction/choice.png</bitmap>
+              <script language="4">
+                <content>
+                  <![CDATA[# /!\ Generated content. Do not edit!
+class MyClass(GeneratedClass):
+	def __init__(self):
+		try: # disable autoBind
+		  GeneratedClass.__init__(self, False)
+		except TypeError: # if NAOqi < 1.14
+		  GeneratedClass.__init__( self )
+
+	def onInput_onStart(self, p):
+		p = self.typeConversion(p)
+		if(p == self.typeConversion("positive")):
+			self.output_1(p)
+		elif(p == self.typeConversion("neutral")):
+			self.output_2(p)
+		elif(p == self.typeConversion("negative")):
+			self.output_3(p)
+		else:
+			self.onDefault()
+
+	def typeConversion(self, p):
+		try:
+			p = float(p)
+			pint = int(p)
+			if( p == pint ):
+				p = pint
+		except:
+			p = str(p)
+		return p]]>
+                </content>
+              </script>
+              <pluginContent>
+                <keywords>
+                  <keyword>&quot;positive&quot;</keyword>
+                  <keyword>&quot;neutral&quot;</keyword>
+                  <keyword>&quot;negative&quot;</keyword>
+                  <keyword></keyword>
+                </keywords>
+              </pluginContent>
+              <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when diagram is loaded." id="1" />
+              <Input name="onStart" type="0" type_size="1" nature="1" inner="0" tooltip="Value to test." id="2" />
+              <Output name="onDefault" type="1" type_size="1" nature="2" inner="0" tooltip="If the input value does not match any value set on the box." id="3" />
+              <Output name="output_1" type="0" type_size="1" nature="2" inner="0" tooltip="This IO has been automatically added by box. Read box tooltip for more information." id="4" />
+              <Output name="output_2" type="0" type_size="1" nature="2" inner="0" tooltip="This IO has been automatically added by box. Read box tooltip for more information." id="5" />
+              <Output name="output_3" type="0" type_size="1" nature="2" inner="0" tooltip="This IO has been automatically added by box. Read box tooltip for more information." id="6" />
+            </Box>
+            <Link inputowner="11" indexofinput="2" outputowner="14" indexofoutput="4" />
+            <Link inputowner="15" indexofinput="2" outputowner="11" indexofoutput="4" />
+            <Link inputowner="10" indexofinput="2" outputowner="15" indexofoutput="4" />
+            <Link inputowner="1" indexofinput="2" outputowner="15" indexofoutput="5" />
+            <Link inputowner="6" indexofinput="2" outputowner="15" indexofoutput="6" />
+            <Link inputowner="14" indexofinput="2" outputowner="0" indexofoutput="2" />
           </Diagram>
         </BehaviorKeyframe>
       </BehaviorLayer>
