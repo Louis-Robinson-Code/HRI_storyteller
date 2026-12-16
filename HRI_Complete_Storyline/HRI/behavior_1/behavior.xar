@@ -2870,7 +2870,7 @@
                 </ActuatorList>
               </Timeline>
             </Box>
-            <Box name="Postive Storyline" id="10" localization="8" tooltip="This box is empty and should be used to create any box diagram you would like.&#x0A;&#x0A;To edit its diagram, double-click on it." x="706" y="40">
+            <Box name="Postive Storyline" id="10" localization="8" tooltip="This box is empty and should be used to create any box diagram you would like.&#x0A;&#x0A;To edit its diagram, double-click on it." x="725" y="53">
               <bitmap>media/images/box/box-diagram.png</bitmap>
               <script language="4">
                 <content>
@@ -3870,6 +3870,28 @@ class MyClass(GeneratedClass):
                                   <Output name="onSuccess" type="1" type_size="1" nature="2" inner="0" tooltip="" id="5" />
                                   <Output name="onContinue" type="1" type_size="1" nature="2" inner="0" tooltip="" id="6" />
                                 </Box>
+                                <Box name="Text Edit (4)" id="7" localization="8" tooltip="Send the text you entered when the input is stimulated." plugin="textedit_plugin" x="901" y="1009">
+                                  <bitmap>media/images/box/interaction/vocabulary.png</bitmap>
+                                  <script language="4">
+                                    <content>
+                                      <![CDATA[# /!\ Generated content. Do not edit!
+class MyClass(GeneratedClass):
+	def __init__(self):
+		GeneratedClass.__init__(self)
+
+	def onInput_onStart(self):
+		self.onStopped("LONG_WAVE")]]>
+                                    </content>
+                                  </script>
+                                  <pluginContent>
+                                    <text>
+                                      <![CDATA[LONG_WAVE]]>
+                                    </text>
+                                  </pluginContent>
+                                  <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
+                                  <Input name="onStart" type="1" type_size="1" nature="1" inner="0" tooltip="To send the text on the output." id="2" />
+                                  <Output name="onStopped" type="3" type_size="1" nature="2" inner="0" tooltip="The text you entered." id="3" />
+                                </Box>
                                 <Link inputowner="2" indexofinput="2" outputowner="3" indexofoutput="3" />
                                 <Link inputowner="8" indexofinput="2" outputowner="1" indexofoutput="3" />
                                 <Link inputowner="3" indexofinput="2" outputowner="8" indexofoutput="4" />
@@ -3884,9 +3906,10 @@ class MyClass(GeneratedClass):
                                 <Link inputowner="4" indexofinput="2" outputowner="5" indexofoutput="3" />
                                 <Link inputowner="1" indexofinput="2" outputowner="0" indexofoutput="2" />
                                 <Link inputowner="0" indexofinput="4" outputowner="4" indexofoutput="4" />
-                                <Link inputowner="6" indexofinput="2" outputowner="10" indexofoutput="4" />
                                 <Link inputowner="13" indexofinput="4" outputowner="6" indexofoutput="5" />
                                 <Link inputowner="0" indexofinput="4" outputowner="6" indexofoutput="6" />
+                                <Link inputowner="7" indexofinput="2" outputowner="10" indexofoutput="4" />
+                                <Link inputowner="6" indexofinput="2" outputowner="7" indexofoutput="3" />
                               </Diagram>
                             </BehaviorKeyframe>
                           </BehaviorLayer>
@@ -4657,6 +4680,28 @@ class MyClass(GeneratedClass):
                                   <Output name="onSuccess" type="1" type_size="1" nature="2" inner="0" tooltip="" id="5" />
                                   <Output name="onContinue" type="1" type_size="1" nature="2" inner="0" tooltip="" id="6" />
                                 </Box>
+                                <Box name="Text Edit (4)" id="11" localization="8" tooltip="Send the text you entered when the input is stimulated." plugin="textedit_plugin" x="508" y="782">
+                                  <bitmap>media/images/box/interaction/vocabulary.png</bitmap>
+                                  <script language="4">
+                                    <content>
+                                      <![CDATA[# /!\ Generated content. Do not edit!
+class MyClass(GeneratedClass):
+	def __init__(self):
+		GeneratedClass.__init__(self)
+
+	def onInput_onStart(self):
+		self.onStopped("ROWING")]]>
+                                    </content>
+                                  </script>
+                                  <pluginContent>
+                                    <text>
+                                      <![CDATA[ROWING]]>
+                                    </text>
+                                  </pluginContent>
+                                  <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
+                                  <Input name="onStart" type="1" type_size="1" nature="1" inner="0" tooltip="To send the text on the output." id="2" />
+                                  <Output name="onStopped" type="3" type_size="1" nature="2" inner="0" tooltip="The text you entered." id="3" />
+                                </Box>
                                 <Link inputowner="8" indexofinput="2" outputowner="1" indexofoutput="3" />
                                 <Link inputowner="17" indexofinput="2" outputowner="14" indexofoutput="3" />
                                 <Link inputowner="13" indexofinput="2" outputowner="17" indexofoutput="4" />
@@ -4671,9 +4716,10 @@ class MyClass(GeneratedClass):
                                 <Link inputowner="3" indexofinput="2" outputowner="8" indexofoutput="4" />
                                 <Link inputowner="14" indexofinput="2" outputowner="6" indexofoutput="4" />
                                 <Link inputowner="10" indexofinput="2" outputowner="8" indexofoutput="4" />
-                                <Link inputowner="7" indexofinput="2" outputowner="10" indexofoutput="4" />
                                 <Link inputowner="13" indexofinput="4" outputowner="7" indexofoutput="5" />
                                 <Link inputowner="0" indexofinput="4" outputowner="7" indexofoutput="6" />
+                                <Link inputowner="11" indexofinput="2" outputowner="10" indexofoutput="4" />
+                                <Link inputowner="7" indexofinput="2" outputowner="11" indexofoutput="3" />
                               </Diagram>
                             </BehaviorKeyframe>
                           </BehaviorLayer>
@@ -5416,6 +5462,28 @@ class MyClass(GeneratedClass):
                                   <Output name="onSuccess" type="1" type_size="1" nature="2" inner="0" tooltip="" id="5" />
                                   <Output name="onContinue" type="1" type_size="1" nature="2" inner="0" tooltip="" id="6" />
                                 </Box>
+                                <Box name="Text Edit (1)" id="7" localization="8" tooltip="Send the text you entered when the input is stimulated." plugin="textedit_plugin" x="222" y="832">
+                                  <bitmap>media/images/box/interaction/vocabulary.png</bitmap>
+                                  <script language="4">
+                                    <content>
+                                      <![CDATA[# /!\ Generated content. Do not edit!
+class MyClass(GeneratedClass):
+	def __init__(self):
+		GeneratedClass.__init__(self)
+
+	def onInput_onStart(self):
+		self.onStopped("LOOK_UP")]]>
+                                    </content>
+                                  </script>
+                                  <pluginContent>
+                                    <text>
+                                      <![CDATA[LOOK_UP]]>
+                                    </text>
+                                  </pluginContent>
+                                  <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
+                                  <Input name="onStart" type="1" type_size="1" nature="1" inner="0" tooltip="To send the text on the output." id="2" />
+                                  <Output name="onStopped" type="3" type_size="1" nature="2" inner="0" tooltip="The text you entered." id="3" />
+                                </Box>
                                 <Link inputowner="17" indexofinput="2" outputowner="14" indexofoutput="3" />
                                 <Link inputowner="9" indexofinput="2" outputowner="13" indexofoutput="5" />
                                 <Link inputowner="5" indexofinput="2" outputowner="9" indexofoutput="4" />
@@ -5428,9 +5496,10 @@ class MyClass(GeneratedClass):
                                 <Link inputowner="14" indexofinput="2" outputowner="6" indexofoutput="4" />
                                 <Link inputowner="13" indexofinput="2" outputowner="17" indexofoutput="4" />
                                 <Link inputowner="13" indexofinput="3" outputowner="2" indexofoutput="4" />
-                                <Link inputowner="3" indexofinput="2" outputowner="10" indexofoutput="4" />
                                 <Link inputowner="13" indexofinput="4" outputowner="3" indexofoutput="5" />
                                 <Link inputowner="0" indexofinput="4" outputowner="3" indexofoutput="6" />
+                                <Link inputowner="7" indexofinput="2" outputowner="10" indexofoutput="4" />
+                                <Link inputowner="3" indexofinput="2" outputowner="7" indexofoutput="3" />
                               </Diagram>
                             </BehaviorKeyframe>
                           </BehaviorLayer>
@@ -6782,6 +6851,28 @@ class MyClass(GeneratedClass):
                                   <Output name="onSuccess" type="1" type_size="1" nature="2" inner="0" tooltip="" id="5" />
                                   <Output name="onContinue" type="1" type_size="1" nature="2" inner="0" tooltip="" id="6" />
                                 </Box>
+                                <Box name="Text Edit (5)" id="12" localization="8" tooltip="Send the text you entered when the input is stimulated." plugin="textedit_plugin" x="729" y="612">
+                                  <bitmap>media/images/box/interaction/vocabulary.png</bitmap>
+                                  <script language="4">
+                                    <content>
+                                      <![CDATA[# /!\ Generated content. Do not edit!
+class MyClass(GeneratedClass):
+	def __init__(self):
+		GeneratedClass.__init__(self)
+
+	def onInput_onStart(self):
+		self.onStopped("CLAPPIN_PLAIN")]]>
+                                    </content>
+                                  </script>
+                                  <pluginContent>
+                                    <text>
+                                      <![CDATA[CLAPPIN_PLAIN]]>
+                                    </text>
+                                  </pluginContent>
+                                  <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
+                                  <Input name="onStart" type="1" type_size="1" nature="1" inner="0" tooltip="To send the text on the output." id="2" />
+                                  <Output name="onStopped" type="3" type_size="1" nature="2" inner="0" tooltip="The text you entered." id="3" />
+                                </Box>
                                 <Link inputowner="8" indexofinput="2" outputowner="1" indexofoutput="3" />
                                 <Link inputowner="17" indexofinput="2" outputowner="14" indexofoutput="3" />
                                 <Link inputowner="13" indexofinput="2" outputowner="17" indexofoutput="4" />
@@ -6796,9 +6887,10 @@ class MyClass(GeneratedClass):
                                 <Link inputowner="1" indexofinput="2" outputowner="0" indexofoutput="2" />
                                 <Link inputowner="2" indexofinput="2" outputowner="10" indexofoutput="4" />
                                 <Link inputowner="13" indexofinput="3" outputowner="2" indexofoutput="3" />
-                                <Link inputowner="7" indexofinput="2" outputowner="10" indexofoutput="4" />
                                 <Link inputowner="13" indexofinput="4" outputowner="7" indexofoutput="5" />
                                 <Link inputowner="0" indexofinput="4" outputowner="7" indexofoutput="6" />
+                                <Link inputowner="12" indexofinput="2" outputowner="10" indexofoutput="4" />
+                                <Link inputowner="7" indexofinput="2" outputowner="12" indexofoutput="3" />
                               </Diagram>
                             </BehaviorKeyframe>
                           </BehaviorLayer>
@@ -7755,6 +7847,28 @@ class MyClass(GeneratedClass):
                                   <Output name="onSuccess" type="1" type_size="1" nature="2" inner="0" tooltip="" id="5" />
                                   <Output name="onContinue" type="1" type_size="1" nature="2" inner="0" tooltip="" id="6" />
                                 </Box>
+                                <Box name="Text Edit (4)" id="11" localization="8" tooltip="Send the text you entered when the input is stimulated." plugin="textedit_plugin" x="629" y="701">
+                                  <bitmap>media/images/box/interaction/vocabulary.png</bitmap>
+                                  <script language="4">
+                                    <content>
+                                      <![CDATA[# /!\ Generated content. Do not edit!
+class MyClass(GeneratedClass):
+	def __init__(self):
+		GeneratedClass.__init__(self)
+
+	def onInput_onStart(self):
+		self.onStopped("LOOK_UP")]]>
+                                    </content>
+                                  </script>
+                                  <pluginContent>
+                                    <text>
+                                      <![CDATA[LOOK_UP]]>
+                                    </text>
+                                  </pluginContent>
+                                  <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
+                                  <Input name="onStart" type="1" type_size="1" nature="1" inner="0" tooltip="To send the text on the output." id="2" />
+                                  <Output name="onStopped" type="3" type_size="1" nature="2" inner="0" tooltip="The text you entered." id="3" />
+                                </Box>
                                 <Link inputowner="8" indexofinput="2" outputowner="1" indexofoutput="3" />
                                 <Link inputowner="17" indexofinput="2" outputowner="14" indexofoutput="3" />
                                 <Link inputowner="13" indexofinput="2" outputowner="17" indexofoutput="4" />
@@ -7769,9 +7883,10 @@ class MyClass(GeneratedClass):
                                 <Link inputowner="10" indexofinput="2" outputowner="8" indexofoutput="4" />
                                 <Link inputowner="7" indexofinput="2" outputowner="10" indexofoutput="4" />
                                 <Link inputowner="13" indexofinput="3" outputowner="7" indexofoutput="4" />
-                                <Link inputowner="2" indexofinput="2" outputowner="10" indexofoutput="4" />
                                 <Link inputowner="13" indexofinput="4" outputowner="2" indexofoutput="5" />
                                 <Link inputowner="0" indexofinput="4" outputowner="2" indexofoutput="6" />
+                                <Link inputowner="11" indexofinput="2" outputowner="10" indexofoutput="4" />
+                                <Link inputowner="2" indexofinput="2" outputowner="11" indexofoutput="3" />
                               </Diagram>
                             </BehaviorKeyframe>
                           </BehaviorLayer>
@@ -8618,6 +8733,28 @@ class MyClass(GeneratedClass):
                                   <Output name="onSuccess" type="1" type_size="1" nature="2" inner="0" tooltip="" id="5" />
                                   <Output name="onContinue" type="1" type_size="1" nature="2" inner="0" tooltip="" id="6" />
                                 </Box>
+                                <Box name="Text Edit (4)" id="11" localization="8" tooltip="Send the text you entered when the input is stimulated." plugin="textedit_plugin" x="585" y="687">
+                                  <bitmap>media/images/box/interaction/vocabulary.png</bitmap>
+                                  <script language="4">
+                                    <content>
+                                      <![CDATA[# /!\ Generated content. Do not edit!
+class MyClass(GeneratedClass):
+	def __init__(self):
+		GeneratedClass.__init__(self)
+
+	def onInput_onStart(self):
+		self.onStopped("FLYING_NAO")]]>
+                                    </content>
+                                  </script>
+                                  <pluginContent>
+                                    <text>
+                                      <![CDATA[FLYING_NAO]]>
+                                    </text>
+                                  </pluginContent>
+                                  <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
+                                  <Input name="onStart" type="1" type_size="1" nature="1" inner="0" tooltip="To send the text on the output." id="2" />
+                                  <Output name="onStopped" type="3" type_size="1" nature="2" inner="0" tooltip="The text you entered." id="3" />
+                                </Box>
                                 <Link inputowner="8" indexofinput="2" outputowner="1" indexofoutput="3" />
                                 <Link inputowner="17" indexofinput="2" outputowner="14" indexofoutput="3" />
                                 <Link inputowner="13" indexofinput="2" outputowner="17" indexofoutput="4" />
@@ -8632,9 +8769,10 @@ class MyClass(GeneratedClass):
                                 <Link inputowner="10" indexofinput="2" outputowner="8" indexofoutput="4" />
                                 <Link inputowner="2" indexofinput="2" outputowner="10" indexofoutput="4" />
                                 <Link inputowner="13" indexofinput="3" outputowner="2" indexofoutput="4" />
-                                <Link inputowner="7" indexofinput="2" outputowner="10" indexofoutput="4" />
                                 <Link inputowner="13" indexofinput="4" outputowner="7" indexofoutput="5" />
                                 <Link inputowner="0" indexofinput="4" outputowner="7" indexofoutput="6" />
+                                <Link inputowner="11" indexofinput="2" outputowner="10" indexofoutput="4" />
+                                <Link inputowner="7" indexofinput="2" outputowner="11" indexofoutput="3" />
                               </Diagram>
                             </BehaviorKeyframe>
                           </BehaviorLayer>
@@ -9814,6 +9952,28 @@ class MyClass(GeneratedClass):
                                   <Output name="onSuccess" type="1" type_size="1" nature="2" inner="0" tooltip="" id="5" />
                                   <Output name="onContinue" type="1" type_size="1" nature="2" inner="0" tooltip="" id="6" />
                                 </Box>
+                                <Box name="Text Edit (4)" id="12" localization="8" tooltip="Send the text you entered when the input is stimulated." plugin="textedit_plugin" x="664" y="593">
+                                  <bitmap>media/images/box/interaction/vocabulary.png</bitmap>
+                                  <script language="4">
+                                    <content>
+                                      <![CDATA[# /!\ Generated content. Do not edit!
+class MyClass(GeneratedClass):
+	def __init__(self):
+		GeneratedClass.__init__(self)
+
+	def onInput_onStart(self):
+		self.onStopped("BOW_SHORT_1")]]>
+                                    </content>
+                                  </script>
+                                  <pluginContent>
+                                    <text>
+                                      <![CDATA[BOW_SHORT_1]]>
+                                    </text>
+                                  </pluginContent>
+                                  <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
+                                  <Input name="onStart" type="1" type_size="1" nature="1" inner="0" tooltip="To send the text on the output." id="2" />
+                                  <Output name="onStopped" type="3" type_size="1" nature="2" inner="0" tooltip="The text you entered." id="3" />
+                                </Box>
                                 <Link inputowner="8" indexofinput="2" outputowner="1" indexofoutput="3" />
                                 <Link inputowner="17" indexofinput="2" outputowner="14" indexofoutput="3" />
                                 <Link inputowner="13" indexofinput="2" outputowner="17" indexofoutput="4" />
@@ -9829,9 +9989,10 @@ class MyClass(GeneratedClass):
                                 <Link inputowner="2" indexofinput="2" outputowner="10" indexofoutput="4" />
                                 <Link inputowner="7" indexofinput="2" outputowner="2" indexofoutput="4" />
                                 <Link inputowner="13" indexofinput="3" outputowner="7" indexofoutput="4" />
-                                <Link inputowner="11" indexofinput="2" outputowner="10" indexofoutput="4" />
                                 <Link inputowner="13" indexofinput="4" outputowner="11" indexofoutput="5" />
                                 <Link inputowner="0" indexofinput="4" outputowner="11" indexofoutput="6" />
+                                <Link inputowner="12" indexofinput="2" outputowner="10" indexofoutput="4" />
+                                <Link inputowner="11" indexofinput="2" outputowner="12" indexofoutput="3" />
                               </Diagram>
                             </BehaviorKeyframe>
                           </BehaviorLayer>
@@ -10554,6 +10715,28 @@ class MyClass(GeneratedClass):
                                   <Output name="onSuccess" type="1" type_size="1" nature="2" inner="0" tooltip="" id="5" />
                                   <Output name="onContinue" type="1" type_size="1" nature="2" inner="0" tooltip="" id="6" />
                                 </Box>
+                                <Box name="Text Edit (1)" id="2" localization="8" tooltip="Send the text you entered when the input is stimulated." plugin="textedit_plugin" x="642" y="667">
+                                  <bitmap>media/images/box/interaction/vocabulary.png</bitmap>
+                                  <script language="4">
+                                    <content>
+                                      <![CDATA[# /!\ Generated content. Do not edit!
+class MyClass(GeneratedClass):
+	def __init__(self):
+		GeneratedClass.__init__(self)
+
+	def onInput_onStart(self):
+		self.onStopped("REACH_THE_SKY")]]>
+                                    </content>
+                                  </script>
+                                  <pluginContent>
+                                    <text>
+                                      <![CDATA[REACH_THE_SKY]]>
+                                    </text>
+                                  </pluginContent>
+                                  <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
+                                  <Input name="onStart" type="1" type_size="1" nature="1" inner="0" tooltip="To send the text on the output." id="2" />
+                                  <Output name="onStopped" type="3" type_size="1" nature="2" inner="0" tooltip="The text you entered." id="3" />
+                                </Box>
                                 <Link inputowner="8" indexofinput="2" outputowner="1" indexofoutput="3" />
                                 <Link inputowner="17" indexofinput="2" outputowner="14" indexofoutput="3" />
                                 <Link inputowner="13" indexofinput="2" outputowner="17" indexofoutput="4" />
@@ -10566,9 +10749,436 @@ class MyClass(GeneratedClass):
                                 <Link inputowner="14" indexofinput="2" outputowner="8" indexofoutput="4" />
                                 <Link inputowner="7" indexofinput="2" outputowner="10" indexofoutput="4" />
                                 <Link inputowner="13" indexofinput="3" outputowner="7" indexofoutput="4" />
-                                <Link inputowner="6" indexofinput="2" outputowner="10" indexofoutput="4" />
                                 <Link inputowner="13" indexofinput="4" outputowner="6" indexofoutput="5" />
                                 <Link inputowner="0" indexofinput="4" outputowner="6" indexofoutput="6" />
+                                <Link inputowner="2" indexofinput="2" outputowner="10" indexofoutput="4" />
+                                <Link inputowner="6" indexofinput="2" outputowner="2" indexofoutput="3" />
+                              </Diagram>
+                            </BehaviorKeyframe>
+                          </BehaviorLayer>
+                        </Timeline>
+                      </Box>
+                      <Box name="Positive_moral" id="8" localization="8" tooltip="This box is empty and should be used to create any box diagram you would like.&#x0A;&#x0A;To edit its diagram, double-click on it." x="1513" y="311">
+                        <bitmap>media/images/box/box-diagram.png</bitmap>
+                        <script language="4">
+                          <content>
+                            <![CDATA[]]>
+                          </content>
+                        </script>
+                        <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when diagram is loaded." id="1" />
+                        <Input name="onStart" type="1" type_size="1" nature="2" inner="0" tooltip="Box behavior starts when a signal is received on this input." id="2" />
+                        <Input name="onStop" type="1" type_size="1" nature="3" inner="0" tooltip="Box behavior stops when a signal is received on this input." id="3" />
+                        <Output name="onStopped" type="1" type_size="1" nature="1" inner="0" tooltip="Signal sent when box behavior is finished." id="4" />
+                        <Timeline enable="0">
+                          <BehaviorLayer name="behavior_layer1">
+                            <BehaviorKeyframe name="keyframe1" index="1">
+                              <Diagram>
+                                <Box name="Delay" id="14" localization="8" tooltip="Wait a moment before triggering the output. &#x0A;Can be stopped anytime. &#x0A;Multiple inputs will trigger multiple outputs." x="191" y="90">
+                                  <bitmap>media/images/box/wait.png</bitmap>
+                                  <script language="4">
+                                    <content>
+                                      <![CDATA[class MyClass(GeneratedClass):
+    def __init__(self):
+        GeneratedClass.__init__(self, False)
+
+    def onLoad(self):
+        self.delayed = []
+
+    def onUnload(self):
+        self.cancelDelays()
+
+    def cancelDelays(self):
+        cancel_list = list(self.delayed)
+        for d in cancel_list:
+            d.cancel()
+
+    def cleanDelay(self, fut, fut_ref):
+        self.delayed.remove(fut)
+
+    def triggerOutput(self):
+        self.timerOutput()
+
+    def onInput_onStart(self):
+        import qi
+        import functools
+        delay_future = qi.async(self.triggerOutput, delay=int(self.getParameter("Timeout (s)") * 1000 * 1000))
+        # keep the async operation in an array for cancel
+        # and remove it when it is finished in the callback
+        self.delayed.append(delay_future)
+        bound_clean = functools.partial(self.cleanDelay, delay_future)
+        delay_future.addCallback(bound_clean)
+
+    def onInput_onStop(self):
+        if self.getParameter("Trigger timerOutput if cancelled") and self.delayed:
+            self.timerOutput()
+        self.onUnload()]]>
+                                    </content>
+                                  </script>
+                                  <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when diagram is loaded." id="1" />
+                                  <Input name="onStart" type="1" type_size="1" nature="2" inner="0" tooltip="Start the Delay box with the configured timeout value." id="2" />
+                                  <Input name="onStop" type="1" type_size="1" nature="3" inner="0" tooltip="Stop the wait and stimulate the output." id="3" />
+                                  <Output name="timerOutput" type="1" type_size="1" nature="1" inner="0" tooltip="Send a bang once delay set in parameters is elapsed, or if the box is stopped and the appropriate parameter is set." id="4" />
+                                  <Parameter name="Timeout (s)" inherits_from_parent="0" content_type="2" value="2" default_value="1" min="0" max="5000" tooltip="Duration the box waits before stimulating the output." id="5" />
+                                  <Parameter name="Trigger timerOutput if cancelled" inherits_from_parent="0" content_type="0" value="0" default_value="1" tooltip="If the box is currently delaying at least one signal and cancelled, output will be stimulated." id="6" />
+                                </Box>
+                                <Box name="Text Edit" id="1" localization="8" tooltip="Send the text you entered when the input is stimulated." plugin="textedit_plugin" x="183" y="319">
+                                  <bitmap>media/images/box/interaction/vocabulary.png</bitmap>
+                                  <script language="4">
+                                    <content>
+                                      <![CDATA[# /!\ Generated content. Do not edit!
+class MyClass(GeneratedClass):
+	def __init__(self):
+		GeneratedClass.__init__(self)
+
+	def onInput_onStart(self):
+		self.onStopped("What do you think the moral of the story is?")]]>
+                                    </content>
+                                  </script>
+                                  <pluginContent>
+                                    <text>
+                                      <![CDATA[What do you think the moral of the story is?]]>
+                                    </text>
+                                  </pluginContent>
+                                  <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
+                                  <Input name="onStart" type="1" type_size="1" nature="1" inner="0" tooltip="To send the text on the output." id="2" />
+                                  <Output name="onStopped" type="3" type_size="1" nature="2" inner="0" tooltip="The text you entered." id="3" />
+                                </Box>
+                                <Box name="Animated Say Text" id="2" localization="8" tooltip="Say the text received on its input and move during its speech.&#x0A;" x="418" y="89">
+                                  <bitmap>media/images/box/interaction/say.png</bitmap>
+                                  <script language="4">
+                                    <content>
+                                      <![CDATA[import time
+
+class MyClass(GeneratedClass):
+    def __init__(self):
+        GeneratedClass.__init__(self, False)
+
+    def onLoad(self):
+        self.tts = self.session().service('ALAnimatedSpeech')
+        self.ttsStop = self.session().service('ALAnimatedSpeech') #Create another service as wait is blocking if audioout is remote
+        self.bIsRunning = False
+        self.ids = []
+
+    def onUnload(self):
+        for id in self.ids:
+            try:
+                self.ttsStop.stop(id)
+            except:
+                pass
+        while( self.bIsRunning ):
+            time.sleep( 0.2 )
+
+    def onInput_onStart(self, p):
+        self.bIsRunning = True
+        try:
+            movement = self.getParameter("Speaking movement mode")
+            sentence = "\RSPD="+ str( self.getParameter("Speed (%)") ) + "\ "
+            sentence += "\VCT="+ str( self.getParameter("Voice shaping (%)") ) + "\ "
+            sentence += str(p)
+            sentence +=  "\RST\ "
+            id = self.tts.pCall("say",str(sentence), {"speakingMovementMode":movement})
+            self.ids.append(id)
+            self.tts.wait(id)
+        finally:
+            try:
+                self.ids.remove(id)
+            except:
+                pass
+            if( self.ids == [] ):
+                self.onStopped() # activate output of the box
+                self.bIsRunning = False
+
+    def onInput_onStop(self):
+        self.onUnload()]]>
+                                    </content>
+                                  </script>
+                                  <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
+                                  <Input name="onStart" type="3" type_size="1" nature="2" inner="0" tooltip="Box behavior starts when a signal is received on this Input." id="2" />
+                                  <Input name="onStop" type="1" type_size="1" nature="3" inner="0" tooltip="Box behavior stops when a signal is received on this Input." id="3" />
+                                  <Output name="onStopped" type="1" type_size="1" nature="1" inner="0" tooltip="Signal sent when Box behavior is finished." id="4" />
+                                  <Parameter name="Voice shaping (%)" inherits_from_parent="1" content_type="1" value="140" default_value="100" min="50" max="150" tooltip='Used to modify at runtime the voice feature (tone, speed). In a slighty&#x0A;different way than pitch and speed, it gives a kind of &quot;gender or age&#x0A;modification&quot; effect.&#x0A;&#x0A;For instance, a quite good male derivation of female voice can be&#x0A;obtained setting this parameter to 78%.&#x0A;&#x0A;Note: For a better effect, you can compensate this parameter with the&#x0A;speed parameter. For example, if you want to decrease by 20% the voice&#x0A;shaping, you will have to increase by 20% the speed to keep a constant&#x0A;average speed.' id="5" />
+                                  <Parameter name="Speed (%)" inherits_from_parent="1" content_type="1" value="84" default_value="100" min="50" max="200" tooltip="Changes the speed of the voice.&#x0A;&#x0A;Note: For a better effect, you can compensate this parameter with the voice&#x0A;shaping parameter. For example, if you want to increase by 20% the speed, you&#x0A;will have to decrease by 20% the voice shaping to keep a constant average&#x0A;speed." id="6" />
+                                  <Parameter name="Speaking movement mode" inherits_from_parent="0" content_type="3" value="contextual" default_value="contextual" custom_choice="0" tooltip="Change the body language mode during the speech.&#x0A;disabled: The robot will only play the animations given by the user through the animation parameter.&#x0A;random: During time the robot has no animation to play, he will launch random neutral animations.&#x0A;contextual: During time the robot has no animation to play, he will try to launch a new one accordingly to the saying text. Every time the robot can&apos;t find a contextual animation he will launch a random neutral animation." id="7">
+                                    <Choice value="disabled" />
+                                    <Choice value="random" />
+                                    <Choice value="contextual" />
+                                  </Parameter>
+                                  <Resource name="Speech" type="Lock" timeout="0" />
+                                </Box>
+                                <Box name="Text Edit (1)" id="3" localization="8" tooltip="Send the text you entered when the input is stimulated." plugin="textedit_plugin" x="1029" y="312">
+                                  <bitmap>media/images/box/interaction/vocabulary.png</bitmap>
+                                  <script language="4">
+                                    <content>
+                                      <![CDATA[# /!\ Generated content. Do not edit!
+class MyClass(GeneratedClass):
+	def __init__(self):
+		GeneratedClass.__init__(self)
+
+	def onInput_onStart(self):
+		self.onStopped("Friendship and adventure are best shared. Two very different friends set off together, support each other on the journey and celebrate their happy ending together. Being different from someone doesn\'t stop you from being close.")]]>
+                                    </content>
+                                  </script>
+                                  <pluginContent>
+                                    <text>
+                                      <![CDATA[Friendship and adventure are best shared. Two very different friends set off together, support each other on the journey and celebrate their happy ending together. Being different from someone doesn't stop you from being close.]]>
+                                    </text>
+                                  </pluginContent>
+                                  <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
+                                  <Input name="onStart" type="1" type_size="1" nature="1" inner="0" tooltip="To send the text on the output." id="2" />
+                                  <Output name="onStopped" type="3" type_size="1" nature="2" inner="0" tooltip="The text you entered." id="3" />
+                                </Box>
+                                <Box name="Text Edit (2)" id="5" localization="8" tooltip="Send the text you entered when the input is stimulated." plugin="textedit_plugin" x="563" y="300">
+                                  <bitmap>media/images/box/interaction/vocabulary.png</bitmap>
+                                  <script language="4">
+                                    <content>
+                                      <![CDATA[# /!\ Generated content. Do not edit!
+class MyClass(GeneratedClass):
+	def __init__(self):
+		GeneratedClass.__init__(self)
+
+	def onInput_onStart(self):
+		self.onStopped("I think the moral of this story is that ")]]>
+                                    </content>
+                                  </script>
+                                  <pluginContent>
+                                    <text>
+                                      <![CDATA[I think the moral of this story is that ]]>
+                                    </text>
+                                  </pluginContent>
+                                  <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
+                                  <Input name="onStart" type="1" type_size="1" nature="1" inner="0" tooltip="To send the text on the output." id="2" />
+                                  <Output name="onStopped" type="3" type_size="1" nature="2" inner="0" tooltip="The text you entered." id="3" />
+                                </Box>
+                                <Box name="Delay (1)" id="6" localization="8" tooltip="Wait a moment before triggering the output. &#x0A;Can be stopped anytime. &#x0A;Multiple inputs will trigger multiple outputs." x="560" y="75">
+                                  <bitmap>media/images/box/wait.png</bitmap>
+                                  <script language="4">
+                                    <content>
+                                      <![CDATA[class MyClass(GeneratedClass):
+    def __init__(self):
+        GeneratedClass.__init__(self, False)
+
+    def onLoad(self):
+        self.delayed = []
+
+    def onUnload(self):
+        self.cancelDelays()
+
+    def cancelDelays(self):
+        cancel_list = list(self.delayed)
+        for d in cancel_list:
+            d.cancel()
+
+    def cleanDelay(self, fut, fut_ref):
+        self.delayed.remove(fut)
+
+    def triggerOutput(self):
+        self.timerOutput()
+
+    def onInput_onStart(self):
+        import qi
+        import functools
+        delay_future = qi.async(self.triggerOutput, delay=int(self.getParameter("Timeout (s)") * 1000 * 1000))
+        # keep the async operation in an array for cancel
+        # and remove it when it is finished in the callback
+        self.delayed.append(delay_future)
+        bound_clean = functools.partial(self.cleanDelay, delay_future)
+        delay_future.addCallback(bound_clean)
+
+    def onInput_onStop(self):
+        if self.getParameter("Trigger timerOutput if cancelled") and self.delayed:
+            self.timerOutput()
+        self.onUnload()]]>
+                                    </content>
+                                  </script>
+                                  <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when diagram is loaded." id="1" />
+                                  <Input name="onStart" type="1" type_size="1" nature="2" inner="0" tooltip="Start the Delay box with the configured timeout value." id="2" />
+                                  <Input name="onStop" type="1" type_size="1" nature="3" inner="0" tooltip="Stop the wait and stimulate the output." id="3" />
+                                  <Output name="timerOutput" type="1" type_size="1" nature="1" inner="0" tooltip="Send a bang once delay set in parameters is elapsed, or if the box is stopped and the appropriate parameter is set." id="4" />
+                                  <Parameter name="Timeout (s)" inherits_from_parent="0" content_type="2" value="5" default_value="1" min="0" max="5000" tooltip="Duration the box waits before stimulating the output." id="5" />
+                                  <Parameter name="Trigger timerOutput if cancelled" inherits_from_parent="0" content_type="0" value="0" default_value="1" tooltip="If the box is currently delaying at least one signal and cancelled, output will be stimulated." id="6" />
+                                </Box>
+                                <Box name="Delay (2)" id="8" localization="8" tooltip="Wait a moment before triggering the output. &#x0A;Can be stopped anytime. &#x0A;Multiple inputs will trigger multiple outputs." x="940" y="59">
+                                  <bitmap>media/images/box/wait.png</bitmap>
+                                  <script language="4">
+                                    <content>
+                                      <![CDATA[class MyClass(GeneratedClass):
+    def __init__(self):
+        GeneratedClass.__init__(self, False)
+
+    def onLoad(self):
+        self.delayed = []
+
+    def onUnload(self):
+        self.cancelDelays()
+
+    def cancelDelays(self):
+        cancel_list = list(self.delayed)
+        for d in cancel_list:
+            d.cancel()
+
+    def cleanDelay(self, fut, fut_ref):
+        self.delayed.remove(fut)
+
+    def triggerOutput(self):
+        self.timerOutput()
+
+    def onInput_onStart(self):
+        import qi
+        import functools
+        delay_future = qi.async(self.triggerOutput, delay=int(self.getParameter("Timeout (s)") * 1000 * 1000))
+        # keep the async operation in an array for cancel
+        # and remove it when it is finished in the callback
+        self.delayed.append(delay_future)
+        bound_clean = functools.partial(self.cleanDelay, delay_future)
+        delay_future.addCallback(bound_clean)
+
+    def onInput_onStop(self):
+        if self.getParameter("Trigger timerOutput if cancelled") and self.delayed:
+            self.timerOutput()
+        self.onUnload()]]>
+                                    </content>
+                                  </script>
+                                  <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when diagram is loaded." id="1" />
+                                  <Input name="onStart" type="1" type_size="1" nature="2" inner="0" tooltip="Start the Delay box with the configured timeout value." id="2" />
+                                  <Input name="onStop" type="1" type_size="1" nature="3" inner="0" tooltip="Stop the wait and stimulate the output." id="3" />
+                                  <Output name="timerOutput" type="1" type_size="1" nature="1" inner="0" tooltip="Send a bang once delay set in parameters is elapsed, or if the box is stopped and the appropriate parameter is set." id="4" />
+                                  <Parameter name="Timeout (s)" inherits_from_parent="0" content_type="2" value="1" default_value="1" min="0" max="5000" tooltip="Duration the box waits before stimulating the output." id="5" />
+                                  <Parameter name="Trigger timerOutput if cancelled" inherits_from_parent="0" content_type="0" value="0" default_value="1" tooltip="If the box is currently delaying at least one signal and cancelled, output will be stimulated." id="6" />
+                                </Box>
+                                <Box name="Animated Say Text (3)" id="9" localization="8" tooltip="Say the text received on its input and move during its speech.&#x0A;" x="765" y="106">
+                                  <bitmap>media/images/box/interaction/say.png</bitmap>
+                                  <script language="4">
+                                    <content>
+                                      <![CDATA[import time
+
+class MyClass(GeneratedClass):
+    def __init__(self):
+        GeneratedClass.__init__(self, False)
+
+    def onLoad(self):
+        self.tts = self.session().service('ALAnimatedSpeech')
+        self.ttsStop = self.session().service('ALAnimatedSpeech') #Create another service as wait is blocking if audioout is remote
+        self.bIsRunning = False
+        self.ids = []
+
+    def onUnload(self):
+        for id in self.ids:
+            try:
+                self.ttsStop.stop(id)
+            except:
+                pass
+        while( self.bIsRunning ):
+            time.sleep( 0.2 )
+
+    def onInput_onStart(self, p):
+        self.bIsRunning = True
+        try:
+            movement = self.getParameter("Speaking movement mode")
+            sentence = "\RSPD="+ str( self.getParameter("Speed (%)") ) + "\ "
+            sentence += "\VCT="+ str( self.getParameter("Voice shaping (%)") ) + "\ "
+            sentence += str(p)
+            sentence +=  "\RST\ "
+            id = self.tts.pCall("say",str(sentence), {"speakingMovementMode":movement})
+            self.ids.append(id)
+            self.tts.wait(id)
+        finally:
+            try:
+                self.ids.remove(id)
+            except:
+                pass
+            if( self.ids == [] ):
+                self.onStopped() # activate output of the box
+                self.bIsRunning = False
+
+    def onInput_onStop(self):
+        self.onUnload()]]>
+                                    </content>
+                                  </script>
+                                  <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
+                                  <Input name="onStart" type="3" type_size="1" nature="2" inner="0" tooltip="Box behavior starts when a signal is received on this Input." id="2" />
+                                  <Input name="onStop" type="1" type_size="1" nature="3" inner="0" tooltip="Box behavior stops when a signal is received on this Input." id="3" />
+                                  <Output name="onStopped" type="1" type_size="1" nature="1" inner="0" tooltip="Signal sent when Box behavior is finished." id="4" />
+                                  <Parameter name="Voice shaping (%)" inherits_from_parent="1" content_type="1" value="140" default_value="100" min="50" max="150" tooltip='Used to modify at runtime the voice feature (tone, speed). In a slighty&#x0A;different way than pitch and speed, it gives a kind of &quot;gender or age&#x0A;modification&quot; effect.&#x0A;&#x0A;For instance, a quite good male derivation of female voice can be&#x0A;obtained setting this parameter to 78%.&#x0A;&#x0A;Note: For a better effect, you can compensate this parameter with the&#x0A;speed parameter. For example, if you want to decrease by 20% the voice&#x0A;shaping, you will have to increase by 20% the speed to keep a constant&#x0A;average speed.' id="5" />
+                                  <Parameter name="Speed (%)" inherits_from_parent="1" content_type="1" value="84" default_value="100" min="50" max="200" tooltip="Changes the speed of the voice.&#x0A;&#x0A;Note: For a better effect, you can compensate this parameter with the voice&#x0A;shaping parameter. For example, if you want to increase by 20% the speed, you&#x0A;will have to decrease by 20% the voice shaping to keep a constant average&#x0A;speed." id="6" />
+                                  <Parameter name="Speaking movement mode" inherits_from_parent="0" content_type="3" value="contextual" default_value="contextual" custom_choice="0" tooltip="Change the body language mode during the speech.&#x0A;disabled: The robot will only play the animations given by the user through the animation parameter.&#x0A;random: During time the robot has no animation to play, he will launch random neutral animations.&#x0A;contextual: During time the robot has no animation to play, he will try to launch a new one accordingly to the saying text. Every time the robot can&apos;t find a contextual animation he will launch a random neutral animation." id="7">
+                                    <Choice value="disabled" />
+                                    <Choice value="random" />
+                                    <Choice value="contextual" />
+                                  </Parameter>
+                                  <Resource name="Speech" type="Lock" timeout="0" />
+                                </Box>
+                                <Box name="Animated Say Text (2)" id="7" localization="8" tooltip="Say the text received on its input and move during its speech.&#x0A;" x="1320" y="134">
+                                  <bitmap>media/images/box/interaction/say.png</bitmap>
+                                  <script language="4">
+                                    <content>
+                                      <![CDATA[import time
+
+class MyClass(GeneratedClass):
+    def __init__(self):
+        GeneratedClass.__init__(self, False)
+
+    def onLoad(self):
+        self.tts = self.session().service('ALAnimatedSpeech')
+        self.ttsStop = self.session().service('ALAnimatedSpeech') #Create another service as wait is blocking if audioout is remote
+        self.bIsRunning = False
+        self.ids = []
+
+    def onUnload(self):
+        for id in self.ids:
+            try:
+                self.ttsStop.stop(id)
+            except:
+                pass
+        while( self.bIsRunning ):
+            time.sleep( 0.2 )
+
+    def onInput_onStart(self, p):
+        self.bIsRunning = True
+        try:
+            movement = self.getParameter("Speaking movement mode")
+            sentence = "\RSPD="+ str( self.getParameter("Speed (%)") ) + "\ "
+            sentence += "\VCT="+ str( self.getParameter("Voice shaping (%)") ) + "\ "
+            sentence += str(p)
+            sentence +=  "\RST\ "
+            id = self.tts.pCall("say",str(sentence), {"speakingMovementMode":movement})
+            self.ids.append(id)
+            self.tts.wait(id)
+        finally:
+            try:
+                self.ids.remove(id)
+            except:
+                pass
+            if( self.ids == [] ):
+                self.onStopped() # activate output of the box
+                self.bIsRunning = False
+
+    def onInput_onStop(self):
+        self.onUnload()]]>
+                                    </content>
+                                  </script>
+                                  <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
+                                  <Input name="onStart" type="3" type_size="1" nature="2" inner="0" tooltip="Box behavior starts when a signal is received on this Input." id="2" />
+                                  <Input name="onStop" type="1" type_size="1" nature="3" inner="0" tooltip="Box behavior stops when a signal is received on this Input." id="3" />
+                                  <Output name="onStopped" type="1" type_size="1" nature="1" inner="0" tooltip="Signal sent when Box behavior is finished." id="4" />
+                                  <Parameter name="Voice shaping (%)" inherits_from_parent="1" content_type="1" value="140" default_value="100" min="50" max="150" tooltip='Used to modify at runtime the voice feature (tone, speed). In a slighty&#x0A;different way than pitch and speed, it gives a kind of &quot;gender or age&#x0A;modification&quot; effect.&#x0A;&#x0A;For instance, a quite good male derivation of female voice can be&#x0A;obtained setting this parameter to 78%.&#x0A;&#x0A;Note: For a better effect, you can compensate this parameter with the&#x0A;speed parameter. For example, if you want to decrease by 20% the voice&#x0A;shaping, you will have to increase by 20% the speed to keep a constant&#x0A;average speed.' id="5" />
+                                  <Parameter name="Speed (%)" inherits_from_parent="1" content_type="1" value="84" default_value="100" min="50" max="200" tooltip="Changes the speed of the voice.&#x0A;&#x0A;Note: For a better effect, you can compensate this parameter with the voice&#x0A;shaping parameter. For example, if you want to increase by 20% the speed, you&#x0A;will have to decrease by 20% the voice shaping to keep a constant average&#x0A;speed." id="6" />
+                                  <Parameter name="Speaking movement mode" inherits_from_parent="0" content_type="3" value="contextual" default_value="contextual" custom_choice="0" tooltip="Change the body language mode during the speech.&#x0A;disabled: The robot will only play the animations given by the user through the animation parameter.&#x0A;random: During time the robot has no animation to play, he will launch random neutral animations.&#x0A;contextual: During time the robot has no animation to play, he will try to launch a new one accordingly to the saying text. Every time the robot can&apos;t find a contextual animation he will launch a random neutral animation." id="7">
+                                    <Choice value="disabled" />
+                                    <Choice value="random" />
+                                    <Choice value="contextual" />
+                                  </Parameter>
+                                  <Resource name="Speech" type="Lock" timeout="0" />
+                                </Box>
+                                <Link inputowner="2" indexofinput="2" outputowner="1" indexofoutput="3" />
+                                <Link inputowner="1" indexofinput="2" outputowner="14" indexofoutput="4" />
+                                <Link inputowner="6" indexofinput="2" outputowner="2" indexofoutput="4" />
+                                <Link inputowner="5" indexofinput="2" outputowner="6" indexofoutput="4" />
+                                <Link inputowner="14" indexofinput="2" outputowner="0" indexofoutput="2" />
+                                <Link inputowner="3" indexofinput="2" outputowner="8" indexofoutput="4" />
+                                <Link inputowner="9" indexofinput="2" outputowner="5" indexofoutput="3" />
+                                <Link inputowner="8" indexofinput="2" outputowner="9" indexofoutput="4" />
+                                <Link inputowner="7" indexofinput="2" outputowner="3" indexofoutput="3" />
+                                <Link inputowner="0" indexofinput="4" outputowner="7" indexofoutput="4" />
                               </Diagram>
                             </BehaviorKeyframe>
                           </BehaviorLayer>
@@ -10582,7 +11192,8 @@ class MyClass(GeneratedClass):
                       <Link inputowner="4" indexofinput="2" outputowner="3" indexofoutput="4" />
                       <Link inputowner="5" indexofinput="2" outputowner="4" indexofoutput="4" />
                       <Link inputowner="7" indexofinput="2" outputowner="5" indexofoutput="4" />
-                      <Link inputowner="0" indexofinput="4" outputowner="7" indexofoutput="4" />
+                      <Link inputowner="8" indexofinput="2" outputowner="7" indexofoutput="4" />
+                      <Link inputowner="0" indexofinput="4" outputowner="8" indexofoutput="4" />
                     </Diagram>
                   </BehaviorKeyframe>
                 </BehaviorLayer>
@@ -11320,6 +11931,28 @@ class MyClass(GeneratedClass):
                                   <Parameter name="Timeout (s)" inherits_from_parent="0" content_type="2" value="2" default_value="1" min="0" max="5000" tooltip="Duration the box waits before stimulating the output." id="5" />
                                   <Parameter name="Trigger timerOutput if cancelled" inherits_from_parent="0" content_type="0" value="0" default_value="1" tooltip="If the box is currently delaying at least one signal and cancelled, output will be stimulated." id="6" />
                                 </Box>
+                                <Box name="Text Edit (3)" id="11" localization="8" tooltip="Send the text you entered when the input is stimulated." plugin="textedit_plugin" x="623" y="690">
+                                  <bitmap>media/images/box/interaction/vocabulary.png</bitmap>
+                                  <script language="4">
+                                    <content>
+                                      <![CDATA[# /!\ Generated content. Do not edit!
+class MyClass(GeneratedClass):
+	def __init__(self):
+		GeneratedClass.__init__(self)
+
+	def onInput_onStart(self):
+		self.onStopped("REACH_THE_SKY")]]>
+                                    </content>
+                                  </script>
+                                  <pluginContent>
+                                    <text>
+                                      <![CDATA[REACH_THE_SKY]]>
+                                    </text>
+                                  </pluginContent>
+                                  <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
+                                  <Input name="onStart" type="1" type_size="1" nature="1" inner="0" tooltip="To send the text on the output." id="2" />
+                                  <Output name="onStopped" type="3" type_size="1" nature="2" inner="0" tooltip="The text you entered." id="3" />
+                                </Box>
                                 <Link inputowner="8" indexofinput="2" outputowner="1" indexofoutput="3" />
                                 <Link inputowner="10" indexofinput="2" outputowner="8" indexofoutput="4" />
                                 <Link inputowner="1" indexofinput="2" outputowner="0" indexofoutput="2" />
@@ -11328,13 +11961,14 @@ class MyClass(GeneratedClass):
                                 <Link inputowner="6" indexofinput="2" outputowner="10" indexofoutput="4" />
                                 <Link inputowner="13" indexofinput="3" outputowner="6" indexofoutput="4" />
                                 <Link inputowner="13" indexofinput="2" outputowner="2" indexofoutput="4" />
-                                <Link inputowner="4" indexofinput="2" outputowner="10" indexofoutput="4" />
                                 <Link inputowner="13" indexofinput="4" outputowner="4" indexofoutput="5" />
                                 <Link inputowner="0" indexofinput="4" outputowner="4" indexofoutput="6" />
                                 <Link inputowner="7" indexofinput="2" outputowner="9" indexofoutput="4" />
                                 <Link inputowner="5" indexofinput="2" outputowner="7" indexofoutput="3" />
                                 <Link inputowner="9" indexofinput="2" outputowner="13" indexofoutput="5" />
                                 <Link inputowner="0" indexofinput="4" outputowner="5" indexofoutput="4" />
+                                <Link inputowner="11" indexofinput="2" outputowner="10" indexofoutput="4" />
+                                <Link inputowner="4" indexofinput="2" outputowner="11" indexofoutput="3" />
                               </Diagram>
                             </BehaviorKeyframe>
                           </BehaviorLayer>
@@ -12207,6 +12841,28 @@ class MyClass(GeneratedClass):
                                   <Output name="onSuccess" type="1" type_size="1" nature="2" inner="0" tooltip="" id="5" />
                                   <Output name="onContinue" type="1" type_size="1" nature="2" inner="0" tooltip="" id="6" />
                                 </Box>
+                                <Box name="Text Edit (1)" id="3" localization="8" tooltip="Send the text you entered when the input is stimulated." plugin="textedit_plugin" x="407" y="592">
+                                  <bitmap>media/images/box/interaction/vocabulary.png</bitmap>
+                                  <script language="4">
+                                    <content>
+                                      <![CDATA[# /!\ Generated content. Do not edit!
+class MyClass(GeneratedClass):
+	def __init__(self):
+		GeneratedClass.__init__(self)
+
+	def onInput_onStart(self):
+		self.onStopped("LOOK_AROUND")]]>
+                                    </content>
+                                  </script>
+                                  <pluginContent>
+                                    <text>
+                                      <![CDATA[LOOK_AROUND]]>
+                                    </text>
+                                  </pluginContent>
+                                  <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
+                                  <Input name="onStart" type="1" type_size="1" nature="1" inner="0" tooltip="To send the text on the output." id="2" />
+                                  <Output name="onStopped" type="3" type_size="1" nature="2" inner="0" tooltip="The text you entered." id="3" />
+                                </Box>
                                 <Link inputowner="17" indexofinput="2" outputowner="14" indexofoutput="3" />
                                 <Link inputowner="13" indexofinput="2" outputowner="17" indexofoutput="4" />
                                 <Link inputowner="9" indexofinput="2" outputowner="13" indexofoutput="5" />
@@ -12219,9 +12875,10 @@ class MyClass(GeneratedClass):
                                 <Link inputowner="13" indexofinput="3" outputowner="7" indexofoutput="4" />
                                 <Link inputowner="2" indexofinput="2" outputowner="1" indexofoutput="3" />
                                 <Link inputowner="14" indexofinput="2" outputowner="2" indexofoutput="4" />
-                                <Link inputowner="6" indexofinput="2" outputowner="10" indexofoutput="4" />
                                 <Link inputowner="13" indexofinput="4" outputowner="6" indexofoutput="5" />
                                 <Link inputowner="0" indexofinput="4" outputowner="6" indexofoutput="6" />
+                                <Link inputowner="3" indexofinput="2" outputowner="10" indexofoutput="4" />
+                                <Link inputowner="6" indexofinput="2" outputowner="3" indexofoutput="3" />
                               </Diagram>
                             </BehaviorKeyframe>
                           </BehaviorLayer>
@@ -12996,6 +13653,28 @@ class MyClass(GeneratedClass):
                                   <Output name="onSuccess" type="1" type_size="1" nature="2" inner="0" tooltip="" id="5" />
                                   <Output name="onContinue" type="1" type_size="1" nature="2" inner="0" tooltip="" id="6" />
                                 </Box>
+                                <Box name="Text Edit (2)" id="6" localization="8" tooltip="Send the text you entered when the input is stimulated." plugin="textedit_plugin" x="594" y="677">
+                                  <bitmap>media/images/box/interaction/vocabulary.png</bitmap>
+                                  <script language="4">
+                                    <content>
+                                      <![CDATA[# /!\ Generated content. Do not edit!
+class MyClass(GeneratedClass):
+	def __init__(self):
+		GeneratedClass.__init__(self)
+
+	def onInput_onStart(self):
+		self.onStopped("LONG_WAVE")]]>
+                                    </content>
+                                  </script>
+                                  <pluginContent>
+                                    <text>
+                                      <![CDATA[LONG_WAVE]]>
+                                    </text>
+                                  </pluginContent>
+                                  <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
+                                  <Input name="onStart" type="1" type_size="1" nature="1" inner="0" tooltip="To send the text on the output." id="2" />
+                                  <Output name="onStopped" type="3" type_size="1" nature="2" inner="0" tooltip="The text you entered." id="3" />
+                                </Box>
                                 <Link inputowner="17" indexofinput="2" outputowner="14" indexofoutput="3" />
                                 <Link inputowner="13" indexofinput="2" outputowner="17" indexofoutput="4" />
                                 <Link inputowner="2" indexofinput="2" outputowner="1" indexofoutput="3" />
@@ -13008,9 +13687,10 @@ class MyClass(GeneratedClass):
                                 <Link inputowner="4" indexofinput="2" outputowner="5" indexofoutput="3" />
                                 <Link inputowner="9" indexofinput="2" outputowner="13" indexofoutput="5" />
                                 <Link inputowner="0" indexofinput="4" outputowner="4" indexofoutput="4" />
-                                <Link inputowner="3" indexofinput="2" outputowner="10" indexofoutput="4" />
                                 <Link inputowner="13" indexofinput="4" outputowner="3" indexofoutput="5" />
                                 <Link inputowner="0" indexofinput="4" outputowner="3" indexofoutput="6" />
+                                <Link inputowner="6" indexofinput="2" outputowner="10" indexofoutput="4" />
+                                <Link inputowner="3" indexofinput="2" outputowner="6" indexofoutput="3" />
                               </Diagram>
                             </BehaviorKeyframe>
                           </BehaviorLayer>
@@ -13737,12 +14417,12 @@ class MyClass(GeneratedClass):
 		GeneratedClass.__init__(self)
 
 	def onInput_onStart(self):
-		self.onStopped("\"How do you do? I\'m Mole.\"")]]>
+		self.onStopped("\"How do you do? I\'m MoCLAPPING_PLAINle.\"")]]>
                                     </content>
                                   </script>
                                   <pluginContent>
                                     <text>
-                                      <![CDATA["How do you do? I'm Mole."]]>
+                                      <![CDATA["How do you do? I'm MoCLAPPING_PLAINle."]]>
                                     </text>
                                   </pluginContent>
                                   <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
@@ -14170,7 +14850,7 @@ class MyClass(GeneratedClass):
                                   <Resource name="Left eye leds" type="Lock" timeout="1" />
                                   <Resource name="Right eye leds" type="Lock" timeout="1" />
                                 </Box>
-                                <Box name="get_pose" id="12" localization="8" tooltip="" x="1092" y="679">
+                                <Box name="get_pose" id="12" localization="8" tooltip="" x="1183" y="766">
                                   <bitmap>media/images/box/box-python-script.png</bitmap>
                                   <script language="4">
                                     <content>
@@ -14238,6 +14918,28 @@ class MyClass(GeneratedClass):
                                   <Output name="onSuccess" type="1" type_size="1" nature="2" inner="0" tooltip="" id="5" />
                                   <Output name="onContinue" type="1" type_size="1" nature="2" inner="0" tooltip="" id="6" />
                                 </Box>
+                                <Box name="Text Edit (4)" id="15" localization="8" tooltip="Send the text you entered when the input is stimulated." plugin="textedit_plugin" x="798" y="860">
+                                  <bitmap>media/images/box/interaction/vocabulary.png</bitmap>
+                                  <script language="4">
+                                    <content>
+                                      <![CDATA[# /!\ Generated content. Do not edit!
+class MyClass(GeneratedClass):
+	def __init__(self):
+		GeneratedClass.__init__(self)
+
+	def onInput_onStart(self):
+		self.onStopped("BOW_SHORT_1")]]>
+                                    </content>
+                                  </script>
+                                  <pluginContent>
+                                    <text>
+                                      <![CDATA[BOW_SHORT_1]]>
+                                    </text>
+                                  </pluginContent>
+                                  <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
+                                  <Input name="onStart" type="1" type_size="1" nature="1" inner="0" tooltip="To send the text on the output." id="2" />
+                                  <Output name="onStopped" type="3" type_size="1" nature="2" inner="0" tooltip="The text you entered." id="3" />
+                                </Box>
                                 <Link inputowner="17" indexofinput="2" outputowner="14" indexofoutput="3" />
                                 <Link inputowner="13" indexofinput="2" outputowner="17" indexofoutput="4" />
                                 <Link inputowner="9" indexofinput="2" outputowner="13" indexofoutput="5" />
@@ -14254,9 +14956,10 @@ class MyClass(GeneratedClass):
                                 <Link inputowner="11" indexofinput="2" outputowner="8" indexofoutput="4" />
                                 <Link inputowner="13" indexofinput="3" outputowner="11" indexofoutput="4" />
                                 <Link inputowner="8" indexofinput="2" outputowner="7" indexofoutput="4" />
-                                <Link inputowner="12" indexofinput="2" outputowner="11" indexofoutput="4" />
                                 <Link inputowner="13" indexofinput="4" outputowner="12" indexofoutput="5" />
                                 <Link inputowner="0" indexofinput="4" outputowner="12" indexofoutput="6" />
+                                <Link inputowner="15" indexofinput="2" outputowner="11" indexofoutput="4" />
+                                <Link inputowner="12" indexofinput="2" outputowner="15" indexofoutput="3" />
                               </Diagram>
                             </BehaviorKeyframe>
                           </BehaviorLayer>
@@ -14881,7 +15584,7 @@ class MyClass(GeneratedClass):
                                   <Parameter name="Timeout (s)" inherits_from_parent="0" content_type="2" value="2" default_value="1" min="0" max="5000" tooltip="Duration the box waits before stimulating the output." id="5" />
                                   <Parameter name="Trigger timerOutput if cancelled" inherits_from_parent="0" content_type="0" value="0" default_value="1" tooltip="If the box is currently delaying at least one signal and cancelled, output will be stimulated." id="6" />
                                 </Box>
-                                <Box name="get_pose" id="8" localization="8" tooltip="" x="577" y="604">
+                                <Box name="get_pose" id="8" localization="8" tooltip="" x="588" y="662">
                                   <bitmap>media/images/box/box-python-script.png</bitmap>
                                   <script language="4">
                                     <content>
@@ -14949,6 +15652,28 @@ class MyClass(GeneratedClass):
                                   <Output name="onSuccess" type="1" type_size="1" nature="2" inner="0" tooltip="" id="5" />
                                   <Output name="onContinue" type="1" type_size="1" nature="2" inner="0" tooltip="" id="6" />
                                 </Box>
+                                <Box name="Text Edit (3)" id="15" localization="8" tooltip="Send the text you entered when the input is stimulated." plugin="textedit_plugin" x="312" y="666">
+                                  <bitmap>media/images/box/interaction/vocabulary.png</bitmap>
+                                  <script language="4">
+                                    <content>
+                                      <![CDATA[# /!\ Generated content. Do not edit!
+class MyClass(GeneratedClass):
+	def __init__(self):
+		GeneratedClass.__init__(self)
+
+	def onInput_onStart(self):
+		self.onStopped("ROWING")]]>
+                                    </content>
+                                  </script>
+                                  <pluginContent>
+                                    <text>
+                                      <![CDATA[ROWING]]>
+                                    </text>
+                                  </pluginContent>
+                                  <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
+                                  <Input name="onStart" type="1" type_size="1" nature="1" inner="0" tooltip="To send the text on the output." id="2" />
+                                  <Output name="onStopped" type="3" type_size="1" nature="2" inner="0" tooltip="The text you entered." id="3" />
+                                </Box>
                                 <Link inputowner="2" indexofinput="2" outputowner="1" indexofoutput="3" />
                                 <Link inputowner="1" indexofinput="2" outputowner="0" indexofoutput="2" />
                                 <Link inputowner="3" indexofinput="2" outputowner="10" indexofoutput="4" />
@@ -14961,9 +15686,10 @@ class MyClass(GeneratedClass):
                                 <Link inputowner="5" indexofinput="2" outputowner="6" indexofoutput="3" />
                                 <Link inputowner="9" indexofinput="2" outputowner="13" indexofoutput="5" />
                                 <Link inputowner="0" indexofinput="4" outputowner="5" indexofoutput="4" />
-                                <Link inputowner="8" indexofinput="2" outputowner="10" indexofoutput="4" />
                                 <Link inputowner="13" indexofinput="4" outputowner="8" indexofoutput="5" />
                                 <Link inputowner="0" indexofinput="4" outputowner="8" indexofoutput="6" />
+                                <Link inputowner="8" indexofinput="2" outputowner="15" indexofoutput="3" />
+                                <Link inputowner="15" indexofinput="2" outputowner="10" indexofoutput="4" />
                               </Diagram>
                             </BehaviorKeyframe>
                           </BehaviorLayer>
@@ -15726,6 +16452,28 @@ class MyClass(GeneratedClass):
                                   <Output name="onSuccess" type="1" type_size="1" nature="2" inner="0" tooltip="" id="5" />
                                   <Output name="onContinue" type="1" type_size="1" nature="2" inner="0" tooltip="" id="6" />
                                 </Box>
+                                <Box name="Text Edit (1)" id="15" localization="8" tooltip="Send the text you entered when the input is stimulated." plugin="textedit_plugin" x="534" y="678">
+                                  <bitmap>media/images/box/interaction/vocabulary.png</bitmap>
+                                  <script language="4">
+                                    <content>
+                                      <![CDATA[# /!\ Generated content. Do not edit!
+class MyClass(GeneratedClass):
+	def __init__(self):
+		GeneratedClass.__init__(self)
+
+	def onInput_onStart(self):
+		self.onStopped("FLYING_NAO")]]>
+                                    </content>
+                                  </script>
+                                  <pluginContent>
+                                    <text>
+                                      <![CDATA[FLYING_NAO]]>
+                                    </text>
+                                  </pluginContent>
+                                  <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
+                                  <Input name="onStart" type="1" type_size="1" nature="1" inner="0" tooltip="To send the text on the output." id="2" />
+                                  <Output name="onStopped" type="3" type_size="1" nature="2" inner="0" tooltip="The text you entered." id="3" />
+                                </Box>
                                 <Link inputowner="17" indexofinput="2" outputowner="14" indexofoutput="3" />
                                 <Link inputowner="13" indexofinput="2" outputowner="17" indexofoutput="4" />
                                 <Link inputowner="9" indexofinput="2" outputowner="13" indexofoutput="5" />
@@ -15738,9 +16486,10 @@ class MyClass(GeneratedClass):
                                 <Link inputowner="3" indexofinput="2" outputowner="10" indexofoutput="4" />
                                 <Link inputowner="13" indexofinput="3" outputowner="3" indexofoutput="4" />
                                 <Link inputowner="14" indexofinput="2" outputowner="2" indexofoutput="4" />
-                                <Link inputowner="6" indexofinput="2" outputowner="10" indexofoutput="4" />
                                 <Link inputowner="13" indexofinput="4" outputowner="6" indexofoutput="5" />
                                 <Link inputowner="0" indexofinput="4" outputowner="6" indexofoutput="6" />
+                                <Link inputowner="15" indexofinput="2" outputowner="10" indexofoutput="4" />
+                                <Link inputowner="6" indexofinput="2" outputowner="15" indexofoutput="3" />
                               </Diagram>
                             </BehaviorKeyframe>
                           </BehaviorLayer>
@@ -16421,7 +17170,7 @@ class MyClass(GeneratedClass):
                                   <Parameter name="Timeout (s)" inherits_from_parent="0" content_type="2" value="2" default_value="1" min="0" max="5000" tooltip="Duration the box waits before stimulating the output." id="5" />
                                   <Parameter name="Trigger timerOutput if cancelled" inherits_from_parent="0" content_type="0" value="0" default_value="1" tooltip="If the box is currently delaying at least one signal and cancelled, output will be stimulated." id="6" />
                                 </Box>
-                                <Box name="get_pose" id="8" localization="8" tooltip="" x="908" y="649">
+                                <Box name="get_pose" id="8" localization="8" tooltip="" x="1017" y="690">
                                   <bitmap>media/images/box/box-python-script.png</bitmap>
                                   <script language="4">
                                     <content>
@@ -16489,6 +17238,28 @@ class MyClass(GeneratedClass):
                                   <Output name="onSuccess" type="1" type_size="1" nature="2" inner="0" tooltip="" id="5" />
                                   <Output name="onContinue" type="1" type_size="1" nature="2" inner="0" tooltip="" id="6" />
                                 </Box>
+                                <Box name="Text Edit (3)" id="15" localization="8" tooltip="Send the text you entered when the input is stimulated." plugin="textedit_plugin" x="654" y="737">
+                                  <bitmap>media/images/box/interaction/vocabulary.png</bitmap>
+                                  <script language="4">
+                                    <content>
+                                      <![CDATA[# /!\ Generated content. Do not edit!
+class MyClass(GeneratedClass):
+	def __init__(self):
+		GeneratedClass.__init__(self)
+
+	def onInput_onStart(self):
+		self.onStopped("LOOK_UP")]]>
+                                    </content>
+                                  </script>
+                                  <pluginContent>
+                                    <text>
+                                      <![CDATA[LOOK_UP]]>
+                                    </text>
+                                  </pluginContent>
+                                  <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
+                                  <Input name="onStart" type="1" type_size="1" nature="1" inner="0" tooltip="To send the text on the output." id="2" />
+                                  <Output name="onStopped" type="3" type_size="1" nature="2" inner="0" tooltip="The text you entered." id="3" />
+                                </Box>
                                 <Link inputowner="2" indexofinput="2" outputowner="1" indexofoutput="3" />
                                 <Link inputowner="1" indexofinput="2" outputowner="0" indexofoutput="2" />
                                 <Link inputowner="4" indexofinput="2" outputowner="2" indexofoutput="4" />
@@ -16501,9 +17272,10 @@ class MyClass(GeneratedClass):
                                 <Link inputowner="6" indexofinput="2" outputowner="7" indexofoutput="3" />
                                 <Link inputowner="9" indexofinput="2" outputowner="13" indexofoutput="5" />
                                 <Link inputowner="0" indexofinput="4" outputowner="6" indexofoutput="4" />
-                                <Link inputowner="8" indexofinput="2" outputowner="10" indexofoutput="4" />
                                 <Link inputowner="13" indexofinput="4" outputowner="8" indexofoutput="5" />
                                 <Link inputowner="0" indexofinput="4" outputowner="8" indexofoutput="6" />
+                                <Link inputowner="8" indexofinput="2" outputowner="15" indexofoutput="3" />
+                                <Link inputowner="15" indexofinput="2" outputowner="10" indexofoutput="4" />
                               </Diagram>
                             </BehaviorKeyframe>
                           </BehaviorLayer>
@@ -17787,7 +18559,7 @@ class MyClass(GeneratedClass):
                                     </BehaviorLayer>
                                   </Timeline>
                                 </Box>
-                                <Box name="get_pose" id="8" localization="8" tooltip="" x="729" y="670">
+                                <Box name="get_pose" id="8" localization="8" tooltip="" x="775" y="710">
                                   <bitmap>media/images/box/box-python-script.png</bitmap>
                                   <script language="4">
                                     <content>
@@ -17855,6 +18627,28 @@ class MyClass(GeneratedClass):
                                   <Output name="onSuccess" type="1" type_size="1" nature="2" inner="0" tooltip="" id="5" />
                                   <Output name="onContinue" type="1" type_size="1" nature="2" inner="0" tooltip="" id="6" />
                                 </Box>
+                                <Box name="Text Edit (4)" id="15" localization="8" tooltip="Send the text you entered when the input is stimulated." plugin="textedit_plugin" x="490" y="671">
+                                  <bitmap>media/images/box/interaction/vocabulary.png</bitmap>
+                                  <script language="4">
+                                    <content>
+                                      <![CDATA[# /!\ Generated content. Do not edit!
+class MyClass(GeneratedClass):
+	def __init__(self):
+		GeneratedClass.__init__(self)
+
+	def onInput_onStart(self):
+		self.onStopped("CLAPPING_PLAIN")]]>
+                                    </content>
+                                  </script>
+                                  <pluginContent>
+                                    <text>
+                                      <![CDATA[CLAPPING_PLAIN]]>
+                                    </text>
+                                  </pluginContent>
+                                  <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
+                                  <Input name="onStart" type="1" type_size="1" nature="1" inner="0" tooltip="To send the text on the output." id="2" />
+                                  <Output name="onStopped" type="3" type_size="1" nature="2" inner="0" tooltip="The text you entered." id="3" />
+                                </Box>
                                 <Link inputowner="17" indexofinput="2" outputowner="14" indexofoutput="3" />
                                 <Link inputowner="13" indexofinput="2" outputowner="17" indexofoutput="4" />
                                 <Link inputowner="9" indexofinput="2" outputowner="13" indexofoutput="5" />
@@ -17869,9 +18663,436 @@ class MyClass(GeneratedClass):
                                 <Link inputowner="10" indexofinput="2" outputowner="2" indexofoutput="4" />
                                 <Link inputowner="3" indexofinput="2" outputowner="10" indexofoutput="4" />
                                 <Link inputowner="13" indexofinput="3" outputowner="3" indexofoutput="3" />
-                                <Link inputowner="8" indexofinput="2" outputowner="10" indexofoutput="4" />
                                 <Link inputowner="13" indexofinput="4" outputowner="8" indexofoutput="5" />
                                 <Link inputowner="0" indexofinput="4" outputowner="8" indexofoutput="6" />
+                                <Link inputowner="15" indexofinput="2" outputowner="10" indexofoutput="4" />
+                                <Link inputowner="8" indexofinput="2" outputowner="15" indexofoutput="3" />
+                              </Diagram>
+                            </BehaviorKeyframe>
+                          </BehaviorLayer>
+                        </Timeline>
+                      </Box>
+                      <Box name="Positive_moral" id="9" localization="8" tooltip="This box is empty and should be used to create any box diagram you would like.&#x0A;&#x0A;To edit its diagram, double-click on it." x="1404" y="344">
+                        <bitmap>media/images/box/box-diagram.png</bitmap>
+                        <script language="4">
+                          <content>
+                            <![CDATA[]]>
+                          </content>
+                        </script>
+                        <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when diagram is loaded." id="1" />
+                        <Input name="onStart" type="1" type_size="1" nature="2" inner="0" tooltip="Box behavior starts when a signal is received on this input." id="2" />
+                        <Input name="onStop" type="1" type_size="1" nature="3" inner="0" tooltip="Box behavior stops when a signal is received on this input." id="3" />
+                        <Output name="onStopped" type="1" type_size="1" nature="1" inner="0" tooltip="Signal sent when box behavior is finished." id="4" />
+                        <Timeline enable="0">
+                          <BehaviorLayer name="behavior_layer1">
+                            <BehaviorKeyframe name="keyframe1" index="1">
+                              <Diagram>
+                                <Box name="Delay" id="14" localization="8" tooltip="Wait a moment before triggering the output. &#x0A;Can be stopped anytime. &#x0A;Multiple inputs will trigger multiple outputs." x="191" y="90">
+                                  <bitmap>media/images/box/wait.png</bitmap>
+                                  <script language="4">
+                                    <content>
+                                      <![CDATA[class MyClass(GeneratedClass):
+    def __init__(self):
+        GeneratedClass.__init__(self, False)
+
+    def onLoad(self):
+        self.delayed = []
+
+    def onUnload(self):
+        self.cancelDelays()
+
+    def cancelDelays(self):
+        cancel_list = list(self.delayed)
+        for d in cancel_list:
+            d.cancel()
+
+    def cleanDelay(self, fut, fut_ref):
+        self.delayed.remove(fut)
+
+    def triggerOutput(self):
+        self.timerOutput()
+
+    def onInput_onStart(self):
+        import qi
+        import functools
+        delay_future = qi.async(self.triggerOutput, delay=int(self.getParameter("Timeout (s)") * 1000 * 1000))
+        # keep the async operation in an array for cancel
+        # and remove it when it is finished in the callback
+        self.delayed.append(delay_future)
+        bound_clean = functools.partial(self.cleanDelay, delay_future)
+        delay_future.addCallback(bound_clean)
+
+    def onInput_onStop(self):
+        if self.getParameter("Trigger timerOutput if cancelled") and self.delayed:
+            self.timerOutput()
+        self.onUnload()]]>
+                                    </content>
+                                  </script>
+                                  <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when diagram is loaded." id="1" />
+                                  <Input name="onStart" type="1" type_size="1" nature="2" inner="0" tooltip="Start the Delay box with the configured timeout value." id="2" />
+                                  <Input name="onStop" type="1" type_size="1" nature="3" inner="0" tooltip="Stop the wait and stimulate the output." id="3" />
+                                  <Output name="timerOutput" type="1" type_size="1" nature="1" inner="0" tooltip="Send a bang once delay set in parameters is elapsed, or if the box is stopped and the appropriate parameter is set." id="4" />
+                                  <Parameter name="Timeout (s)" inherits_from_parent="0" content_type="2" value="2" default_value="1" min="0" max="5000" tooltip="Duration the box waits before stimulating the output." id="5" />
+                                  <Parameter name="Trigger timerOutput if cancelled" inherits_from_parent="0" content_type="0" value="0" default_value="1" tooltip="If the box is currently delaying at least one signal and cancelled, output will be stimulated." id="6" />
+                                </Box>
+                                <Box name="Text Edit" id="1" localization="8" tooltip="Send the text you entered when the input is stimulated." plugin="textedit_plugin" x="183" y="319">
+                                  <bitmap>media/images/box/interaction/vocabulary.png</bitmap>
+                                  <script language="4">
+                                    <content>
+                                      <![CDATA[# /!\ Generated content. Do not edit!
+class MyClass(GeneratedClass):
+	def __init__(self):
+		GeneratedClass.__init__(self)
+
+	def onInput_onStart(self):
+		self.onStopped("What do you think the moral of the story is?")]]>
+                                    </content>
+                                  </script>
+                                  <pluginContent>
+                                    <text>
+                                      <![CDATA[What do you think the moral of the story is?]]>
+                                    </text>
+                                  </pluginContent>
+                                  <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
+                                  <Input name="onStart" type="1" type_size="1" nature="1" inner="0" tooltip="To send the text on the output." id="2" />
+                                  <Output name="onStopped" type="3" type_size="1" nature="2" inner="0" tooltip="The text you entered." id="3" />
+                                </Box>
+                                <Box name="Animated Say Text" id="2" localization="8" tooltip="Say the text received on its input and move during its speech.&#x0A;" x="418" y="89">
+                                  <bitmap>media/images/box/interaction/say.png</bitmap>
+                                  <script language="4">
+                                    <content>
+                                      <![CDATA[import time
+
+class MyClass(GeneratedClass):
+    def __init__(self):
+        GeneratedClass.__init__(self, False)
+
+    def onLoad(self):
+        self.tts = self.session().service('ALAnimatedSpeech')
+        self.ttsStop = self.session().service('ALAnimatedSpeech') #Create another service as wait is blocking if audioout is remote
+        self.bIsRunning = False
+        self.ids = []
+
+    def onUnload(self):
+        for id in self.ids:
+            try:
+                self.ttsStop.stop(id)
+            except:
+                pass
+        while( self.bIsRunning ):
+            time.sleep( 0.2 )
+
+    def onInput_onStart(self, p):
+        self.bIsRunning = True
+        try:
+            movement = self.getParameter("Speaking movement mode")
+            sentence = "\RSPD="+ str( self.getParameter("Speed (%)") ) + "\ "
+            sentence += "\VCT="+ str( self.getParameter("Voice shaping (%)") ) + "\ "
+            sentence += str(p)
+            sentence +=  "\RST\ "
+            id = self.tts.pCall("say",str(sentence), {"speakingMovementMode":movement})
+            self.ids.append(id)
+            self.tts.wait(id)
+        finally:
+            try:
+                self.ids.remove(id)
+            except:
+                pass
+            if( self.ids == [] ):
+                self.onStopped() # activate output of the box
+                self.bIsRunning = False
+
+    def onInput_onStop(self):
+        self.onUnload()]]>
+                                    </content>
+                                  </script>
+                                  <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
+                                  <Input name="onStart" type="3" type_size="1" nature="2" inner="0" tooltip="Box behavior starts when a signal is received on this Input." id="2" />
+                                  <Input name="onStop" type="1" type_size="1" nature="3" inner="0" tooltip="Box behavior stops when a signal is received on this Input." id="3" />
+                                  <Output name="onStopped" type="1" type_size="1" nature="1" inner="0" tooltip="Signal sent when Box behavior is finished." id="4" />
+                                  <Parameter name="Voice shaping (%)" inherits_from_parent="1" content_type="1" value="125" default_value="100" min="50" max="150" tooltip='Used to modify at runtime the voice feature (tone, speed). In a slighty&#x0A;different way than pitch and speed, it gives a kind of &quot;gender or age&#x0A;modification&quot; effect.&#x0A;&#x0A;For instance, a quite good male derivation of female voice can be&#x0A;obtained setting this parameter to 78%.&#x0A;&#x0A;Note: For a better effect, you can compensate this parameter with the&#x0A;speed parameter. For example, if you want to decrease by 20% the voice&#x0A;shaping, you will have to increase by 20% the speed to keep a constant&#x0A;average speed.' id="5" />
+                                  <Parameter name="Speed (%)" inherits_from_parent="1" content_type="1" value="84" default_value="100" min="50" max="200" tooltip="Changes the speed of the voice.&#x0A;&#x0A;Note: For a better effect, you can compensate this parameter with the voice&#x0A;shaping parameter. For example, if you want to increase by 20% the speed, you&#x0A;will have to decrease by 20% the voice shaping to keep a constant average&#x0A;speed." id="6" />
+                                  <Parameter name="Speaking movement mode" inherits_from_parent="0" content_type="3" value="contextual" default_value="contextual" custom_choice="0" tooltip="Change the body language mode during the speech.&#x0A;disabled: The robot will only play the animations given by the user through the animation parameter.&#x0A;random: During time the robot has no animation to play, he will launch random neutral animations.&#x0A;contextual: During time the robot has no animation to play, he will try to launch a new one accordingly to the saying text. Every time the robot can&apos;t find a contextual animation he will launch a random neutral animation." id="7">
+                                    <Choice value="disabled" />
+                                    <Choice value="random" />
+                                    <Choice value="contextual" />
+                                  </Parameter>
+                                  <Resource name="Speech" type="Lock" timeout="0" />
+                                </Box>
+                                <Box name="Text Edit (1)" id="3" localization="8" tooltip="Send the text you entered when the input is stimulated." plugin="textedit_plugin" x="1029" y="312">
+                                  <bitmap>media/images/box/interaction/vocabulary.png</bitmap>
+                                  <script language="4">
+                                    <content>
+                                      <![CDATA[# /!\ Generated content. Do not edit!
+class MyClass(GeneratedClass):
+	def __init__(self):
+		GeneratedClass.__init__(self)
+
+	def onInput_onStart(self):
+		self.onStopped("Be friendly and open to new things. Mole steps out of his home, looks around, greets a stranger politely and makes a new friend. Saying thank you at the end shows gratitude for a kind act.")]]>
+                                    </content>
+                                  </script>
+                                  <pluginContent>
+                                    <text>
+                                      <![CDATA[Be friendly and open to new things. Mole steps out of his home, looks around, greets a stranger politely and makes a new friend. Saying thank you at the end shows gratitude for a kind act.]]>
+                                    </text>
+                                  </pluginContent>
+                                  <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
+                                  <Input name="onStart" type="1" type_size="1" nature="1" inner="0" tooltip="To send the text on the output." id="2" />
+                                  <Output name="onStopped" type="3" type_size="1" nature="2" inner="0" tooltip="The text you entered." id="3" />
+                                </Box>
+                                <Box name="Text Edit (2)" id="5" localization="8" tooltip="Send the text you entered when the input is stimulated." plugin="textedit_plugin" x="563" y="300">
+                                  <bitmap>media/images/box/interaction/vocabulary.png</bitmap>
+                                  <script language="4">
+                                    <content>
+                                      <![CDATA[# /!\ Generated content. Do not edit!
+class MyClass(GeneratedClass):
+	def __init__(self):
+		GeneratedClass.__init__(self)
+
+	def onInput_onStart(self):
+		self.onStopped("I think the moral of this story is to ")]]>
+                                    </content>
+                                  </script>
+                                  <pluginContent>
+                                    <text>
+                                      <![CDATA[I think the moral of this story is to ]]>
+                                    </text>
+                                  </pluginContent>
+                                  <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
+                                  <Input name="onStart" type="1" type_size="1" nature="1" inner="0" tooltip="To send the text on the output." id="2" />
+                                  <Output name="onStopped" type="3" type_size="1" nature="2" inner="0" tooltip="The text you entered." id="3" />
+                                </Box>
+                                <Box name="Delay (1)" id="6" localization="8" tooltip="Wait a moment before triggering the output. &#x0A;Can be stopped anytime. &#x0A;Multiple inputs will trigger multiple outputs." x="560" y="75">
+                                  <bitmap>media/images/box/wait.png</bitmap>
+                                  <script language="4">
+                                    <content>
+                                      <![CDATA[class MyClass(GeneratedClass):
+    def __init__(self):
+        GeneratedClass.__init__(self, False)
+
+    def onLoad(self):
+        self.delayed = []
+
+    def onUnload(self):
+        self.cancelDelays()
+
+    def cancelDelays(self):
+        cancel_list = list(self.delayed)
+        for d in cancel_list:
+            d.cancel()
+
+    def cleanDelay(self, fut, fut_ref):
+        self.delayed.remove(fut)
+
+    def triggerOutput(self):
+        self.timerOutput()
+
+    def onInput_onStart(self):
+        import qi
+        import functools
+        delay_future = qi.async(self.triggerOutput, delay=int(self.getParameter("Timeout (s)") * 1000 * 1000))
+        # keep the async operation in an array for cancel
+        # and remove it when it is finished in the callback
+        self.delayed.append(delay_future)
+        bound_clean = functools.partial(self.cleanDelay, delay_future)
+        delay_future.addCallback(bound_clean)
+
+    def onInput_onStop(self):
+        if self.getParameter("Trigger timerOutput if cancelled") and self.delayed:
+            self.timerOutput()
+        self.onUnload()]]>
+                                    </content>
+                                  </script>
+                                  <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when diagram is loaded." id="1" />
+                                  <Input name="onStart" type="1" type_size="1" nature="2" inner="0" tooltip="Start the Delay box with the configured timeout value." id="2" />
+                                  <Input name="onStop" type="1" type_size="1" nature="3" inner="0" tooltip="Stop the wait and stimulate the output." id="3" />
+                                  <Output name="timerOutput" type="1" type_size="1" nature="1" inner="0" tooltip="Send a bang once delay set in parameters is elapsed, or if the box is stopped and the appropriate parameter is set." id="4" />
+                                  <Parameter name="Timeout (s)" inherits_from_parent="0" content_type="2" value="5" default_value="1" min="0" max="5000" tooltip="Duration the box waits before stimulating the output." id="5" />
+                                  <Parameter name="Trigger timerOutput if cancelled" inherits_from_parent="0" content_type="0" value="0" default_value="1" tooltip="If the box is currently delaying at least one signal and cancelled, output will be stimulated." id="6" />
+                                </Box>
+                                <Box name="Delay (2)" id="8" localization="8" tooltip="Wait a moment before triggering the output. &#x0A;Can be stopped anytime. &#x0A;Multiple inputs will trigger multiple outputs." x="940" y="59">
+                                  <bitmap>media/images/box/wait.png</bitmap>
+                                  <script language="4">
+                                    <content>
+                                      <![CDATA[class MyClass(GeneratedClass):
+    def __init__(self):
+        GeneratedClass.__init__(self, False)
+
+    def onLoad(self):
+        self.delayed = []
+
+    def onUnload(self):
+        self.cancelDelays()
+
+    def cancelDelays(self):
+        cancel_list = list(self.delayed)
+        for d in cancel_list:
+            d.cancel()
+
+    def cleanDelay(self, fut, fut_ref):
+        self.delayed.remove(fut)
+
+    def triggerOutput(self):
+        self.timerOutput()
+
+    def onInput_onStart(self):
+        import qi
+        import functools
+        delay_future = qi.async(self.triggerOutput, delay=int(self.getParameter("Timeout (s)") * 1000 * 1000))
+        # keep the async operation in an array for cancel
+        # and remove it when it is finished in the callback
+        self.delayed.append(delay_future)
+        bound_clean = functools.partial(self.cleanDelay, delay_future)
+        delay_future.addCallback(bound_clean)
+
+    def onInput_onStop(self):
+        if self.getParameter("Trigger timerOutput if cancelled") and self.delayed:
+            self.timerOutput()
+        self.onUnload()]]>
+                                    </content>
+                                  </script>
+                                  <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when diagram is loaded." id="1" />
+                                  <Input name="onStart" type="1" type_size="1" nature="2" inner="0" tooltip="Start the Delay box with the configured timeout value." id="2" />
+                                  <Input name="onStop" type="1" type_size="1" nature="3" inner="0" tooltip="Stop the wait and stimulate the output." id="3" />
+                                  <Output name="timerOutput" type="1" type_size="1" nature="1" inner="0" tooltip="Send a bang once delay set in parameters is elapsed, or if the box is stopped and the appropriate parameter is set." id="4" />
+                                  <Parameter name="Timeout (s)" inherits_from_parent="0" content_type="2" value="1" default_value="1" min="0" max="5000" tooltip="Duration the box waits before stimulating the output." id="5" />
+                                  <Parameter name="Trigger timerOutput if cancelled" inherits_from_parent="0" content_type="0" value="0" default_value="1" tooltip="If the box is currently delaying at least one signal and cancelled, output will be stimulated." id="6" />
+                                </Box>
+                                <Box name="Animated Say Text (1)" id="4" localization="8" tooltip="Say the text received on its input and move during its speech.&#x0A;" x="776" y="124">
+                                  <bitmap>media/images/box/interaction/say.png</bitmap>
+                                  <script language="4">
+                                    <content>
+                                      <![CDATA[import time
+
+class MyClass(GeneratedClass):
+    def __init__(self):
+        GeneratedClass.__init__(self, False)
+
+    def onLoad(self):
+        self.tts = self.session().service('ALAnimatedSpeech')
+        self.ttsStop = self.session().service('ALAnimatedSpeech') #Create another service as wait is blocking if audioout is remote
+        self.bIsRunning = False
+        self.ids = []
+
+    def onUnload(self):
+        for id in self.ids:
+            try:
+                self.ttsStop.stop(id)
+            except:
+                pass
+        while( self.bIsRunning ):
+            time.sleep( 0.2 )
+
+    def onInput_onStart(self, p):
+        self.bIsRunning = True
+        try:
+            movement = self.getParameter("Speaking movement mode")
+            sentence = "\RSPD="+ str( self.getParameter("Speed (%)") ) + "\ "
+            sentence += "\VCT="+ str( self.getParameter("Voice shaping (%)") ) + "\ "
+            sentence += str(p)
+            sentence +=  "\RST\ "
+            id = self.tts.pCall("say",str(sentence), {"speakingMovementMode":movement})
+            self.ids.append(id)
+            self.tts.wait(id)
+        finally:
+            try:
+                self.ids.remove(id)
+            except:
+                pass
+            if( self.ids == [] ):
+                self.onStopped() # activate output of the box
+                self.bIsRunning = False
+
+    def onInput_onStop(self):
+        self.onUnload()]]>
+                                    </content>
+                                  </script>
+                                  <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
+                                  <Input name="onStart" type="3" type_size="1" nature="2" inner="0" tooltip="Box behavior starts when a signal is received on this Input." id="2" />
+                                  <Input name="onStop" type="1" type_size="1" nature="3" inner="0" tooltip="Box behavior stops when a signal is received on this Input." id="3" />
+                                  <Output name="onStopped" type="1" type_size="1" nature="1" inner="0" tooltip="Signal sent when Box behavior is finished." id="4" />
+                                  <Parameter name="Voice shaping (%)" inherits_from_parent="1" content_type="1" value="125" default_value="100" min="50" max="150" tooltip='Used to modify at runtime the voice feature (tone, speed). In a slighty&#x0A;different way than pitch and speed, it gives a kind of &quot;gender or age&#x0A;modification&quot; effect.&#x0A;&#x0A;For instance, a quite good male derivation of female voice can be&#x0A;obtained setting this parameter to 78%.&#x0A;&#x0A;Note: For a better effect, you can compensate this parameter with the&#x0A;speed parameter. For example, if you want to decrease by 20% the voice&#x0A;shaping, you will have to increase by 20% the speed to keep a constant&#x0A;average speed.' id="5" />
+                                  <Parameter name="Speed (%)" inherits_from_parent="1" content_type="1" value="84" default_value="100" min="50" max="200" tooltip="Changes the speed of the voice.&#x0A;&#x0A;Note: For a better effect, you can compensate this parameter with the voice&#x0A;shaping parameter. For example, if you want to increase by 20% the speed, you&#x0A;will have to decrease by 20% the voice shaping to keep a constant average&#x0A;speed." id="6" />
+                                  <Parameter name="Speaking movement mode" inherits_from_parent="0" content_type="3" value="contextual" default_value="contextual" custom_choice="0" tooltip="Change the body language mode during the speech.&#x0A;disabled: The robot will only play the animations given by the user through the animation parameter.&#x0A;random: During time the robot has no animation to play, he will launch random neutral animations.&#x0A;contextual: During time the robot has no animation to play, he will try to launch a new one accordingly to the saying text. Every time the robot can&apos;t find a contextual animation he will launch a random neutral animation." id="7">
+                                    <Choice value="disabled" />
+                                    <Choice value="random" />
+                                    <Choice value="contextual" />
+                                  </Parameter>
+                                  <Resource name="Speech" type="Lock" timeout="0" />
+                                </Box>
+                                <Box name="Animated Say Text (2)" id="7" localization="8" tooltip="Say the text received on its input and move during its speech.&#x0A;" x="1345" y="189">
+                                  <bitmap>media/images/box/interaction/say.png</bitmap>
+                                  <script language="4">
+                                    <content>
+                                      <![CDATA[import time
+
+class MyClass(GeneratedClass):
+    def __init__(self):
+        GeneratedClass.__init__(self, False)
+
+    def onLoad(self):
+        self.tts = self.session().service('ALAnimatedSpeech')
+        self.ttsStop = self.session().service('ALAnimatedSpeech') #Create another service as wait is blocking if audioout is remote
+        self.bIsRunning = False
+        self.ids = []
+
+    def onUnload(self):
+        for id in self.ids:
+            try:
+                self.ttsStop.stop(id)
+            except:
+                pass
+        while( self.bIsRunning ):
+            time.sleep( 0.2 )
+
+    def onInput_onStart(self, p):
+        self.bIsRunning = True
+        try:
+            movement = self.getParameter("Speaking movement mode")
+            sentence = "\RSPD="+ str( self.getParameter("Speed (%)") ) + "\ "
+            sentence += "\VCT="+ str( self.getParameter("Voice shaping (%)") ) + "\ "
+            sentence += str(p)
+            sentence +=  "\RST\ "
+            id = self.tts.pCall("say",str(sentence), {"speakingMovementMode":movement})
+            self.ids.append(id)
+            self.tts.wait(id)
+        finally:
+            try:
+                self.ids.remove(id)
+            except:
+                pass
+            if( self.ids == [] ):
+                self.onStopped() # activate output of the box
+                self.bIsRunning = False
+
+    def onInput_onStop(self):
+        self.onUnload()]]>
+                                    </content>
+                                  </script>
+                                  <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
+                                  <Input name="onStart" type="3" type_size="1" nature="2" inner="0" tooltip="Box behavior starts when a signal is received on this Input." id="2" />
+                                  <Input name="onStop" type="1" type_size="1" nature="3" inner="0" tooltip="Box behavior stops when a signal is received on this Input." id="3" />
+                                  <Output name="onStopped" type="1" type_size="1" nature="1" inner="0" tooltip="Signal sent when Box behavior is finished." id="4" />
+                                  <Parameter name="Voice shaping (%)" inherits_from_parent="1" content_type="1" value="125" default_value="100" min="50" max="150" tooltip='Used to modify at runtime the voice feature (tone, speed). In a slighty&#x0A;different way than pitch and speed, it gives a kind of &quot;gender or age&#x0A;modification&quot; effect.&#x0A;&#x0A;For instance, a quite good male derivation of female voice can be&#x0A;obtained setting this parameter to 78%.&#x0A;&#x0A;Note: For a better effect, you can compensate this parameter with the&#x0A;speed parameter. For example, if you want to decrease by 20% the voice&#x0A;shaping, you will have to increase by 20% the speed to keep a constant&#x0A;average speed.' id="5" />
+                                  <Parameter name="Speed (%)" inherits_from_parent="1" content_type="1" value="84" default_value="100" min="50" max="200" tooltip="Changes the speed of the voice.&#x0A;&#x0A;Note: For a better effect, you can compensate this parameter with the voice&#x0A;shaping parameter. For example, if you want to increase by 20% the speed, you&#x0A;will have to decrease by 20% the voice shaping to keep a constant average&#x0A;speed." id="6" />
+                                  <Parameter name="Speaking movement mode" inherits_from_parent="0" content_type="3" value="contextual" default_value="contextual" custom_choice="0" tooltip="Change the body language mode during the speech.&#x0A;disabled: The robot will only play the animations given by the user through the animation parameter.&#x0A;random: During time the robot has no animation to play, he will launch random neutral animations.&#x0A;contextual: During time the robot has no animation to play, he will try to launch a new one accordingly to the saying text. Every time the robot can&apos;t find a contextual animation he will launch a random neutral animation." id="7">
+                                    <Choice value="disabled" />
+                                    <Choice value="random" />
+                                    <Choice value="contextual" />
+                                  </Parameter>
+                                  <Resource name="Speech" type="Lock" timeout="0" />
+                                </Box>
+                                <Link inputowner="2" indexofinput="2" outputowner="1" indexofoutput="3" />
+                                <Link inputowner="1" indexofinput="2" outputowner="14" indexofoutput="4" />
+                                <Link inputowner="6" indexofinput="2" outputowner="2" indexofoutput="4" />
+                                <Link inputowner="5" indexofinput="2" outputowner="6" indexofoutput="4" />
+                                <Link inputowner="14" indexofinput="2" outputowner="0" indexofoutput="2" />
+                                <Link inputowner="3" indexofinput="2" outputowner="8" indexofoutput="4" />
+                                <Link inputowner="4" indexofinput="2" outputowner="5" indexofoutput="3" />
+                                <Link inputowner="8" indexofinput="2" outputowner="4" indexofoutput="4" />
+                                <Link inputowner="7" indexofinput="2" outputowner="3" indexofoutput="3" />
+                                <Link inputowner="0" indexofinput="4" outputowner="7" indexofoutput="4" />
                               </Diagram>
                             </BehaviorKeyframe>
                           </BehaviorLayer>
@@ -17885,7 +19106,8 @@ class MyClass(GeneratedClass):
                       <Link inputowner="5" indexofinput="2" outputowner="4" indexofoutput="4" />
                       <Link inputowner="7" indexofinput="2" outputowner="5" indexofoutput="4" />
                       <Link inputowner="8" indexofinput="2" outputowner="7" indexofoutput="4" />
-                      <Link inputowner="0" indexofinput="4" outputowner="8" indexofoutput="4" />
+                      <Link inputowner="9" indexofinput="2" outputowner="8" indexofoutput="4" />
+                      <Link inputowner="0" indexofinput="4" outputowner="9" indexofoutput="4" />
                     </Diagram>
                   </BehaviorKeyframe>
                 </BehaviorLayer>
@@ -18795,7 +20017,7 @@ class MyClass(GeneratedClass):
                                   <Parameter name="Timeout (s)" inherits_from_parent="0" content_type="2" value="2" default_value="1" min="0" max="5000" tooltip="Duration the box waits before stimulating the output." id="5" />
                                   <Parameter name="Trigger timerOutput if cancelled" inherits_from_parent="0" content_type="0" value="0" default_value="1" tooltip="If the box is currently delaying at least one signal and cancelled, output will be stimulated." id="6" />
                                 </Box>
-                                <Box name="get_pose" id="12" localization="8" tooltip="" x="1474" y="645">
+                                <Box name="get_pose" id="12" localization="8" tooltip="" x="1484" y="704">
                                   <bitmap>media/images/box/box-python-script.png</bitmap>
                                   <script language="4">
                                     <content>
@@ -18863,6 +20085,28 @@ class MyClass(GeneratedClass):
                                   <Output name="onSuccess" type="1" type_size="1" nature="2" inner="0" tooltip="" id="5" />
                                   <Output name="onContinue" type="1" type_size="1" nature="2" inner="0" tooltip="" id="6" />
                                 </Box>
+                                <Box name="Text Edit (4)" id="15" localization="8" tooltip="Send the text you entered when the input is stimulated." plugin="textedit_plugin" x="1192" y="650">
+                                  <bitmap>media/images/box/interaction/vocabulary.png</bitmap>
+                                  <script language="4">
+                                    <content>
+                                      <![CDATA[# /!\ Generated content. Do not edit!
+class MyClass(GeneratedClass):
+	def __init__(self):
+		GeneratedClass.__init__(self)
+
+	def onInput_onStart(self):
+		self.onStopped("LOOK_AROUND")]]>
+                                    </content>
+                                  </script>
+                                  <pluginContent>
+                                    <text>
+                                      <![CDATA[LOOK_AROUND]]>
+                                    </text>
+                                  </pluginContent>
+                                  <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
+                                  <Input name="onStart" type="1" type_size="1" nature="1" inner="0" tooltip="To send the text on the output." id="2" />
+                                  <Output name="onStopped" type="3" type_size="1" nature="2" inner="0" tooltip="The text you entered." id="3" />
+                                </Box>
                                 <Link inputowner="8" indexofinput="2" outputowner="1" indexofoutput="3" />
                                 <Link inputowner="1" indexofinput="2" outputowner="0" indexofoutput="2" />
                                 <Link inputowner="2" indexofinput="2" outputowner="3" indexofoutput="3" />
@@ -18875,11 +20119,12 @@ class MyClass(GeneratedClass):
                                 <Link inputowner="13" indexofinput="3" outputowner="7" indexofoutput="4" />
                                 <Link inputowner="9" indexofinput="2" outputowner="11" indexofoutput="4" />
                                 <Link inputowner="6" indexofinput="2" outputowner="9" indexofoutput="3" />
-                                <Link inputowner="12" indexofinput="2" outputowner="10" indexofoutput="4" />
                                 <Link inputowner="11" indexofinput="2" outputowner="13" indexofoutput="5" />
                                 <Link inputowner="0" indexofinput="4" outputowner="6" indexofoutput="4" />
                                 <Link inputowner="13" indexofinput="4" outputowner="12" indexofoutput="5" />
                                 <Link inputowner="0" indexofinput="4" outputowner="12" indexofoutput="6" />
+                                <Link inputowner="12" indexofinput="2" outputowner="15" indexofoutput="3" />
+                                <Link inputowner="15" indexofinput="2" outputowner="10" indexofoutput="4" />
                               </Diagram>
                             </BehaviorKeyframe>
                           </BehaviorLayer>
@@ -19628,6 +20873,28 @@ class MyClass(GeneratedClass):
                                   <Output name="onSuccess" type="1" type_size="1" nature="2" inner="0" tooltip="" id="5" />
                                   <Output name="onContinue" type="1" type_size="1" nature="2" inner="0" tooltip="" id="6" />
                                 </Box>
+                                <Box name="Text Edit (2)" id="15" localization="8" tooltip="Send the text you entered when the input is stimulated." plugin="textedit_plugin" x="706" y="696">
+                                  <bitmap>media/images/box/interaction/vocabulary.png</bitmap>
+                                  <script language="4">
+                                    <content>
+                                      <![CDATA[# /!\ Generated content. Do not edit!
+class MyClass(GeneratedClass):
+	def __init__(self):
+		GeneratedClass.__init__(self)
+
+	def onInput_onStart(self):
+		self.onStopped("LOOK_UP")]]>
+                                    </content>
+                                  </script>
+                                  <pluginContent>
+                                    <text>
+                                      <![CDATA[LOOK_UP]]>
+                                    </text>
+                                  </pluginContent>
+                                  <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
+                                  <Input name="onStart" type="1" type_size="1" nature="1" inner="0" tooltip="To send the text on the output." id="2" />
+                                  <Output name="onStopped" type="3" type_size="1" nature="2" inner="0" tooltip="The text you entered." id="3" />
+                                </Box>
                                 <Link inputowner="17" indexofinput="2" outputowner="14" indexofoutput="3" />
                                 <Link inputowner="13" indexofinput="2" outputowner="17" indexofoutput="4" />
                                 <Link inputowner="1" indexofinput="2" outputowner="0" indexofoutput="2" />
@@ -19638,11 +20905,12 @@ class MyClass(GeneratedClass):
                                 <Link inputowner="13" indexofinput="3" outputowner="3" indexofoutput="4" />
                                 <Link inputowner="5" indexofinput="2" outputowner="9" indexofoutput="4" />
                                 <Link inputowner="4" indexofinput="2" outputowner="5" indexofoutput="3" />
-                                <Link inputowner="6" indexofinput="2" outputowner="10" indexofoutput="4" />
                                 <Link inputowner="13" indexofinput="4" outputowner="6" indexofoutput="5" />
                                 <Link inputowner="9" indexofinput="2" outputowner="13" indexofoutput="5" />
                                 <Link inputowner="0" indexofinput="4" outputowner="6" indexofoutput="6" />
                                 <Link inputowner="0" indexofinput="4" outputowner="4" indexofoutput="4" />
+                                <Link inputowner="15" indexofinput="2" outputowner="10" indexofoutput="4" />
+                                <Link inputowner="6" indexofinput="2" outputowner="15" indexofoutput="3" />
                               </Diagram>
                             </BehaviorKeyframe>
                           </BehaviorLayer>
@@ -20359,7 +21627,7 @@ class MyClass(GeneratedClass):
                                   <Parameter name="Timeout (s)" inherits_from_parent="0" content_type="2" value="2" default_value="1" min="0" max="5000" tooltip="Duration the box waits before stimulating the output." id="5" />
                                   <Parameter name="Trigger timerOutput if cancelled" inherits_from_parent="0" content_type="0" value="0" default_value="1" tooltip="If the box is currently delaying at least one signal and cancelled, output will be stimulated." id="6" />
                                 </Box>
-                                <Box name="get_pose" id="6" localization="8" tooltip="" x="860" y="606">
+                                <Box name="get_pose" id="6" localization="8" tooltip="" x="1048" y="660">
                                   <bitmap>media/images/box/box-python-script.png</bitmap>
                                   <script language="4">
                                     <content>
@@ -20427,6 +21695,28 @@ class MyClass(GeneratedClass):
                                   <Output name="onSuccess" type="1" type_size="1" nature="2" inner="0" tooltip="" id="5" />
                                   <Output name="onContinue" type="1" type_size="1" nature="2" inner="0" tooltip="" id="6" />
                                 </Box>
+                                <Box name="Text Edit (2)" id="15" localization="8" tooltip="Send the text you entered when the input is stimulated." plugin="textedit_plugin" x="672" y="692">
+                                  <bitmap>media/images/box/interaction/vocabulary.png</bitmap>
+                                  <script language="4">
+                                    <content>
+                                      <![CDATA[# /!\ Generated content. Do not edit!
+class MyClass(GeneratedClass):
+	def __init__(self):
+		GeneratedClass.__init__(self)
+
+	def onInput_onStart(self):
+		self.onStopped("BOW_SHORT_1")]]>
+                                    </content>
+                                  </script>
+                                  <pluginContent>
+                                    <text>
+                                      <![CDATA[BOW_SHORT_1]]>
+                                    </text>
+                                  </pluginContent>
+                                  <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
+                                  <Input name="onStart" type="1" type_size="1" nature="1" inner="0" tooltip="To send the text on the output." id="2" />
+                                  <Output name="onStopped" type="3" type_size="1" nature="2" inner="0" tooltip="The text you entered." id="3" />
+                                </Box>
                                 <Link inputowner="17" indexofinput="2" outputowner="14" indexofoutput="3" />
                                 <Link inputowner="13" indexofinput="2" outputowner="17" indexofoutput="4" />
                                 <Link inputowner="2" indexofinput="2" outputowner="1" indexofoutput="3" />
@@ -20437,11 +21727,12 @@ class MyClass(GeneratedClass):
                                 <Link inputowner="13" indexofinput="3" outputowner="3" indexofoutput="4" />
                                 <Link inputowner="5" indexofinput="2" outputowner="9" indexofoutput="4" />
                                 <Link inputowner="4" indexofinput="2" outputowner="5" indexofoutput="3" />
-                                <Link inputowner="6" indexofinput="2" outputowner="10" indexofoutput="4" />
                                 <Link inputowner="13" indexofinput="4" outputowner="6" indexofoutput="5" />
                                 <Link inputowner="9" indexofinput="2" outputowner="13" indexofoutput="5" />
                                 <Link inputowner="0" indexofinput="4" outputowner="4" indexofoutput="4" />
                                 <Link inputowner="0" indexofinput="4" outputowner="6" indexofoutput="6" />
+                                <Link inputowner="15" indexofinput="2" outputowner="10" indexofoutput="4" />
+                                <Link inputowner="6" indexofinput="2" outputowner="15" indexofoutput="3" />
                               </Diagram>
                             </BehaviorKeyframe>
                           </BehaviorLayer>
@@ -21158,6 +22449,28 @@ class MyClass(GeneratedClass):
                                   <Output name="onSuccess" type="1" type_size="1" nature="2" inner="0" tooltip="" id="5" />
                                   <Output name="onContinue" type="1" type_size="1" nature="2" inner="0" tooltip="" id="6" />
                                 </Box>
+                                <Box name="Text Edit (1)" id="15" localization="8" tooltip="Send the text you entered when the input is stimulated." plugin="textedit_plugin" x="177" y="704">
+                                  <bitmap>media/images/box/interaction/vocabulary.png</bitmap>
+                                  <script language="4">
+                                    <content>
+                                      <![CDATA[# /!\ Generated content. Do not edit!
+class MyClass(GeneratedClass):
+	def __init__(self):
+		GeneratedClass.__init__(self)
+
+	def onInput_onStart(self):
+		self.onStopped("REACH_THE_SKY")]]>
+                                    </content>
+                                  </script>
+                                  <pluginContent>
+                                    <text>
+                                      <![CDATA[REACH_THE_SKY]]>
+                                    </text>
+                                  </pluginContent>
+                                  <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
+                                  <Input name="onStart" type="1" type_size="1" nature="1" inner="0" tooltip="To send the text on the output." id="2" />
+                                  <Output name="onStopped" type="3" type_size="1" nature="2" inner="0" tooltip="The text you entered." id="3" />
+                                </Box>
                                 <Link inputowner="17" indexofinput="2" outputowner="14" indexofoutput="3" />
                                 <Link inputowner="13" indexofinput="2" outputowner="17" indexofoutput="4" />
                                 <Link inputowner="9" indexofinput="2" outputowner="13" indexofoutput="5" />
@@ -21170,9 +22483,10 @@ class MyClass(GeneratedClass):
                                 <Link inputowner="10" indexofinput="2" outputowner="0" indexofoutput="2" />
                                 <Link inputowner="8" indexofinput="2" outputowner="10" indexofoutput="4" />
                                 <Link inputowner="13" indexofinput="3" outputowner="8" indexofoutput="4" />
-                                <Link inputowner="11" indexofinput="2" outputowner="10" indexofoutput="4" />
                                 <Link inputowner="13" indexofinput="4" outputowner="11" indexofoutput="5" />
                                 <Link inputowner="0" indexofinput="4" outputowner="11" indexofoutput="6" />
+                                <Link inputowner="15" indexofinput="2" outputowner="10" indexofoutput="4" />
+                                <Link inputowner="11" indexofinput="2" outputowner="15" indexofoutput="3" />
                               </Diagram>
                             </BehaviorKeyframe>
                           </BehaviorLayer>
@@ -21733,6 +23047,28 @@ class MyClass(GeneratedClass):
                                   <Output name="onSuccess" type="1" type_size="1" nature="2" inner="0" tooltip="" id="5" />
                                   <Output name="onContinue" type="1" type_size="1" nature="2" inner="0" tooltip="" id="6" />
                                 </Box>
+                                <Box name="Text Edit (2)" id="15" localization="8" tooltip="Send the text you entered when the input is stimulated." plugin="textedit_plugin" x="498" y="850">
+                                  <bitmap>media/images/box/interaction/vocabulary.png</bitmap>
+                                  <script language="4">
+                                    <content>
+                                      <![CDATA[# /!\ Generated content. Do not edit!
+class MyClass(GeneratedClass):
+	def __init__(self):
+		GeneratedClass.__init__(self)
+
+	def onInput_onStart(self):
+		self.onStopped("ROWING")]]>
+                                    </content>
+                                  </script>
+                                  <pluginContent>
+                                    <text>
+                                      <![CDATA[ROWING]]>
+                                    </text>
+                                  </pluginContent>
+                                  <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
+                                  <Input name="onStart" type="1" type_size="1" nature="1" inner="0" tooltip="To send the text on the output." id="2" />
+                                  <Output name="onStopped" type="3" type_size="1" nature="2" inner="0" tooltip="The text you entered." id="3" />
+                                </Box>
                                 <Link inputowner="1" indexofinput="2" outputowner="0" indexofoutput="2" />
                                 <Link inputowner="13" indexofinput="3" outputowner="3" indexofoutput="4" />
                                 <Link inputowner="3" indexofinput="2" outputowner="0" indexofoutput="2" />
@@ -21740,11 +23076,12 @@ class MyClass(GeneratedClass):
                                 <Link inputowner="13" indexofinput="2" outputowner="7" indexofoutput="4" />
                                 <Link inputowner="5" indexofinput="2" outputowner="9" indexofoutput="4" />
                                 <Link inputowner="4" indexofinput="2" outputowner="5" indexofoutput="3" />
-                                <Link inputowner="6" indexofinput="2" outputowner="0" indexofoutput="2" />
                                 <Link inputowner="13" indexofinput="4" outputowner="6" indexofoutput="5" />
                                 <Link inputowner="0" indexofinput="4" outputowner="6" indexofoutput="6" />
                                 <Link inputowner="9" indexofinput="2" outputowner="13" indexofoutput="5" />
                                 <Link inputowner="0" indexofinput="4" outputowner="4" indexofoutput="4" />
+                                <Link inputowner="15" indexofinput="2" outputowner="0" indexofoutput="2" />
+                                <Link inputowner="6" indexofinput="2" outputowner="15" indexofoutput="3" />
                               </Diagram>
                             </BehaviorKeyframe>
                           </BehaviorLayer>
@@ -22507,6 +23844,28 @@ class MyClass(GeneratedClass):
                                   <Output name="onSuccess" type="1" type_size="1" nature="2" inner="0" tooltip="" id="5" />
                                   <Output name="onContinue" type="1" type_size="1" nature="2" inner="0" tooltip="" id="6" />
                                 </Box>
+                                <Box name="Text Edit (1)" id="15" localization="8" tooltip="Send the text you entered when the input is stimulated." plugin="textedit_plugin" x="166" y="688">
+                                  <bitmap>media/images/box/interaction/vocabulary.png</bitmap>
+                                  <script language="4">
+                                    <content>
+                                      <![CDATA[# /!\ Generated content. Do not edit!
+class MyClass(GeneratedClass):
+	def __init__(self):
+		GeneratedClass.__init__(self)
+
+	def onInput_onStart(self):
+		self.onStopped("FLYING_NAO")]]>
+                                    </content>
+                                  </script>
+                                  <pluginContent>
+                                    <text>
+                                      <![CDATA[FLYING_NAO]]>
+                                    </text>
+                                  </pluginContent>
+                                  <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
+                                  <Input name="onStart" type="1" type_size="1" nature="1" inner="0" tooltip="To send the text on the output." id="2" />
+                                  <Output name="onStopped" type="3" type_size="1" nature="2" inner="0" tooltip="The text you entered." id="3" />
+                                </Box>
                                 <Link inputowner="17" indexofinput="2" outputowner="14" indexofoutput="3" />
                                 <Link inputowner="13" indexofinput="2" outputowner="17" indexofoutput="4" />
                                 <Link inputowner="9" indexofinput="2" outputowner="13" indexofoutput="5" />
@@ -22519,9 +23878,10 @@ class MyClass(GeneratedClass):
                                 <Link inputowner="3" indexofinput="2" outputowner="10" indexofoutput="4" />
                                 <Link inputowner="13" indexofinput="3" outputowner="3" indexofoutput="4" />
                                 <Link inputowner="14" indexofinput="2" outputowner="2" indexofoutput="4" />
-                                <Link inputowner="11" indexofinput="2" outputowner="10" indexofoutput="4" />
                                 <Link inputowner="13" indexofinput="4" outputowner="11" indexofoutput="5" />
                                 <Link inputowner="0" indexofinput="4" outputowner="11" indexofoutput="6" />
+                                <Link inputowner="15" indexofinput="2" outputowner="10" indexofoutput="4" />
+                                <Link inputowner="11" indexofinput="2" outputowner="15" indexofoutput="3" />
                               </Diagram>
                             </BehaviorKeyframe>
                           </BehaviorLayer>
@@ -22564,7 +23924,7 @@ class MyClass(GeneratedClass):
                                   <Input name="onStart" type="1" type_size="1" nature="1" inner="0" tooltip="To send the text on the output." id="2" />
                                   <Output name="onStopped" type="3" type_size="1" nature="2" inner="0" tooltip="The text you entered." id="3" />
                                 </Box>
-                                <Box name="Delay" id="10" localization="8" tooltip="Wait a moment before triggering the output. &#x0A;Can be stopped anytime. &#x0A;Multiple inputs will trigger multiple outputs." x="568" y="488">
+                                <Box name="Delay" id="10" localization="8" tooltip="Wait a moment before triggering the output. &#x0A;Can be stopped anytime. &#x0A;Multiple inputs will trigger multiple outputs." x="433" y="404">
                                   <bitmap>media/images/box/wait.png</bitmap>
                                   <script language="4">
                                     <content>
@@ -23512,6 +24872,28 @@ class MyClass(GeneratedClass):
                                   <Output name="onSuccess" type="1" type_size="1" nature="2" inner="0" tooltip="" id="5" />
                                   <Output name="onContinue" type="1" type_size="1" nature="2" inner="0" tooltip="" id="6" />
                                 </Box>
+                                <Box name="Text Edit (4)" id="15" localization="8" tooltip="Send the text you entered when the input is stimulated." plugin="textedit_plugin" x="448" y="619">
+                                  <bitmap>media/images/box/interaction/vocabulary.png</bitmap>
+                                  <script language="4">
+                                    <content>
+                                      <![CDATA[# /!\ Generated content. Do not edit!
+class MyClass(GeneratedClass):
+	def __init__(self):
+		GeneratedClass.__init__(self)
+
+	def onInput_onStart(self):
+		self.onStopped("LOOK_UP")]]>
+                                    </content>
+                                  </script>
+                                  <pluginContent>
+                                    <text>
+                                      <![CDATA[LOOK_UP]]>
+                                    </text>
+                                  </pluginContent>
+                                  <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
+                                  <Input name="onStart" type="1" type_size="1" nature="1" inner="0" tooltip="To send the text on the output." id="2" />
+                                  <Output name="onStopped" type="3" type_size="1" nature="2" inner="0" tooltip="The text you entered." id="3" />
+                                </Box>
                                 <Link inputowner="2" indexofinput="2" outputowner="1" indexofoutput="3" />
                                 <Link inputowner="1" indexofinput="2" outputowner="0" indexofoutput="2" />
                                 <Link inputowner="4" indexofinput="2" outputowner="2" indexofoutput="4" />
@@ -23524,11 +24906,12 @@ class MyClass(GeneratedClass):
                                 <Link inputowner="13" indexofinput="3" outputowner="12" indexofoutput="4" />
                                 <Link inputowner="8" indexofinput="2" outputowner="9" indexofoutput="4" />
                                 <Link inputowner="3" indexofinput="2" outputowner="8" indexofoutput="3" />
-                                <Link inputowner="11" indexofinput="2" outputowner="10" indexofoutput="4" />
                                 <Link inputowner="13" indexofinput="4" outputowner="11" indexofoutput="5" />
                                 <Link inputowner="9" indexofinput="2" outputowner="13" indexofoutput="5" />
                                 <Link inputowner="0" indexofinput="4" outputowner="11" indexofoutput="6" />
                                 <Link inputowner="0" indexofinput="4" outputowner="3" indexofoutput="4" />
+                                <Link inputowner="15" indexofinput="2" outputowner="10" indexofoutput="4" />
+                                <Link inputowner="11" indexofinput="2" outputowner="15" indexofoutput="3" />
                               </Diagram>
                             </BehaviorKeyframe>
                           </BehaviorLayer>
@@ -24728,7 +26111,7 @@ class MyClass(GeneratedClass):
                                     </BehaviorLayer>
                                   </Timeline>
                                 </Box>
-                                <Box name="get_pose" id="11" localization="8" tooltip="" x="668" y="700">
+                                <Box name="get_pose" id="11" localization="8" tooltip="" x="768" y="708">
                                   <bitmap>media/images/box/box-python-script.png</bitmap>
                                   <script language="4">
                                     <content>
@@ -24796,6 +26179,28 @@ class MyClass(GeneratedClass):
                                   <Output name="onSuccess" type="1" type_size="1" nature="2" inner="0" tooltip="" id="5" />
                                   <Output name="onContinue" type="1" type_size="1" nature="2" inner="0" tooltip="" id="6" />
                                 </Box>
+                                <Box name="Text Edit" id="15" localization="8" tooltip="Send the text you entered when the input is stimulated." plugin="textedit_plugin" x="433" y="756">
+                                  <bitmap>media/images/box/interaction/vocabulary.png</bitmap>
+                                  <script language="4">
+                                    <content>
+                                      <![CDATA[# /!\ Generated content. Do not edit!
+class MyClass(GeneratedClass):
+	def __init__(self):
+		GeneratedClass.__init__(self)
+
+	def onInput_onStart(self):
+		self.onStopped("CLAPPING_PLAIN")]]>
+                                    </content>
+                                  </script>
+                                  <pluginContent>
+                                    <text>
+                                      <![CDATA[CLAPPING_PLAIN]]>
+                                    </text>
+                                  </pluginContent>
+                                  <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
+                                  <Input name="onStart" type="1" type_size="1" nature="1" inner="0" tooltip="To send the text on the output." id="2" />
+                                  <Output name="onStopped" type="3" type_size="1" nature="2" inner="0" tooltip="The text you entered." id="3" />
+                                </Box>
                                 <Link inputowner="17" indexofinput="2" outputowner="14" indexofoutput="3" />
                                 <Link inputowner="13" indexofinput="2" outputowner="17" indexofoutput="4" />
                                 <Link inputowner="9" indexofinput="2" outputowner="13" indexofoutput="5" />
@@ -24808,9 +26213,436 @@ class MyClass(GeneratedClass):
                                 <Link inputowner="13" indexofinput="3" outputowner="3" indexofoutput="3" />
                                 <Link inputowner="6" indexofinput="2" outputowner="0" indexofoutput="2" />
                                 <Link inputowner="10" indexofinput="2" outputowner="0" indexofoutput="2" />
-                                <Link inputowner="11" indexofinput="2" outputowner="10" indexofoutput="4" />
                                 <Link inputowner="13" indexofinput="4" outputowner="11" indexofoutput="5" />
                                 <Link inputowner="0" indexofinput="4" outputowner="11" indexofoutput="6" />
+                                <Link inputowner="15" indexofinput="2" outputowner="10" indexofoutput="4" />
+                                <Link inputowner="11" indexofinput="2" outputowner="15" indexofoutput="3" />
+                              </Diagram>
+                            </BehaviorKeyframe>
+                          </BehaviorLayer>
+                        </Timeline>
+                      </Box>
+                      <Box name="Positive_moral" id="9" localization="8" tooltip="This box is empty and should be used to create any box diagram you would like.&#x0A;&#x0A;To edit its diagram, double-click on it." x="1431" y="320">
+                        <bitmap>media/images/box/box-diagram.png</bitmap>
+                        <script language="4">
+                          <content>
+                            <![CDATA[]]>
+                          </content>
+                        </script>
+                        <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when diagram is loaded." id="1" />
+                        <Input name="onStart" type="1" type_size="1" nature="2" inner="0" tooltip="Box behavior starts when a signal is received on this input." id="2" />
+                        <Input name="onStop" type="1" type_size="1" nature="3" inner="0" tooltip="Box behavior stops when a signal is received on this input." id="3" />
+                        <Output name="onStopped" type="1" type_size="1" nature="1" inner="0" tooltip="Signal sent when box behavior is finished." id="4" />
+                        <Timeline enable="0">
+                          <BehaviorLayer name="behavior_layer1">
+                            <BehaviorKeyframe name="keyframe1" index="1">
+                              <Diagram>
+                                <Box name="Delay" id="14" localization="8" tooltip="Wait a moment before triggering the output. &#x0A;Can be stopped anytime. &#x0A;Multiple inputs will trigger multiple outputs." x="191" y="90">
+                                  <bitmap>media/images/box/wait.png</bitmap>
+                                  <script language="4">
+                                    <content>
+                                      <![CDATA[class MyClass(GeneratedClass):
+    def __init__(self):
+        GeneratedClass.__init__(self, False)
+
+    def onLoad(self):
+        self.delayed = []
+
+    def onUnload(self):
+        self.cancelDelays()
+
+    def cancelDelays(self):
+        cancel_list = list(self.delayed)
+        for d in cancel_list:
+            d.cancel()
+
+    def cleanDelay(self, fut, fut_ref):
+        self.delayed.remove(fut)
+
+    def triggerOutput(self):
+        self.timerOutput()
+
+    def onInput_onStart(self):
+        import qi
+        import functools
+        delay_future = qi.async(self.triggerOutput, delay=int(self.getParameter("Timeout (s)") * 1000 * 1000))
+        # keep the async operation in an array for cancel
+        # and remove it when it is finished in the callback
+        self.delayed.append(delay_future)
+        bound_clean = functools.partial(self.cleanDelay, delay_future)
+        delay_future.addCallback(bound_clean)
+
+    def onInput_onStop(self):
+        if self.getParameter("Trigger timerOutput if cancelled") and self.delayed:
+            self.timerOutput()
+        self.onUnload()]]>
+                                    </content>
+                                  </script>
+                                  <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when diagram is loaded." id="1" />
+                                  <Input name="onStart" type="1" type_size="1" nature="2" inner="0" tooltip="Start the Delay box with the configured timeout value." id="2" />
+                                  <Input name="onStop" type="1" type_size="1" nature="3" inner="0" tooltip="Stop the wait and stimulate the output." id="3" />
+                                  <Output name="timerOutput" type="1" type_size="1" nature="1" inner="0" tooltip="Send a bang once delay set in parameters is elapsed, or if the box is stopped and the appropriate parameter is set." id="4" />
+                                  <Parameter name="Timeout (s)" inherits_from_parent="0" content_type="2" value="2" default_value="1" min="0" max="5000" tooltip="Duration the box waits before stimulating the output." id="5" />
+                                  <Parameter name="Trigger timerOutput if cancelled" inherits_from_parent="0" content_type="0" value="0" default_value="1" tooltip="If the box is currently delaying at least one signal and cancelled, output will be stimulated." id="6" />
+                                </Box>
+                                <Box name="Text Edit" id="1" localization="8" tooltip="Send the text you entered when the input is stimulated." plugin="textedit_plugin" x="183" y="319">
+                                  <bitmap>media/images/box/interaction/vocabulary.png</bitmap>
+                                  <script language="4">
+                                    <content>
+                                      <![CDATA[# /!\ Generated content. Do not edit!
+class MyClass(GeneratedClass):
+	def __init__(self):
+		GeneratedClass.__init__(self)
+
+	def onInput_onStart(self):
+		self.onStopped("What do you think the moral of the story is?")]]>
+                                    </content>
+                                  </script>
+                                  <pluginContent>
+                                    <text>
+                                      <![CDATA[What do you think the moral of the story is?]]>
+                                    </text>
+                                  </pluginContent>
+                                  <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
+                                  <Input name="onStart" type="1" type_size="1" nature="1" inner="0" tooltip="To send the text on the output." id="2" />
+                                  <Output name="onStopped" type="3" type_size="1" nature="2" inner="0" tooltip="The text you entered." id="3" />
+                                </Box>
+                                <Box name="Animated Say Text" id="2" localization="8" tooltip="Say the text received on its input and move during its speech.&#x0A;" x="418" y="89">
+                                  <bitmap>media/images/box/interaction/say.png</bitmap>
+                                  <script language="4">
+                                    <content>
+                                      <![CDATA[import time
+
+class MyClass(GeneratedClass):
+    def __init__(self):
+        GeneratedClass.__init__(self, False)
+
+    def onLoad(self):
+        self.tts = self.session().service('ALAnimatedSpeech')
+        self.ttsStop = self.session().service('ALAnimatedSpeech') #Create another service as wait is blocking if audioout is remote
+        self.bIsRunning = False
+        self.ids = []
+
+    def onUnload(self):
+        for id in self.ids:
+            try:
+                self.ttsStop.stop(id)
+            except:
+                pass
+        while( self.bIsRunning ):
+            time.sleep( 0.2 )
+
+    def onInput_onStart(self, p):
+        self.bIsRunning = True
+        try:
+            movement = self.getParameter("Speaking movement mode")
+            sentence = "\RSPD="+ str( self.getParameter("Speed (%)") ) + "\ "
+            sentence += "\VCT="+ str( self.getParameter("Voice shaping (%)") ) + "\ "
+            sentence += str(p)
+            sentence +=  "\RST\ "
+            id = self.tts.pCall("say",str(sentence), {"speakingMovementMode":movement})
+            self.ids.append(id)
+            self.tts.wait(id)
+        finally:
+            try:
+                self.ids.remove(id)
+            except:
+                pass
+            if( self.ids == [] ):
+                self.onStopped() # activate output of the box
+                self.bIsRunning = False
+
+    def onInput_onStop(self):
+        self.onUnload()]]>
+                                    </content>
+                                  </script>
+                                  <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
+                                  <Input name="onStart" type="3" type_size="1" nature="2" inner="0" tooltip="Box behavior starts when a signal is received on this Input." id="2" />
+                                  <Input name="onStop" type="1" type_size="1" nature="3" inner="0" tooltip="Box behavior stops when a signal is received on this Input." id="3" />
+                                  <Output name="onStopped" type="1" type_size="1" nature="1" inner="0" tooltip="Signal sent when Box behavior is finished." id="4" />
+                                  <Parameter name="Voice shaping (%)" inherits_from_parent="1" content_type="1" value="120" default_value="100" min="50" max="150" tooltip='Used to modify at runtime the voice feature (tone, speed). In a slighty&#x0A;different way than pitch and speed, it gives a kind of &quot;gender or age&#x0A;modification&quot; effect.&#x0A;&#x0A;For instance, a quite good male derivation of female voice can be&#x0A;obtained setting this parameter to 78%.&#x0A;&#x0A;Note: For a better effect, you can compensate this parameter with the&#x0A;speed parameter. For example, if you want to decrease by 20% the voice&#x0A;shaping, you will have to increase by 20% the speed to keep a constant&#x0A;average speed.' id="5" />
+                                  <Parameter name="Speed (%)" inherits_from_parent="1" content_type="1" value="84" default_value="100" min="50" max="200" tooltip="Changes the speed of the voice.&#x0A;&#x0A;Note: For a better effect, you can compensate this parameter with the voice&#x0A;shaping parameter. For example, if you want to increase by 20% the speed, you&#x0A;will have to decrease by 20% the voice shaping to keep a constant average&#x0A;speed." id="6" />
+                                  <Parameter name="Speaking movement mode" inherits_from_parent="0" content_type="3" value="contextual" default_value="contextual" custom_choice="0" tooltip="Change the body language mode during the speech.&#x0A;disabled: The robot will only play the animations given by the user through the animation parameter.&#x0A;random: During time the robot has no animation to play, he will launch random neutral animations.&#x0A;contextual: During time the robot has no animation to play, he will try to launch a new one accordingly to the saying text. Every time the robot can&apos;t find a contextual animation he will launch a random neutral animation." id="7">
+                                    <Choice value="disabled" />
+                                    <Choice value="random" />
+                                    <Choice value="contextual" />
+                                  </Parameter>
+                                  <Resource name="Speech" type="Lock" timeout="0" />
+                                </Box>
+                                <Box name="Text Edit (1)" id="3" localization="8" tooltip="Send the text you entered when the input is stimulated." plugin="textedit_plugin" x="1029" y="312">
+                                  <bitmap>media/images/box/interaction/vocabulary.png</bitmap>
+                                  <script language="4">
+                                    <content>
+                                      <![CDATA[# /!\ Generated content. Do not edit!
+class MyClass(GeneratedClass):
+	def __init__(self):
+		GeneratedClass.__init__(self)
+
+	def onInput_onStart(self):
+		self.onStopped("Being different doesn\'t make you less special. Everyone grows in their own time, and if you keep going through hard times, you\'ll find where you belong.")]]>
+                                    </content>
+                                  </script>
+                                  <pluginContent>
+                                    <text>
+                                      <![CDATA[Being different doesn't make you less special. Everyone grows in their own time, and if you keep going through hard times, you'll find where you belong.]]>
+                                    </text>
+                                  </pluginContent>
+                                  <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
+                                  <Input name="onStart" type="1" type_size="1" nature="1" inner="0" tooltip="To send the text on the output." id="2" />
+                                  <Output name="onStopped" type="3" type_size="1" nature="2" inner="0" tooltip="The text you entered." id="3" />
+                                </Box>
+                                <Box name="Text Edit (2)" id="5" localization="8" tooltip="Send the text you entered when the input is stimulated." plugin="textedit_plugin" x="563" y="300">
+                                  <bitmap>media/images/box/interaction/vocabulary.png</bitmap>
+                                  <script language="4">
+                                    <content>
+                                      <![CDATA[# /!\ Generated content. Do not edit!
+class MyClass(GeneratedClass):
+	def __init__(self):
+		GeneratedClass.__init__(self)
+
+	def onInput_onStart(self):
+		self.onStopped("I think the moral of this story is ")]]>
+                                    </content>
+                                  </script>
+                                  <pluginContent>
+                                    <text>
+                                      <![CDATA[I think the moral of this story is ]]>
+                                    </text>
+                                  </pluginContent>
+                                  <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
+                                  <Input name="onStart" type="1" type_size="1" nature="1" inner="0" tooltip="To send the text on the output." id="2" />
+                                  <Output name="onStopped" type="3" type_size="1" nature="2" inner="0" tooltip="The text you entered." id="3" />
+                                </Box>
+                                <Box name="Delay (1)" id="6" localization="8" tooltip="Wait a moment before triggering the output. &#x0A;Can be stopped anytime. &#x0A;Multiple inputs will trigger multiple outputs." x="560" y="75">
+                                  <bitmap>media/images/box/wait.png</bitmap>
+                                  <script language="4">
+                                    <content>
+                                      <![CDATA[class MyClass(GeneratedClass):
+    def __init__(self):
+        GeneratedClass.__init__(self, False)
+
+    def onLoad(self):
+        self.delayed = []
+
+    def onUnload(self):
+        self.cancelDelays()
+
+    def cancelDelays(self):
+        cancel_list = list(self.delayed)
+        for d in cancel_list:
+            d.cancel()
+
+    def cleanDelay(self, fut, fut_ref):
+        self.delayed.remove(fut)
+
+    def triggerOutput(self):
+        self.timerOutput()
+
+    def onInput_onStart(self):
+        import qi
+        import functools
+        delay_future = qi.async(self.triggerOutput, delay=int(self.getParameter("Timeout (s)") * 1000 * 1000))
+        # keep the async operation in an array for cancel
+        # and remove it when it is finished in the callback
+        self.delayed.append(delay_future)
+        bound_clean = functools.partial(self.cleanDelay, delay_future)
+        delay_future.addCallback(bound_clean)
+
+    def onInput_onStop(self):
+        if self.getParameter("Trigger timerOutput if cancelled") and self.delayed:
+            self.timerOutput()
+        self.onUnload()]]>
+                                    </content>
+                                  </script>
+                                  <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when diagram is loaded." id="1" />
+                                  <Input name="onStart" type="1" type_size="1" nature="2" inner="0" tooltip="Start the Delay box with the configured timeout value." id="2" />
+                                  <Input name="onStop" type="1" type_size="1" nature="3" inner="0" tooltip="Stop the wait and stimulate the output." id="3" />
+                                  <Output name="timerOutput" type="1" type_size="1" nature="1" inner="0" tooltip="Send a bang once delay set in parameters is elapsed, or if the box is stopped and the appropriate parameter is set." id="4" />
+                                  <Parameter name="Timeout (s)" inherits_from_parent="0" content_type="2" value="5" default_value="1" min="0" max="5000" tooltip="Duration the box waits before stimulating the output." id="5" />
+                                  <Parameter name="Trigger timerOutput if cancelled" inherits_from_parent="0" content_type="0" value="0" default_value="1" tooltip="If the box is currently delaying at least one signal and cancelled, output will be stimulated." id="6" />
+                                </Box>
+                                <Box name="Delay (2)" id="8" localization="8" tooltip="Wait a moment before triggering the output. &#x0A;Can be stopped anytime. &#x0A;Multiple inputs will trigger multiple outputs." x="940" y="59">
+                                  <bitmap>media/images/box/wait.png</bitmap>
+                                  <script language="4">
+                                    <content>
+                                      <![CDATA[class MyClass(GeneratedClass):
+    def __init__(self):
+        GeneratedClass.__init__(self, False)
+
+    def onLoad(self):
+        self.delayed = []
+
+    def onUnload(self):
+        self.cancelDelays()
+
+    def cancelDelays(self):
+        cancel_list = list(self.delayed)
+        for d in cancel_list:
+            d.cancel()
+
+    def cleanDelay(self, fut, fut_ref):
+        self.delayed.remove(fut)
+
+    def triggerOutput(self):
+        self.timerOutput()
+
+    def onInput_onStart(self):
+        import qi
+        import functools
+        delay_future = qi.async(self.triggerOutput, delay=int(self.getParameter("Timeout (s)") * 1000 * 1000))
+        # keep the async operation in an array for cancel
+        # and remove it when it is finished in the callback
+        self.delayed.append(delay_future)
+        bound_clean = functools.partial(self.cleanDelay, delay_future)
+        delay_future.addCallback(bound_clean)
+
+    def onInput_onStop(self):
+        if self.getParameter("Trigger timerOutput if cancelled") and self.delayed:
+            self.timerOutput()
+        self.onUnload()]]>
+                                    </content>
+                                  </script>
+                                  <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when diagram is loaded." id="1" />
+                                  <Input name="onStart" type="1" type_size="1" nature="2" inner="0" tooltip="Start the Delay box with the configured timeout value." id="2" />
+                                  <Input name="onStop" type="1" type_size="1" nature="3" inner="0" tooltip="Stop the wait and stimulate the output." id="3" />
+                                  <Output name="timerOutput" type="1" type_size="1" nature="1" inner="0" tooltip="Send a bang once delay set in parameters is elapsed, or if the box is stopped and the appropriate parameter is set." id="4" />
+                                  <Parameter name="Timeout (s)" inherits_from_parent="0" content_type="2" value="1" default_value="1" min="0" max="5000" tooltip="Duration the box waits before stimulating the output." id="5" />
+                                  <Parameter name="Trigger timerOutput if cancelled" inherits_from_parent="0" content_type="0" value="0" default_value="1" tooltip="If the box is currently delaying at least one signal and cancelled, output will be stimulated." id="6" />
+                                </Box>
+                                <Box name="Animated Say Text (1)" id="4" localization="8" tooltip="Say the text received on its input and move during its speech.&#x0A;" x="776" y="124">
+                                  <bitmap>media/images/box/interaction/say.png</bitmap>
+                                  <script language="4">
+                                    <content>
+                                      <![CDATA[import time
+
+class MyClass(GeneratedClass):
+    def __init__(self):
+        GeneratedClass.__init__(self, False)
+
+    def onLoad(self):
+        self.tts = self.session().service('ALAnimatedSpeech')
+        self.ttsStop = self.session().service('ALAnimatedSpeech') #Create another service as wait is blocking if audioout is remote
+        self.bIsRunning = False
+        self.ids = []
+
+    def onUnload(self):
+        for id in self.ids:
+            try:
+                self.ttsStop.stop(id)
+            except:
+                pass
+        while( self.bIsRunning ):
+            time.sleep( 0.2 )
+
+    def onInput_onStart(self, p):
+        self.bIsRunning = True
+        try:
+            movement = self.getParameter("Speaking movement mode")
+            sentence = "\RSPD="+ str( self.getParameter("Speed (%)") ) + "\ "
+            sentence += "\VCT="+ str( self.getParameter("Voice shaping (%)") ) + "\ "
+            sentence += str(p)
+            sentence +=  "\RST\ "
+            id = self.tts.pCall("say",str(sentence), {"speakingMovementMode":movement})
+            self.ids.append(id)
+            self.tts.wait(id)
+        finally:
+            try:
+                self.ids.remove(id)
+            except:
+                pass
+            if( self.ids == [] ):
+                self.onStopped() # activate output of the box
+                self.bIsRunning = False
+
+    def onInput_onStop(self):
+        self.onUnload()]]>
+                                    </content>
+                                  </script>
+                                  <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
+                                  <Input name="onStart" type="3" type_size="1" nature="2" inner="0" tooltip="Box behavior starts when a signal is received on this Input." id="2" />
+                                  <Input name="onStop" type="1" type_size="1" nature="3" inner="0" tooltip="Box behavior stops when a signal is received on this Input." id="3" />
+                                  <Output name="onStopped" type="1" type_size="1" nature="1" inner="0" tooltip="Signal sent when Box behavior is finished." id="4" />
+                                  <Parameter name="Voice shaping (%)" inherits_from_parent="1" content_type="1" value="120" default_value="100" min="50" max="150" tooltip='Used to modify at runtime the voice feature (tone, speed). In a slighty&#x0A;different way than pitch and speed, it gives a kind of &quot;gender or age&#x0A;modification&quot; effect.&#x0A;&#x0A;For instance, a quite good male derivation of female voice can be&#x0A;obtained setting this parameter to 78%.&#x0A;&#x0A;Note: For a better effect, you can compensate this parameter with the&#x0A;speed parameter. For example, if you want to decrease by 20% the voice&#x0A;shaping, you will have to increase by 20% the speed to keep a constant&#x0A;average speed.' id="5" />
+                                  <Parameter name="Speed (%)" inherits_from_parent="1" content_type="1" value="84" default_value="100" min="50" max="200" tooltip="Changes the speed of the voice.&#x0A;&#x0A;Note: For a better effect, you can compensate this parameter with the voice&#x0A;shaping parameter. For example, if you want to increase by 20% the speed, you&#x0A;will have to decrease by 20% the voice shaping to keep a constant average&#x0A;speed." id="6" />
+                                  <Parameter name="Speaking movement mode" inherits_from_parent="0" content_type="3" value="contextual" default_value="contextual" custom_choice="0" tooltip="Change the body language mode during the speech.&#x0A;disabled: The robot will only play the animations given by the user through the animation parameter.&#x0A;random: During time the robot has no animation to play, he will launch random neutral animations.&#x0A;contextual: During time the robot has no animation to play, he will try to launch a new one accordingly to the saying text. Every time the robot can&apos;t find a contextual animation he will launch a random neutral animation." id="7">
+                                    <Choice value="disabled" />
+                                    <Choice value="random" />
+                                    <Choice value="contextual" />
+                                  </Parameter>
+                                  <Resource name="Speech" type="Lock" timeout="0" />
+                                </Box>
+                                <Box name="Animated Say Text (2)" id="7" localization="8" tooltip="Say the text received on its input and move during its speech.&#x0A;" x="1345" y="189">
+                                  <bitmap>media/images/box/interaction/say.png</bitmap>
+                                  <script language="4">
+                                    <content>
+                                      <![CDATA[import time
+
+class MyClass(GeneratedClass):
+    def __init__(self):
+        GeneratedClass.__init__(self, False)
+
+    def onLoad(self):
+        self.tts = self.session().service('ALAnimatedSpeech')
+        self.ttsStop = self.session().service('ALAnimatedSpeech') #Create another service as wait is blocking if audioout is remote
+        self.bIsRunning = False
+        self.ids = []
+
+    def onUnload(self):
+        for id in self.ids:
+            try:
+                self.ttsStop.stop(id)
+            except:
+                pass
+        while( self.bIsRunning ):
+            time.sleep( 0.2 )
+
+    def onInput_onStart(self, p):
+        self.bIsRunning = True
+        try:
+            movement = self.getParameter("Speaking movement mode")
+            sentence = "\RSPD="+ str( self.getParameter("Speed (%)") ) + "\ "
+            sentence += "\VCT="+ str( self.getParameter("Voice shaping (%)") ) + "\ "
+            sentence += str(p)
+            sentence +=  "\RST\ "
+            id = self.tts.pCall("say",str(sentence), {"speakingMovementMode":movement})
+            self.ids.append(id)
+            self.tts.wait(id)
+        finally:
+            try:
+                self.ids.remove(id)
+            except:
+                pass
+            if( self.ids == [] ):
+                self.onStopped() # activate output of the box
+                self.bIsRunning = False
+
+    def onInput_onStop(self):
+        self.onUnload()]]>
+                                    </content>
+                                  </script>
+                                  <Input name="onLoad" type="1" type_size="1" nature="0" inner="1" tooltip="Signal sent when Diagram is loaded." id="1" />
+                                  <Input name="onStart" type="3" type_size="1" nature="2" inner="0" tooltip="Box behavior starts when a signal is received on this Input." id="2" />
+                                  <Input name="onStop" type="1" type_size="1" nature="3" inner="0" tooltip="Box behavior stops when a signal is received on this Input." id="3" />
+                                  <Output name="onStopped" type="1" type_size="1" nature="1" inner="0" tooltip="Signal sent when Box behavior is finished." id="4" />
+                                  <Parameter name="Voice shaping (%)" inherits_from_parent="1" content_type="1" value="120" default_value="100" min="50" max="150" tooltip='Used to modify at runtime the voice feature (tone, speed). In a slighty&#x0A;different way than pitch and speed, it gives a kind of &quot;gender or age&#x0A;modification&quot; effect.&#x0A;&#x0A;For instance, a quite good male derivation of female voice can be&#x0A;obtained setting this parameter to 78%.&#x0A;&#x0A;Note: For a better effect, you can compensate this parameter with the&#x0A;speed parameter. For example, if you want to decrease by 20% the voice&#x0A;shaping, you will have to increase by 20% the speed to keep a constant&#x0A;average speed.' id="5" />
+                                  <Parameter name="Speed (%)" inherits_from_parent="1" content_type="1" value="84" default_value="100" min="50" max="200" tooltip="Changes the speed of the voice.&#x0A;&#x0A;Note: For a better effect, you can compensate this parameter with the voice&#x0A;shaping parameter. For example, if you want to increase by 20% the speed, you&#x0A;will have to decrease by 20% the voice shaping to keep a constant average&#x0A;speed." id="6" />
+                                  <Parameter name="Speaking movement mode" inherits_from_parent="0" content_type="3" value="contextual" default_value="contextual" custom_choice="0" tooltip="Change the body language mode during the speech.&#x0A;disabled: The robot will only play the animations given by the user through the animation parameter.&#x0A;random: During time the robot has no animation to play, he will launch random neutral animations.&#x0A;contextual: During time the robot has no animation to play, he will try to launch a new one accordingly to the saying text. Every time the robot can&apos;t find a contextual animation he will launch a random neutral animation." id="7">
+                                    <Choice value="disabled" />
+                                    <Choice value="random" />
+                                    <Choice value="contextual" />
+                                  </Parameter>
+                                  <Resource name="Speech" type="Lock" timeout="0" />
+                                </Box>
+                                <Link inputowner="2" indexofinput="2" outputowner="1" indexofoutput="3" />
+                                <Link inputowner="1" indexofinput="2" outputowner="14" indexofoutput="4" />
+                                <Link inputowner="6" indexofinput="2" outputowner="2" indexofoutput="4" />
+                                <Link inputowner="5" indexofinput="2" outputowner="6" indexofoutput="4" />
+                                <Link inputowner="14" indexofinput="2" outputowner="0" indexofoutput="2" />
+                                <Link inputowner="3" indexofinput="2" outputowner="8" indexofoutput="4" />
+                                <Link inputowner="4" indexofinput="2" outputowner="5" indexofoutput="3" />
+                                <Link inputowner="8" indexofinput="2" outputowner="4" indexofoutput="4" />
+                                <Link inputowner="7" indexofinput="2" outputowner="3" indexofoutput="3" />
+                                <Link inputowner="0" indexofinput="4" outputowner="7" indexofoutput="4" />
                               </Diagram>
                             </BehaviorKeyframe>
                           </BehaviorLayer>
@@ -24824,7 +26656,8 @@ class MyClass(GeneratedClass):
                       <Link inputowner="5" indexofinput="2" outputowner="4" indexofoutput="4" />
                       <Link inputowner="7" indexofinput="2" outputowner="5" indexofoutput="4" />
                       <Link inputowner="8" indexofinput="2" outputowner="7" indexofoutput="4" />
-                      <Link inputowner="0" indexofinput="4" outputowner="8" indexofoutput="4" />
+                      <Link inputowner="0" indexofinput="4" outputowner="9" indexofoutput="4" />
+                      <Link inputowner="9" indexofinput="2" outputowner="8" indexofoutput="4" />
                     </Diagram>
                   </BehaviorKeyframe>
                 </BehaviorLayer>
@@ -25885,7 +27718,7 @@ class MyClass(GeneratedClass):
               <Output name="onSuccess" type="1" type_size="1" nature="2" inner="0" tooltip="" id="5" />
               <Output name="onContinue" type="1" type_size="1" nature="2" inner="0" tooltip="" id="6" />
             </Box>
-            <Box name="Text Edit" id="16" localization="8" tooltip="Send the text you entered when the input is stimulated." plugin="textedit_plugin" x="238" y="391">
+            <Box name="Text Edit" id="16" localization="8" tooltip="Send the text you entered when the input is stimulated." plugin="textedit_plugin" x="258" y="663">
               <bitmap>media/images/box/interaction/vocabulary.png</bitmap>
               <script language="4">
                 <content>
